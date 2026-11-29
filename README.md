@@ -6545,7 +6545,7 @@ Esta sección presenta el Video About-the-Team, en el que el equipo CareStacks r
 | Atributo | Contenido |
 |---|---|
 | **Duración** | 00:09:17 |
-| **Microsoft Stream** | [Ver About-the-Team TB2 en Microsoft Stream](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202415495_upc_edu_pe/IQD4OOKxK3tURoyYz8krsx68Ab1uNnTO89U5xC6SVo9EqMw?e=U6qO14) |
+| **Microsoft Stream** | [Ver About-the-Team TB2 en Microsoft Stream](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202415495_upc_edu_pe/IQAzmBwfF4dhTpvghWxZ112sAdv2L7tkWxMDRQ_yuDZqTUs?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=pMBacI) |
 | **YouTube** | [Ver About-the-Team TB2 en YouTube](https://youtu.be/07tlk1HxO94) |
 
 #### Pauta de Secuencias de Contenido
@@ -6666,5 +6666,5 @@ Vercel. (s. f.). *Deploying Git repositories with Vercel*. Recuperado el 8 de no
 | AV1 | Video de exposición | [Ver exposición AV1](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202319881_upc_edu_pe/IQDFERAyGNqUSKYZ1N-h8J84AYT8Zt4YMgGvLYk0nFd1Aa4?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=8V3uxF) |
 | TB1 | Video de exposición | [Ver exposición TB1](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202319881_upc_edu_pe/IQA9unyXf7GAS7Hj7D1HUpNHATNj-KI3ciqOrg7tZizpxVQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=OWQiRK) |
 | AV2 | Video de exposición | [Ver exposición AV2 en Microsoft Stream](https://upcedupe-my.sharepoint.com/personal/u20221g099_upc_edu_pe/_layouts/15/stream.aspx?id=%2Fpersonal%2Fu20221g099%5Fupc%5Fedu%5Fpe%2FDocuments%2FEXPOSICION%20AV2%2FCareConnect%5FAV2%5FFINAL%2Emp4&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview%2E1f355e74%2D6a1d%2D43df%2D80a6%2Dffc4b34f62b5) |
-| TB2 | Video de exposición | |
-| TB2 | Video About-the-Team | [Ver About-the-Team TB2 en Microsoft Stream](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202415495_upc_edu_pe/IQD4OOKxK3tURoyYz8krsx68Ab1uNnTO89U5xC6SVo9EqMw?e=U6qO14) |
+| TB2 | Video de exposición | [Ver exposición TB2 en Microsoft Stream](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202415495_upc_edu_pe/IQCBdCwBkO-VRY3vUAuMF1YVAcgeJQSgMsB7dS_NWFj0lZ8?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=dTUTp5) |
+| TB2 | Video About-the-Team | [Ver About-the-Team TB2 en Microsoft Stream](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202415495_upc_edu_pe/IQAzmBwfF4dhTpvghWxZ112sAdv2L7tkWxMDRQ_yuDZqTUs?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=pMBacI) |
