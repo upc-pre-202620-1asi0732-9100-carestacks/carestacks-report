@@ -6470,6 +6470,109 @@ El [desglose verificable](assets/experiments/av2-completion-2026-11-08/planning-
 
 ##### 8.3.3.4. Implemented To-Be Native-Mobile Application Evidence
 
+Esta sección documenta los flujos To-Be implementados en la aplicación móvil del cuidador de CareConnect, ubicada en el repositorio [`carestacks-mobile-app`](https://github.com/upc-pre-202620-1asi0732-9100-carestacks/carestacks-mobile-app) y desarrollada en Flutter. Los flujos cubiertos son la confirmación por pulsación sostenida, Deshacer durante 10 segundos, el cierre con motivo, la sincronización de la Agenda, las preferencias de notificación y el registro de eventos de tracking.
+
+La implementación quedó integrada en la rama `develop` en el commit [`92d1885`](https://github.com/upc-pre-202620-1asi0732-9100-carestacks/carestacks-mobile-app/commit/92d1885d5da6caef38a9c865ac1357cecf339d16), el 29 de noviembre de 2026. La validación documentada corresponde a pruebas automatizadas con datos sintéticos en GitHub Actions, sobre `ubuntu-latest`; no corresponde a una ejecución manual en un emulador o dispositivo Android. Los cinco PR de las fases se integraron a `develop` en orden: [#4](https://github.com/upc-pre-202620-1asi0732-9100-carestacks/carestacks-mobile-app/pull/4), [#5](https://github.com/upc-pre-202620-1asi0732-9100-carestacks/carestacks-mobile-app/pull/5), [#6](https://github.com/upc-pre-202620-1asi0732-9100-carestacks/carestacks-mobile-app/pull/6), [#7](https://github.com/upc-pre-202620-1asi0732-9100-carestacks/carestacks-mobile-app/pull/7) y [#8](https://github.com/upc-pre-202620-1asi0732-9100-carestacks/carestacks-mobile-app/pull/8).
+
+#### Entorno de ejecución
+
+La implementación y el CI usan Flutter 3.44.9 y Dart 3.12.2. El workflow fija Flutter 3.44.9 para que las validaciones sean reproducibles. El modo de datos se controla mediante `--dart-define=USE_FAKE=true`: en ese modo la aplicación usa implementaciones locales en memoria que simulan al servidor. Con `USE_FAKE=false`, usa los adaptadores HTTP y la URL configurada mediante `--dart-define=API_BASE_URL`.
+
+Las pruebas automatizadas ejercitan las implementaciones locales con datos sintéticos. No se registró una ejecución manual de los flujos contra un backend real ni en un emulador o dispositivo Android. Tampoco se adjuntaron capturas o un video de una ejecución manual.
+
+#### Arquitectura de la implementación
+
+El contrato está centralizado en `agenda_contract.dart` y define las interfaces `AgendaRepository`, `SyncChannel`, `NotificationPrefsRepository` y `TrackingSink`, junto con los modelos y códigos de eventos. Las implementaciones HTTP y locales se conectan desde `AgendaBindings`, según el valor de `USE_FAKE`.
+
+`FakeAgendaRepository` simula el comportamiento del servidor: mantiene un reloj propio, asigna una variante A o B por círculo, rechaza Deshacer una vez vencidos los 10 segundos, conserva el historial y guarda las acciones en un log de auditoría en memoria. Las acciones usan un `actionId` UUID generado por el cliente; los reintentos reutilizan ese identificador y no duplican registros. En el modo HTTP, la variante se consulta al repositorio; el cliente no asigna la variante experimental por sí mismo.
+
+#### Trazabilidad
+
+Los cambios se integraron mediante ramas feature y pull requests hacia `develop`:
+
+| Flujo | Historia/tarea | Pull request |
+|---|---|---|
+| Base de contrato, repositorios locales y tracking | Base común | [#4](https://github.com/upc-pre-202620-1asi0732-9100-carestacks/carestacks-mobile-app/pull/4) |
+| Confirmación sostenida | US-01, S1-11 | [#5](https://github.com/upc-pre-202620-1asi0732-9100-carestacks/carestacks-mobile-app/pull/5) |
+| Deshacer | US-05, S1-23 | [#6](https://github.com/upc-pre-202620-1asi0732-9100-carestacks/carestacks-mobile-app/pull/6) |
+| Cierre con motivo | US-07, S1-08 | [#7](https://github.com/upc-pre-202620-1asi0732-9100-carestacks/carestacks-mobile-app/pull/7) |
+| Sincronización y preferencias | TS-01, S1-16 y S1-19; US-06, S2-11 | [#8](https://github.com/upc-pre-202620-1asi0732-9100-carestacks/carestacks-mobile-app/pull/8) |
+
+#### Confirmación por pulsación sostenida
+
+En la variante B, el cuidador debe mantener presionado el botón durante un segundo. Un anillo animado muestra el progreso; si suelta antes, la acción se cancela y el indicador vuelve a cero. Al completar el segundo, la aplicación genera una respuesta háptica y llama a `AgendaRepository.confirm(eventId, actionId)`. En la variante A se conserva el botón de un toque. Ambas variantes registran `MED_CONFIRMED`.
+
+El control incluye `Semantics` con una acción alternativa para lectores de pantalla y mantiene un tamaño táctil mínimo de 48 dp.
+
+**Evidencia visual pendiente:** no se adjuntaron capturas de las variantes A o B. Insertar aquí las capturas reales una vez que se ejecute la aplicación en un emulador o dispositivo Android.
+
+#### Deshacer durante 10 segundos
+
+Después de confirmar, la interfaz muestra un banner con cuenta regresiva calculada a partir de `confirmedAt` y `undoDeadline` recibidos en el resultado de confirmación. Al tocar Deshacer, llama a `AgendaRepository.undo(originalActionId, actionId)` y presenta la respuesta del repositorio, incluido el error cuando la ventana expiró o falla la red. La confirmación original permanece en el historial.
+
+La acción emite `UNDO_TRIGGERED`. Las pruebas usan `fake_async` para avanzar el reloj simulado: Deshacer funciona a los 9 segundos, se rechaza a los 11 segundos y un reintento con el mismo `actionId` no duplica el registro.
+
+**Evidencia visual pendiente:** no se adjuntó una captura del banner de Deshacer.
+
+#### Cierre con motivo
+
+El botón Resolver abre una hoja inferior con motivos codificados y sin texto libre:
+
+- `PATIENT_REFUSED`
+- `UNAVAILABLE`
+- `OTHER_CAREGIVER_DID`
+- `MEDICATION_UNAVAILABLE`
+- `OTHER`
+
+El flujo llama a `AgendaRepository.resolveWithReason(eventId, reasonCode, actionId)` y emite `MED_RESOLVED_WITH_REASON`. No se contabiliza como confirmación ni emite `MED_CONFIRMED`; su comportamiento es el mismo en las variantes A y B. Las pruebas cubren el reintento idempotente y la propagación de errores de autorización, incluidos 401 y 403.
+
+**Evidencia visual pendiente:** no se adjuntó una captura del selector de motivos.
+
+#### Sincronización
+
+En el modo local, `FakeSyncChannel` expone un flujo de eventos de Agenda. La tarjeta se actualiza al recibir un cambio simulado desde otra sesión. La pantalla de debug incluye el botón «Simular otra sesión confirma». Al reconectar, la aplicación vuelve a solicitar el estado al servidor y no crea acciones de auditoría locales por ese cambio observado. El flujo emite `SYNC_STATE_OBSERVED`.
+
+La sincronización se verificó con pruebas de widget y el canal simulado; no se probó con dos dispositivos físicos ni con un backend real.
+
+**Evidencia visual pendiente:** no se adjuntó una captura de la actualización por cambio externo.
+
+#### Preferencias de notificación
+
+La pantalla de preferencias consulta el permiso del sistema mediante `permission_handler` 12.0.3 y revalida su estado al volver a primer plano (`AppLifecycleState.resumed`). Si el sistema no permite conocer el estado, la interfaz muestra «desconocido» y no asume que el permiso está activo. Revocar el permiso no bloquea las acciones de Agenda. Los cambios de preferencia emiten `NOTIFICATION_PREFERENCE_CHANGED`.
+
+**Evidencia visual pendiente:** no se adjuntó una captura de la pantalla de preferencias.
+
+#### Tracking y auditoría
+
+Los eventos implementados son `MED_CONFIRMED`, `UNDO_TRIGGERED`, `MED_RESOLVED_WITH_REASON`, `NOTIFICATION_PREFERENCE_CHANGED` y `SYNC_STATE_OBSERVED`. Cada evento incluye `experimentId`, `variantGroup`, `circleId` y `participantId` seudónimos, `eventId` UUID, timestamp UTC, versión de aplicación `0.1.0` y plataforma `mobile`.
+
+`TrackingService` valida que la variante sea `a` o `b` y rechaza propiedades sensibles como nombres, diagnósticos, texto de medicación, títulos, descripciones, notas, correo y teléfono. En modo fake, el panel de debug permite observar el log de auditoría en memoria.
+
+**Evidencia visual pendiente:** no se adjuntó una captura del panel de auditoría.
+
+#### Pruebas y validación
+
+La validación final del PR #8 se ejecutó en [GitHub Actions](https://github.com/upc-pre-202620-1asi0732-9100-carestacks/carestacks-mobile-app/actions/runs/46312305550). El workflow completó correctamente `flutter analyze`, `flutter test` y la compilación del APK Android debug. En la ejecución local de `flutter test --no-pub` pasaron las 32 pruebas; `dart analyze` reportó «No issues found».
+
+Las pruebas automatizadas cubren la cancelación de la pulsación antes de un segundo, la confirmación al completar un segundo, la presentación de controles según variante, idempotencia por `actionId`, la ventana de Deshacer de 10 segundos con `fake_async`, los motivos fijos, la ausencia de `MED_CONFIRMED` al resolver, la sincronización simulada, las preferencias de notificación y las propiedades comunes del tracking.
+
+No se registraron pruebas manuales en emulador o dispositivo Android. La evidencia presentada acredita las validaciones automatizadas y la compilación del CI; no acredita una evaluación de uso con cuidadores ni resultados de métricas del experimento.
+
+#### Contrato de API propuesto
+
+La confirmación usa `PATCH /api/agenda/{id}/confirm`, ruta existente según el alcance del proyecto. El contrato de la aplicación también define `POST /api/agenda/{id}/undo` y `POST /api/agenda/{id}/resolve`, además de rutas propuestas para consultar la variante, sincronización, preferencias y envío de tracking.
+
+Las rutas y los payloads de Undo, Resolve, variante, sincronización, preferencias y tracking son propuestas pendientes de validación con el equipo de backend. No se verificó en esta sesión que estén implementadas en el servidor. La aplicación HTTP está preparada para consumirlas usando `API_BASE_URL`; la validación final se hizo con las implementaciones fake.
+
+#### Limitaciones
+
+La validación automatizada se realizó con datos sintéticos y repositorios fake; no se ejecutó contra un backend real. No se adjuntaron capturas de pantalla ni video de una ejecución manual en Android. Las rutas propuestas y sus payloads deben validarse con el equipo de backend antes de considerar esos flujos confirmados en producción.
+
+La evidencia acredita el funcionamiento de los flujos en pruebas automatizadas y que la aplicación compila; no representa resultados de uso con cuidadores ni una evaluación de métricas del experimento.
+
+#### Video
+
+
 ##### 8.3.3.5. Implemented To-Be RESTful API and/or Serverless Backend Evidence
 
 ##### 8.3.3.6. Team Collaboration Insights
