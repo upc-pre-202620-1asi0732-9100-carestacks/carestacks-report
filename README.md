@@ -4210,13 +4210,15 @@ Las declaraciones que recogen las grabaciones de §6.3.2 sustentan el análisis 
 
 ##### Protocolo de subsanación del AV2
 
-**Objetivo general.** Evaluar la facilidad de uso, comprensión, navegación y accesibilidad de CareConnect con entrevistas semiestructuradas y tareas guiadas sobre las pantallas de la aplicación. Se revisará si los participantes localizan funciones principales, distinguen actividades pendientes y confirmadas, reconocen la confirmación, interpretan notificaciones, comprenden los permisos y pueden leer textos e identificar controles. Los hallazgos comprobados se relacionarán con las heurísticas de Jakob Nielsen.
+**Objetivo general.** Explorar la facilidad de uso, la comprensión, la navegación y la accesibilidad de CareConnect. Las entrevistas abordaron la ubicación de las funciones principales, los estados y la confirmación de actividades, las notificaciones, los permisos y la legibilidad de textos y controles.
 
-**Aplicación del guion.** Presentar CareConnect y su propósito brevemente. Mostrar las pantallas relevantes y pedir al participante que intente cada tarea antes de ayudarlo. Formular preguntas breves y registrar por separado lo que dijo y lo que hizo. Para cada tarea registrar pantalla, primer intento, resultado observable, ayuda, dificultades de navegación o lectura, explicación del participante, evidencia y tiempo si se midió. Cuando una tarea no se observe, dejar su resultado pendiente.
+**Entrevistas realizadas.** Se realizaron cuatro entrevistas guiadas y semiestructuradas, dos por segmento. El guion recogió percepciones, dificultades y sugerencias sobre la aplicación. Cuando una persona indicó que había encontrado una función o comprendido un estado, su respuesta se registró como autoinforme. Las grabaciones respaldan esas declaraciones y dejan pendiente verificar el desempeño en tareas observadas.
+
+**Tareas de usabilidad propuestas.** Las tablas de cada segmento describen tareas para una prueba posterior. En esa prueba se solicitará un primer intento sin ayuda y se registrarán la pantalla, el resultado observable, la ayuda requerida, las dificultades y el tiempo cuando se mida.
 
 ###### Segmento 1. Cuidadores de pacientes geriátricos
 
-Participantes previstos: Samuel Alzamora y Nicolle Raffo.
+Participantes entrevistados: Samuel Alzamora y Nicolle Raffo.
 
 1. Después de revisar CareConnect, ¿qué te pareció la aplicación?
 2. ¿Te resultó fácil entender la pantalla principal?
@@ -4233,7 +4235,7 @@ Participantes previstos: Samuel Alzamora y Nicolle Raffo.
 13. ¿Qué mejorarías de CareConnect?
 14. Del 1 al 5, ¿qué tan fácil te pareció utilizar CareConnect?
 
-| Tarea | Acción solicitada |
+| Tarea propuesta | Acción |
 |---|---|
 | T1 | Localizar la próxima actividad en Agenda. |
 | T2 | Identificar el estado de una actividad. |
@@ -4244,7 +4246,7 @@ Participantes previstos: Samuel Alzamora y Nicolle Raffo.
 
 ###### Segmento 2. Pacientes geriátricos
 
-Participantes previstas: Nelly Ramírez y Lupe Ramírez.
+Participantes entrevistadas: Nelly Ramírez y Lupe Ramírez.
 
 1. Después de ver CareConnect, ¿qué le pareció la aplicación?
 2. ¿Le resultó fácil entender la pantalla principal?
@@ -4261,7 +4263,7 @@ Participantes previstas: Nelly Ramírez y Lupe Ramírez.
 13. ¿Qué mejoraría de CareConnect?
 14. Del 1 al 5, ¿qué tan fácil le pareció utilizarla?
 
-| Tarea | Acción solicitada |
+| Tarea propuesta | Acción |
 |---|---|
 | T1 | Encontrar la siguiente actividad del día. |
 | T2 | Identificar si una actividad está pendiente. |
@@ -4278,14 +4280,14 @@ Se analizaron cuatro entrevistas guiadas de CareConnect, dos del segmento de cui
 
 ##### Evidencia audiovisual de las entrevistas de subsanación del AV2
 
-La [carpeta de evidencias del AV2 en OneDrive](https://upcedupe-my.sharepoint.com/:f:/g/personal/u20221g099_upc_edu_pe/IgAuGifFSr34S5HzeTkhn_oXAUxgrehk2ZEhE3hWiOQNwGs?e=7LRwJa) reúne tres archivos M4A y un MP4. El responsable del proyecto confirmó la correspondencia. Los nombres de la tabla son los de las copias identificadas para el análisis, cuyo contenido coincide byte a byte con las grabaciones originales.
+La [carpeta de evidencias del AV2 en OneDrive](https://upcedupe-my.sharepoint.com/:f:/g/personal/u20221g099_upc_edu_pe/IgAuGifFSr34S5HzeTkhn_oXAUxgrehk2ZEhE3hWiOQNwGs?e=7LRwJa) reúne tres archivos M4A y un MP4. El responsable del proyecto confirmó la correspondencia. La tabla vincula cada archivo original con la copia de nombre normalizado usada en el análisis. El contenido de las copias coincide byte a byte con las grabaciones originales.
 
-| Código | Participante | Segmento | Formato | Archivo identificado | Duración técnica |
-|---|---|---|---|---|---|
-| AV2-C01 | Samuel Alzamora | Cuidador | MP4 | `AV2-C01_Samuel_Alzamora.mp4` | 05:39 |
-| AV2-C02 | Nicolle Raffo | Cuidadora | M4A | `AV2-C02_Nicolle_Raffo.m4a` | 06:12 |
-| AV2-P01 | Nelly Ramírez | Paciente geriátrica | M4A | `AV2-P01_Nelly_Ramirez.m4a` | 07:33 |
-| AV2-P02 | Lupe Ramírez | Paciente geriátrica | M4A | `AV2-P02_Lupe_Ramirez.m4a` | 08:10 |
+| Código | Participante | Segmento | Formato | Archivo original | Archivo normalizado | Duración técnica |
+|---|---|---|---|---|---|---|
+| AV2-C01 | Samuel Alzamora | Cuidador | MP4 | `2026-11-28 23-29-04.mp4` | `AV2-C01_Samuel_Alzamora.mp4` | 05:39 |
+| AV2-C02 | Nicolle Raffo | Cuidadora | M4A | `Perú chiken & grill 2.m4a` | `AV2-C02_Nicolle_Raffo.m4a` | 06:12 |
+| AV2-P01 | Nelly Ramírez | Paciente geriátrica | M4A | `Morales Bermúdez.m4a` | `AV2-P01_Nelly_Ramirez.m4a` | 07:33 |
+| AV2-P02 | Lupe Ramírez | Paciente geriátrica | M4A | `Perú chiken & grill.m4a` | `AV2-P02_Lupe_Ramirez.m4a` | 08:10 |
 
 La duración corresponde al archivo. La fecha de cada sesión y la versión exacta de CareConnect quedan sin acreditar. Las marcas referencian declaraciones. Los audios carecen de registro visual y en los fotogramas revisados del MP4 se ve la videollamada, por lo que los recorridos mencionados se consignan como autoinformes.
 
