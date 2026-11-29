@@ -6484,6 +6484,50 @@ El [desglose verificable](assets/experiments/av2-completion-2026-11-08/planning-
 
 ##### 8.3.3.6. Team Collaboration Insights
 
+Durante el TB2, el equipo CareStacks continuó el trabajo colaborativo de CareConnect mediante los repositorios de GitHub utilizados para el desarrollo y documentación del producto.
+
+El análisis corresponde a la actividad registrada entre el 10 y el 29 de noviembre de 2026. Las capturas de Pulse muestran la ventana de un mes de GitHub, del 29 de octubre al 29 de noviembre, por lo que sus totales incluyen también actividad del AV2.
+
+###### Backend RESTful API
+
+![Backend TB2 Insights](assets/Insights-backend-tb2.png)
+
+*Figura 36. Estadísticas de colaboración del repositorio Backend RESTful API durante el TB2.*
+
+Durante el TB2, el repositorio del backend registró 2 commits de un integrante, excluyendo merges, orientados al módulo de experimentación To-Be y a sus pruebas. Al momento de la captura, estos cambios se encontraban en ramas de trabajo y no se habían integrado en `main`.
+
+Estos resultados evidencian actividad de desarrollo del backend To-Be durante el período evaluado.
+
+###### Native Mobile Application
+
+![Mobile TB2 Insights](assets/Insights-mobile-tb2.png)
+
+*Figura 37. Estadísticas de colaboración del repositorio Native Mobile Application durante el TB2.*
+
+Durante el TB2, el repositorio móvil registró 19 commits de un integrante, excluyendo merges, y 5 Pull Requests fusionadas en `develop`, sobre los flujos To-Be de confirmación, deshacer, cierre con motivo, sincronización y preferencias. Al momento de la captura, estos cambios no se habían integrado en `main`.
+
+La actividad registrada evidencia el desarrollo de la aplicación móvil To-Be, aunque la participación directa durante este período estuvo concentrada en un integrante.
+
+###### Project Report
+
+![Report TB2 Insights](assets/insights_report_commitsTB2.png)
+
+*Figura 38. Estadísticas de colaboración del repositorio Project Report durante el TB2.*
+
+![Report TB2 Network](assets/insights_report_branchsTB2.png)
+
+*Figura 39. Ramas del repositorio Project Report durante el TB2.*
+
+Durante el TB2, hasta el momento de la captura, el repositorio del informe registró 25 commits de cuatro integrantes, excluyendo merges, distribuidos en las ramas `develop`, `chapter-8`, `fix/av2-observaciones` y `feature/tb2-backend-evidence`. El gráfico muestra que estos cambios aún no se habían integrado en `main`.
+
+Estos resultados evidencian la participación de cuatro integrantes en la documentación del proyecto durante el TB2.
+
+###### Collaboration Analysis
+
+Los resultados muestran diferencias en la distribución de las contribuciones entre los repositorios. Durante el TB2, el informe presenta actividad de cuatro integrantes, mientras que el backend y la aplicación móvil registran un autor cada uno. Esta distribución puede relacionarse con la especialización de responsabilidades del equipo, aunque requiere contrastarse con el historial de commits y los Sprint Backlogs para identificar las contribuciones específicas de cada integrante.
+
+Las capturas TB2 cubren backend, aplicación móvil e informe. La web, la Landing Page y la aplicación Android no registran commits durante este período, por lo que no se incluyen capturas nuevas. La evidencia de entregas anteriores se conserva en la sección 5.2.7. Los conteos de commits no equivalen por sí solos a horas de trabajo, calidad o valoración individual.
+
 #### 8.3.4. To-Be Validation Interviews
 
 ##### 8.3.4.1. Diseño de Entrevistas
