@@ -6538,29 +6538,30 @@ Esta sección presenta el Video About-the-Team, en el que el equipo CareStacks r
 
 **Captura del Video:**
 
+<a href="https://youtu.be/07tlk1HxO94"><img src="assets/about-the-team/video-about-the-team-tb2.png" alt="Screenshot del video About-the-Team TB2" width="480"/></a>
+
 #### Información del Video
 
 | Atributo | Contenido |
 |---|---|
-| **Duración** | |
-| **Microsoft Stream** | |
-| **YouTube** | |
+| **Duración** | 00:09:17 |
+| **Microsoft Stream** | [Ver About-the-Team TB2 en Microsoft Stream](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202415495_upc_edu_pe/IQD4OOKxK3tURoyYz8krsx68Ab1uNnTO89U5xC6SVo9EqMw?e=U6qO14) |
+| **YouTube** | [Ver About-the-Team TB2 en YouTube](https://youtu.be/07tlk1HxO94) |
 
 #### Pauta de Secuencias de Contenido
 
-Tiempos estimados, sujetos al video editado.
+Tiempos del video publicado.
 
 | Sección | Inicio (hh:mm:ss) |
 |---|---|
 | Introducción | 00:00:00 |
-| Contexto del proyecto | 00:00:58 |
-| Proceso de trabajo | 00:01:58 |
-| Testimonio – Javier Nikaido | 00:04:49 |
-| Testimonio – Angela Espinoza | 00:05:49 |
-| Testimonio – Matias Salcedo | 00:06:50 |
-| Testimonio – Alonso Muñiz | 00:07:51 |
-| Testimonio – Santiago Baldeon | 00:08:50 |
-| Cierre | 00:09:50 |
+| Contexto del proyecto | 00:00:19 |
+| Proceso de trabajo | 00:00:58 |
+| Testimonio – Javier Nikaido | 00:04:35 |
+| Testimonio – Angela Espinoza | 00:05:35 |
+| Testimonio – Matias Salcedo | 00:06:32 |
+| Testimonio – Alonso Muñiz | 00:07:22 |
+| Testimonio – Santiago Baldeon | 00:08:30 |
 
 #### Resumen del Video
 
@@ -6666,3 +6667,4 @@ Vercel. (s. f.). *Deploying Git repositories with Vercel*. Recuperado el 8 de no
 | TB1 | Video de exposición | [Ver exposición TB1](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202319881_upc_edu_pe/IQA9unyXf7GAS7Hj7D1HUpNHATNj-KI3ciqOrg7tZizpxVQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=OWQiRK) |
 | AV2 | Video de exposición | [Ver exposición AV2 en Microsoft Stream](https://upcedupe-my.sharepoint.com/personal/u20221g099_upc_edu_pe/_layouts/15/stream.aspx?id=%2Fpersonal%2Fu20221g099%5Fupc%5Fedu%5Fpe%2FDocuments%2FEXPOSICION%20AV2%2FCareConnect%5FAV2%5FFINAL%2Emp4&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview%2E1f355e74%2D6a1d%2D43df%2D80a6%2Dffc4b34f62b5) |
 | TB2 | Video de exposición | |
+| TB2 | Video About-the-Team | [Ver About-the-Team TB2 en Microsoft Stream](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202415495_upc_edu_pe/IQD4OOKxK3tURoyYz8krsx68Ab1uNnTO89U5xC6SVo9EqMw?e=U6qO14) |
