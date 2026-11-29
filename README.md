@@ -130,6 +130,11 @@ AV2:
 <img src="assets/Insights-report.png">
 <img src="assets/Insights-network.png">
 
+TB2:
+
+<img src="assets/insights_report_commitsTB2.png">
+<img src="assets/insights_report_branchsTB2.png">
+
 ## Tabla de Contenidos
 
 <!-- 4 niveles. Verificar los anclajes (#) antes de cada entrega: GitHub genera el ancla a partir del texto del título. -->
