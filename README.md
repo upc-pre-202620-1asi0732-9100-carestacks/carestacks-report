@@ -4208,6 +4208,70 @@ Esta sección reúne las entrevistas de validación de CareConnect documentadas 
 
 #### 6.3.1. Diseño de Entrevistas
 
+##### Protocolo de subsanación del AV2
+
+**Objetivo general.** Evaluar la facilidad de uso, comprensión, navegación y accesibilidad de CareConnect con entrevistas semiestructuradas y tareas guiadas sobre las pantallas de la aplicación. Se revisará si los participantes localizan funciones principales, distinguen actividades pendientes y confirmadas, reconocen la confirmación, interpretan notificaciones, comprenden los permisos y pueden leer textos e identificar controles. Los hallazgos comprobados se relacionarán con las heurísticas de Jakob Nielsen.
+
+**Aplicación del guion.** Presentar CareConnect y su propósito brevemente. Mostrar las pantallas relevantes y pedir al participante que intente cada tarea antes de ayudarlo. Formular preguntas breves y registrar por separado lo que dijo y lo que hizo. Para cada tarea registrar pantalla, primer intento, resultado observable, ayuda, dificultades de navegación o lectura, explicación del participante, evidencia y tiempo si se midió. Cuando una tarea no se observe, dejar su resultado pendiente.
+
+###### Segmento 1. Cuidadores de pacientes geriátricos
+
+Participantes previstos: Samuel Alzamora y Nicolle Raffo.
+
+1. Después de revisar CareConnect, ¿qué te pareció la aplicación?
+2. ¿Te resultó fácil entender la pantalla principal?
+3. ¿Pudiste encontrar la próxima actividad del paciente?
+4. ¿Se distingue cuáles actividades están pendientes y cuáles ya fueron realizadas?
+5. ¿Qué te pareció la función para confirmar una actividad?
+6. ¿Qué opinas de las notificaciones?
+7. ¿Te resultó fácil encontrar la sección de notificaciones?
+8. ¿Qué te pareció la opción para compartir el perfil del paciente?
+9. ¿Se entiende quién puede acceder a la información del paciente?
+10. ¿Qué opinas del tamaño de los botones y los íconos?
+11. ¿Hubo alguna función que te resultara difícil de utilizar?
+12. ¿Cuál fue la función que más te gustó?
+13. ¿Qué mejorarías de CareConnect?
+14. Del 1 al 5, ¿qué tan fácil te pareció utilizar CareConnect?
+
+| Tarea | Acción solicitada |
+|---|---|
+| T1 | Localizar la próxima actividad en Agenda. |
+| T2 | Identificar el estado de una actividad. |
+| T3 | Localizar la sección de notificaciones. |
+| T4 | Identificar una alerta importante. |
+| T5 | Encontrar la función de compartir perfil. |
+| T6 | Explicar qué información puede consultar otro cuidador autorizado. |
+
+###### Segmento 2. Pacientes geriátricos
+
+Participantes previstas: Nelly Ramírez y Lupe Ramírez.
+
+1. Después de ver CareConnect, ¿qué le pareció la aplicación?
+2. ¿Le resultó fácil entender la pantalla principal?
+3. ¿Pudo encontrar su próxima actividad?
+4. ¿Pudo identificar las actividades pendientes?
+5. ¿Qué le pareció la opción para confirmar una actividad?
+6. ¿Qué opina de los recordatorios de medicamentos?
+7. ¿Las notificaciones le parecieron claras?
+8. ¿Qué le parecieron los textos y los íconos?
+9. ¿Le gustaría que la aplicación tuviera alguna ayuda?
+10. ¿Qué le parece compartir información con un familiar autorizado?
+11. ¿Cuál fue la función que más le gustó?
+12. ¿Hubo alguna función que le resultara difícil de comprender?
+13. ¿Qué mejoraría de CareConnect?
+14. Del 1 al 5, ¿qué tan fácil le pareció utilizarla?
+
+| Tarea | Acción solicitada |
+|---|---|
+| T1 | Encontrar la siguiente actividad del día. |
+| T2 | Identificar si una actividad está pendiente. |
+| T3 | Localizar la opción para confirmar una actividad. |
+| T4 | Reconocer un recordatorio de medicamento. |
+| T5 | Interpretar la información presentada en una notificación. |
+| T6 | Identificar botones o íconos y explicar su función. |
+
+##### Diseño documentado como antecedente
+
 **Objetivo:** Validar la facilidad de uso, comprensión y utilidad de las principales funcionalidades de CareConnect mediante entrevistas breves de aproximadamente 5 minutos.
 
 **Participantes:** Se cuenta con seis entrevistas previas, distribuidas en cuatro cuidadores de pacientes geriátricos y dos pacientes geriátricos. Las sesiones documentadas tuvieron una duración aproximada de tres a cuatro minutos.
@@ -4233,6 +4297,28 @@ Esta sección reúne las entrevistas de validación de CareConnect documentadas 
 **Registro de resultados:** Se documentarán las tareas completadas, las dificultades observadas y las respuestas de los participantes. Las entrevistas anteriores aportan comentarios sobre el prototipo, pero no registran resultados individuales de las tareas anteriores ni puntuaciones numéricas de facilidad de uso.
 
 #### 6.3.2. Registro de Entrevistas
+
+##### Registro de subsanación del AV2
+
+Se prevén cuatro entrevistas. Su realización sigue sin confirmar y hay cero sesiones con evidencia original verificada para esta actualización. Las fechas se consignarán según el respaldo de cada sesión. Las realizadas después de la semana 12 se identificarán como evidencia de subsanación posterior.
+
+| Código | Participante de referencia | Segmento | Fecha real | Modalidad | Duración | Versión o prototipo | Estado de la evidencia |
+|---|---|---|---|---|---|---|---|
+| AV2-C01 | Samuel Alzamora | Cuidadores de pacientes geriátricos | Pendiente | Pendiente | Pendiente | Pendiente | Fuente original pendiente de cotejo |
+| AV2-C02 | Nicolle Raffo | Cuidadores de pacientes geriátricos | Pendiente | Pendiente | Pendiente | Pendiente | Fuente original y grafía del nombre pendientes de cotejo |
+| AV2-P01 | Nelly Ramírez | Pacientes geriátricos | Pendiente | Pendiente | Pendiente | Pendiente | Fuente original y correspondencia con la sesión de subsanación pendientes de cotejo |
+| AV2-P02 | Lupe Ramírez | Pacientes geriátricos | Pendiente | Pendiente | Pendiente | Pendiente | Fuente original pendiente de cotejo |
+
+| Código | Preguntas realizadas | Declaraciones del participante | Observaciones del evaluador | Interpretación posterior | Facilidad (1 a 5) | Referencia y limitaciones |
+|---|---|---|---|---|---|---|
+| AV2-C01 | Pendiente | Pendiente | Pendiente | Pendiente | Pendiente | Pendiente de contar con el respaldo de la sesión |
+| AV2-C02 | Pendiente | Pendiente | Pendiente | Pendiente | Pendiente | Pendiente de contar con el respaldo de la sesión |
+| AV2-P01 | Pendiente | Pendiente | Pendiente | Pendiente | Pendiente | Pendiente de verificar la fecha, el propósito, el instrumento y el respaldo de esta sesión |
+| AV2-P02 | Pendiente | Pendiente | Pendiente | Pendiente | Pendiente | Pendiente de contar con el respaldo de la sesión |
+
+Al verificar cada respaldo, registrar las preguntas efectivamente realizadas, las respuestas originales o paráfrasis fieles y las acciones observadas. Documentar dificultades, aspectos positivos y mejoras sugeridas indicando si proceden del participante, de la observación o de una interpretación posterior. Usar el guion de §6.3.1 como instrumento previsto. El registro histórico de Nelly Ramírez corresponde al prototipo del curso 1ACC0238. Cualquier sesión de subsanación requiere un respaldo propio que identifique su fecha, propósito, instrumento y versión evaluada. Las entrevistas To-Be del TB2 se documentan en §8.3.4.
+
+##### Registro histórico del curso 1ACC0238
 
 Se recuperaron seis entrevistas de validación realizadas previamente sobre el prototipo de CareConnect. Los registros permiten analizar la utilidad percibida, la comprensión de las funcionalidades y las principales oportunidades de mejora.
 
@@ -4548,6 +4634,30 @@ Estos resultados corresponden a percepciones declaradas durante entrevistas sobr
 
 #### 6.3.3. Evaluaciones según heurísticas
 
+##### Evaluación de la subsanación del AV2
+
+La evaluación de la versión actual se sustentará en las sesiones verificadas de §6.3.2. Se revisarán las diez heurísticas de Nielsen y se registrará un hallazgo cuando exista una observación o declaración verificable relacionada con la pantalla o tarea. Las áreas por investigar incluyen confirmaciones, actividades pendientes y prioritarias, tamaño de controles, notificaciones, navegación, compartición de perfiles, permisos y ayuda contextual.
+
+**Matriz de hallazgos de la subsanación**
+
+| ID | Participante | Segmento | Pantalla o tarea | Evidencia observada | Problema identificado | Heurística relacionada | Severidad | Propuesta de mejora | Estado de validación |
+|---|---|---|---|---|---|---|---|---|---|
+| — | — | — | — | Pendiente de cotejo | — | — | No evaluado | — | Pendiente de evidencia |
+
+El guion de la matriz indica un campo pendiente o sin valor aplicable. Se registrarán los identificadores, el código de la sesión y el minuto de la grabación o la nota de observación al incorporar cada hallazgo. Se aplicará la escala de 0 a 4 documentada abajo. El nivel 0 requiere verificar que la situación evaluada no constituye un problema. Para declarar una mejora comprobada se requiere una nueva verificación.
+
+| Indicador de la subsanación | Resultado disponible |
+|---|---|
+| Entrevistas previstas | 4, dos por segmento |
+| Entrevistas realizadas | Pendiente de confirmar |
+| Entrevistas con evidencia original verificada | 0 |
+| Tareas observadas, tareas completadas y tasa de éxito | Pendiente de evidencia de los intentos |
+| Dificultades y distribución de facilidad percibida | Pendiente de evidencia |
+| Hallazgos registrados con evidencia de la subsanación | 0 |
+| Distribución por heurística y severidad | Pendiente de evaluación |
+
+##### Análisis histórico del curso 1ACC0238
+
 La evaluación según heurísticas permite identificar problemas de usabilidad en CareConnect mediante principios reconocidos de diseño de interfaces. Para este análisis se consideran las diez heurísticas de Jakob Nielsen, con especial atención a la claridad de las acciones, la navegación, la retroalimentación del sistema y la accesibilidad para cuidadores y pacientes geriátricos.
 
 La presente sección desarrolla un análisis secundario de las seis entrevistas de validación documentadas en la sección 6.3.2, correspondientes a cuatro cuidadores y dos pacientes geriátricos. Estas entrevistas provienen del proyecto realizado previamente en el curso 1ACC0238 - Aplicaciones para Dispositivos Móviles (2026-10), donde se evaluó la Landing Page y el prototipo de CareConnect.
@@ -4735,7 +4845,7 @@ Asimismo, el análisis permitió reconocer oportunidades de mejora en los acceso
 
 Las valoraciones históricas sirven para organizar las prioridades de revisión, pero no permiten concluir que los problemas persistan o se hayan solucionado en la versión actual. Una nueva inspección, acompañada de capturas, versiones identificadas y resultados observados, será necesaria para establecer severidades actuales y calcular las métricas de cumplimiento.
 
-La siguiente iteración deberá priorizar la comprobación de los hallazgos asociados con actividades esenciales de cuidado y registrar datos que permitan evaluar las mejoras de manera objetiva.
+La subsanación del AV2 priorizará la revisión de las actividades esenciales de cuidado con las cuatro sesiones previstas. El estado de la reevaluación se actualizará al cotejar los respaldos y registrar los resultados de las tareas.
 
 **Referencias metodológicas**
 
@@ -6061,49 +6171,49 @@ Las dos tarjetas comparten el catálogo de métricas de §8.2.2.1 y la escala ca
 
 ##### Experiment Card EXP-01: Confirmación reversible y sincronización
 
-**Anverso — Front**
+**Front**
 
-| Campo | Definición |
+| Field | Definition |
 |---|---|
-| Pregunta | ERQ-01: efecto de extender el botón existente con reversión y sincronización sobre la TCOM. |
-| Por qué | Las entrevistas describen incertidumbre entre cuidadores. Se necesita comprobar si el paquete propuesto mejora el registro oportuno y la consulta compartida. |
-| Hipótesis de trabajo | La variante B aumentará la TCOM al menos **15 puntos porcentuales** frente a A y alcanzará **TCOM ≥80 %**, manteniendo **UR ≤4 %** y **TNR ≤3 %**. Todos son umbrales iniciales de diseño. |
+| Question | ERQ-01: efecto de extender el botón existente con reversión y sincronización sobre la TCOM. |
+| Why | Las entrevistas describen incertidumbre entre cuidadores. Se necesita comprobar si el paquete propuesto mejora el registro oportuno y la consulta compartida. |
+| Working Hypothesis | La variante B aumentará la TCOM al menos **15 puntos porcentuales** frente a A y alcanzará **TCOM ≥80 %**, manteniendo **UR ≤4 %** y **TNR ≤3 %**. Todos son umbrales iniciales de diseño. |
 | Simplest Useful Thing | Extender la tarjeta de Agenda con pulsación de un segundo, reversión durante diez segundos y actualización de otras sesiones autorizadas. Utilizar la API Spring Boot y clientes Flutter, con auditoría común a A y B. |
-| Alcance de la conclusión | Se evalúa el paquete completo. Este diseño no permite atribuir un efecto por separado a pulsación, reversión o sincronización. |
+| Scope of Conclusion | Se evalúa el paquete completo. Este diseño no permite atribuir un efecto por separado a pulsación, reversión o sincronización. |
 
-**Reverso — Back**
+**Back**
 
-| Campo | Configuración propuesta |
+| Field | Proposed Configuration |
 |---|---|
-| Medidas | Primaria: **TCOM**. Secundaria: **TSC**, para comprobar que el estado llega a otra sesión. Salvaguardas: **UR** y **TNR**. Definiciones, fórmulas y metas en §8.2.2.1. |
+| Measures | Primaria: **TCOM**. Secundaria: **TSC**, para comprobar que el estado llega a otra sesión. Salvaguardas: **UR** y **TNR**. Definiciones, fórmulas y metas en §8.2.2.1. |
 | Control A | Botón actual de confirmación mediante REST y recarga del dashboard del emisor; otras sesiones consultan o actualizan su vista. Se añade únicamente la auditoría común. |
-| Variante B | Mismo contenido y agenda; añade pulsación sostenida, reversión y propagación de estados a otras sesiones con consentimiento vigente. |
-| Escala preliminar | Unidad: círculo de cuidado/paciente de prueba. Asignación 1:1; ventana de **14 días** por grupo. Objetivo calculado en §8.2.4: **138 círculos evaluables por grupo; reclutar 163 por grupo** con reserva de pérdida del 15 %. Exposición web/móvil registrada. Una ejecución con menor muestra se presenta como piloto y no acredita potencia confirmatoria. |
-| Regla de decisión | Proponer adopción solo si la diferencia B−A es positiva con **p<0.05**, alcanza ≥15 puntos porcentuales, TCOM de B ≥80 %, TSC de B ≥95 %, UR de B ≤4 % y TNR de B ≤3 %. La prueba debe respetar la asignación por círculo. |
-| Descarte / resultado inconcluso | Un efecto nulo o adverso y las correcciones observadas motivarán rediseño. Si falta muestra, seguimiento o calidad de auditoría, el resultado será **inconcluso**. Un resultado no significativo no demuestra igualdad ni confirma H0. |
+| Variant B | Mismo contenido y agenda; añade pulsación sostenida, reversión y propagación de estados a otras sesiones con consentimiento vigente. |
+| Preliminary Sample Size | Unidad: círculo de cuidado/paciente de prueba. Asignación 1:1; ventana de **14 días** por grupo. Objetivo calculado en §8.2.4: **138 círculos evaluables por grupo; reclutar 163 por grupo** con reserva de pérdida del 15 %. Exposición web/móvil registrada. Una ejecución con menor muestra se presenta como piloto y no acredita potencia confirmatoria. |
+| Decision Rule | Proponer adopción solo si la diferencia B−A es positiva con **p<0.05**, alcanza ≥15 puntos porcentuales, TCOM de B ≥80 %, TSC de B ≥95 %, UR de B ≤4 % y TNR de B ≤3 %. La prueba debe respetar la asignación por círculo. |
+| Rejection / Inconclusive Result | Un efecto nulo o adverso y las correcciones observadas motivarán rediseño. Si falta muestra, seguimiento o calidad de auditoría, el resultado será **inconcluso**. Un resultado no significativo no demuestra igualdad ni confirma H0. |
 
 ##### Experiment Card EXP-02: Avisos escalonados sobre registros pendientes
 
-**Anverso — Front**
+**Front**
 
-| Campo | Definición |
+| Field | Definition |
 |---|---|
-| Pregunta | ERQ-02: efecto de avisos 0/+15/+30 sobre LRMR y silenciamiento frente a un aviso único al minuto 0. |
-| Por qué | Se desconoce si insistir y avisar a otro cuidador ayuda a resolver registros pendientes sin saturar a los usuarios. Un registro pendiente no demuestra una omisión clínica. |
-| Hipótesis de trabajo | La variante B reducirá la **LRMR al menos 40 %** frente a A, con **TNR ≤3 %** y **NOR ≤5 %**. Son metas iniciales por contrastar. |
+| Question | ERQ-02: efecto de avisos 0/+15/+30 sobre LRMR y silenciamiento frente a un aviso único al minuto 0. |
+| Why | Se desconoce si insistir y avisar a otro cuidador ayuda a resolver registros pendientes sin saturar a los usuarios. Un registro pendiente no demuestra una omisión clínica. |
+| Working Hypothesis | La variante B reducirá la **LRMR al menos 40 %** frente a A, con **TNR ≤3 %** y **NOR ≤5 %**. Son metas iniciales por contrastar. |
 | Simplest Useful Thing | En un entorno de prueba, incorporar un aviso común al minuto 0 y habilitar solo en B un recordatorio al +15 y un aviso a co-cuidadores autorizados al +30 si el evento sigue sin resolverse. El emisor de avisos y su entrega efectiva son prerrequisitos por implementar y verificar. |
-| Límite de interpretación | Se mide la resolución de registros del software. No se demostrará una mejora de adherencia médica ni una reducción de daños clínicos mediante estas métricas. |
+| Interpretation Limitations | Se mide la resolución de registros del software. No se demostrará una mejora de adherencia médica ni una reducción de daños clínicos mediante estas métricas. |
 
-**Reverso — Back**
+**Back**
 
-| Campo | Configuración propuesta |
+| Field | Proposed Configuration |
 |---|---|
-| Medidas | Primaria: **LRMR**. Secundaria: **TNR**. Salvaguarda: **NOR**. Catálogo y tratamiento de eventos sin resolución en §8.2.2.1. |
+| Measures | Primaria: **LRMR**. Secundaria: **TNR**. Salvaguarda: **NOR**. Catálogo y tratamiento de eventos sin resolución en §8.2.2.1. |
 | Control A | Mismo cliente y contenido de Agenda; aviso instrumentado único en t0. Este control es una configuración experimental propuesta, no una afirmación de entrega push ya implementada en el As-Is. |
-| Variante B | Mismo aviso inicial; si sigue pendiente, aviso al cuidador a t0+15 min y a co-cuidadores con autorización vigente a t0+30 min. No incluye el paquete de EXP-01. |
-| Escala preliminar | Círculos y cuidadores distintos de EXP-01; asignación 1:1, ventana de **14 días** y seguimiento hasta t0+90 min. Objetivo condicional de §8.2.4: **112 círculos evaluables por grupo; reclutar 132 por grupo**, bajo el escenario supuesto de LRMR 25→15 min y reserva de pérdida del 15 %. Una muestra menor se informa como piloto. |
-| Regla de decisión | Proponer adopción si la LRMR de B es menor con **p<0.05**, la reducción relativa es ≥40 %, TNR de B ≤3 % y NOR de B ≤5 %. Si LRMR de A es cero, la reducción relativa no está definida y no se declara cumplida la meta. |
-| Descarte / resultado inconcluso | Si NOR supera 5 %, la propuesta no cumple su salvaguarda y requiere rediseño, aunque la latencia mejore. Si faltan eventos, entrega verificada o seguimiento, el resultado será inconcluso. No se extenderán umbrales clínicos a partir de esta prueba. |
+| Variant B | Mismo aviso inicial; si sigue pendiente, aviso al cuidador a t0+15 min y a co-cuidadores con autorización vigente a t0+30 min. No incluye el paquete de EXP-01. |
+| Preliminary Sample Size | Círculos y cuidadores distintos de EXP-01; asignación 1:1, ventana de **14 días** y seguimiento hasta t0+90 min. Objetivo condicional de §8.2.4: **112 círculos evaluables por grupo; reclutar 132 por grupo**, bajo el escenario supuesto de LRMR 25→15 min y reserva de pérdida del 15 %. Una muestra menor se informa como piloto. |
+| Decision Rule | Proponer adopción si la LRMR de B es menor con **p<0.05**, la reducción relativa es ≥40 %, TNR de B ≤3 % y NOR de B ≤5 %. Si LRMR de A es cero, la reducción relativa no está definida y no se declara cumplida la meta. |
+| Rejection / Inconclusive Result | Si NOR supera 5 %, la propuesta no cumple su salvaguarda y requiere rediseño, aunque la latencia mejore. Si faltan eventos, entrega verificada o seguimiento, el resultado será inconcluso. No se extenderán umbrales clínicos a partir de esta prueba. |
 
 ### 8.2. Experiment Design
 
