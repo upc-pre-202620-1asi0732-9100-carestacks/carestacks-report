@@ -6567,7 +6567,7 @@ Desde la perspectiva técnica, la revisión del diseño de base de datos permiti
 
 Finalmente, el AV2 permite orientar el proyecto hacia un proceso de mejora basado en evidencia, relacionando la calidad del software, la experiencia del usuario, las prácticas DevOps y la planificación experimental. Los criterios de éxito establecidos para CareConnect, como la reducción de errores de medicación, la disminución del tiempo de relevo y la retención de usuarios, requieren mediciones adicionales antes de determinar el cumplimiento de las hipótesis del producto. Por ello, resulta fundamental mantener una distinción clara entre funcionalidades diseñadas, pruebas ejecutadas y resultados efectivamente demostrados.
 
-#### Recomendaciones
+#### Recomendaciones AV2
 
 Como primera recomendación, se propone fortalecer la validación con participantes de ambos segmentos objetivo, utilizando tareas observables y métricas comparables. En particular, se deben evaluar los flujos de confirmación de medicación, consulta de actividades, recepción de alertas y compartición de perfiles. Se recomienda medir la tasa de éxito, el tiempo de ejecución, los errores cometidos y la facilidad de uso percibida. Asimismo, debe completarse la cantidad mínima de entrevistas requerida por segmento y acompañar los resultados con sus respectivas evidencias.
 
@@ -6576,6 +6576,18 @@ En cuanto a la evolución del producto, se recomienda priorizar las mejoras de u
 Desde el enfoque de arquitectura y calidad, se recomienda mantener la consistencia entre los diagramas de clases, el modelo de base de datos y la implementación de los servicios. Asimismo, deben verificarse las restricciones referenciales, las autorizaciones entre pacientes y cuidadores y la trazabilidad de las actividades de cuidado. Estas verificaciones deberán complementarse con pruebas automatizadas, análisis estático y mecanismos de monitoreo que permitan identificar fallos de manera oportuna.
 
 Finalmente, para las siguientes iteraciones del roadmap, se recomienda priorizar experimentos vinculados con las hipótesis de mayor relevancia para la propuesta de valor, particularmente la confirmación compartida de actividades y la coordinación entre cuidadores. Cada experimento debe establecer previamente sus condiciones, métricas, criterios de éxito y mecanismos de recopilación de datos. De esta manera, CareConnect podrá evolucionar a partir de resultados verificables y no únicamente de supuestos, favoreciendo decisiones fundamentadas sobre el desarrollo de nuevas funcionalidades y la mejora continua de la plataforma.
+
+#### Conclusiones generales
+El desarrollo de CareConnect permitió comprender mejor las dificultades que enfrentan los cuidadores y pacientes geriátricos al organizar sus actividades diarias. Las entrevistas documentadas mostraron interés por contar con una agenda compartida, recordatorios y mecanismos que permitan consultar el estado de las actividades. También se identificaron aspectos que requieren mejoras, especialmente en la visibilidad de las confirmaciones, la facilidad de navegación y la comprensión de las notificaciones.
+
+Durante el proyecto se avanzó en el diseño de la arquitectura, la implementación de funcionalidades y la preparación de experimentos para evaluar la propuesta. Sin embargo, todavía existen diferencias entre las funcionalidades desarrolladas, las que se han probado técnicamente y aquellas cuya efectividad debe comprobarse con usuarios. Por ello, los resultados actuales permiten identificar oportunidades de mejora, pero no demostrar todavía el cumplimiento de todas las hipótesis del producto.
+
+#### Recomendaciones generales
+Se recomienda priorizar las mejoras de usabilidad relacionadas con la confirmación de actividades, la opción de deshacer acciones y la claridad de los estados de la agenda. Estas funcionalidades forman parte del uso cotidiano de CareConnect y deben ser comprensibles tanto para cuidadores como para pacientes geriátricos.
+
+También es necesario continuar con las pruebas de usabilidad utilizando tareas concretas y registrando los resultados de cada participante. Esto permitirá comprobar si los cambios realizados realmente facilitan el uso de la aplicación y reducirán las decisiones basadas únicamente en opiniones.
+
+Finalmente, se recomienda completar la instrumentación y ejecutar los experimentos planificados, verificando previamente la sincronización entre dispositivos, el funcionamiento de las notificaciones y las restricciones de acceso. Los resultados permitirán decidir qué funcionalidades conviene mantener, modificar o desarrollar en las siguientes iteraciones.
 
 ### Video About-the-Team
 
