@@ -4300,36 +4300,36 @@ Participantes previstas: Nelly Ramírez y Lupe Ramírez.
 
 ##### Registro de subsanación del AV2
 
-Se recibieron cuatro grabaciones de las entrevistas de subsanación. La entrevista en video se identifica como la de Samuel Alzamora. Está pendiente cotejar cuál de los tres audios corresponde a cada participante restante. Las fechas se consignarán según el respaldo de cada sesión. Las realizadas después de la semana 12 se identificarán como evidencia de subsanación posterior.
+Se recibieron cuatro archivos originales de las entrevistas de subsanación. El video corresponde a Samuel Alzamora. La correspondencia de los tres audios con las demás participantes sigue pendiente de cotejo. Las fechas se consignarán según el respaldo de cada sesión. Las realizadas después de la semana 12 se identificarán como evidencia de subsanación posterior.
 
 ##### Evidencia audiovisual de las entrevistas de subsanación del AV2
 
-El [video recopilatorio publicado en YouTube](https://youtu.be/zDjg2kixkIo) reúne tres grabaciones de audio y una entrevista en video. Los tiempos indican el inicio de cada grabación en el recopilatorio.
+Las cuatro entrevistas originales se almacenan como archivos separados en la [carpeta de evidencias del AV2 en OneDrive](https://upcedupe-my.sharepoint.com/:f:/g/personal/u20221g099_upc_edu_pe/IgAuGifFSr34S5HzeTkhn_oXAUxgrehk2ZEhE3hWiOQNwGs?e=7LRwJa): tres grabaciones de audio M4A y una entrevista en video MP4.
 
-| Inicio | Grabación | Identificación |
-|---|---|---|
-| 00:05 | Entrevista de audio 01 | Pendiente de identificar |
-| 07:38 | Entrevista de audio 02 | Pendiente de identificar |
-| 15:48 | Entrevista de audio 03 | Pendiente de identificar |
-| 22:04 | Entrevista en video | Samuel Alzamora |
+| Código de entrevista | Participante | Segmento | Formato | Archivo de evidencia | Estado de verificación |
+|---|---|---|---|---|---|
+| AV2-C01 | Samuel Alzamora | Cuidadores de pacientes geriátricos | MP4 | Archivo de video en OneDrive, nombre pendiente de confirmar | Entrevista identificada. Contenido pendiente de revisión |
+| AV2-C02 | Nicolle Raffo | Cuidadores de pacientes geriátricos | M4A | Archivo de audio en OneDrive pendiente de cotejo | Correspondencia pendiente de verificar |
+| AV2-P01 | Nelly Ramírez | Pacientes geriátricos | M4A | Archivo de audio en OneDrive pendiente de cotejo | Correspondencia pendiente de verificar |
+| AV2-P02 | Lupe Ramírez | Pacientes geriátricos | M4A | Archivo de audio en OneDrive pendiente de cotejo | Correspondencia pendiente de verificar |
 
 ##### Fichas de las entrevistas de subsanación
 
 | Código | Participante de referencia | Segmento | Fecha real | Modalidad | Duración | Versión o prototipo | Estado de la evidencia |
 |---|---|---|---|---|---|---|---|
-| AV2-C01 | Samuel Alzamora | Cuidadores de pacientes geriátricos | Pendiente | Pendiente | Pendiente | Pendiente | Entrevista en video disponible desde 22:04 |
-| AV2-C02 | Nicolle Raffo | Cuidadores de pacientes geriátricos | Pendiente | Pendiente | Pendiente | Pendiente | Audios disponibles. Correspondencia y grafía del nombre pendientes de cotejo |
-| AV2-P01 | Nelly Ramírez | Pacientes geriátricos | Pendiente | Pendiente | Pendiente | Pendiente | Audios disponibles. Correspondencia con la sesión de subsanación pendiente de cotejo |
-| AV2-P02 | Lupe Ramírez | Pacientes geriátricos | Pendiente | Pendiente | Pendiente | Pendiente | Audios disponibles. Correspondencia con su sesión pendiente de cotejo |
+| AV2-C01 | Samuel Alzamora | Cuidadores de pacientes geriátricos | Pendiente | Pendiente | Pendiente | Pendiente | Entrevista identificada en el MP4 de OneDrive. Nombre del archivo pendiente de confirmar |
+| AV2-C02 | Nicolle Raffo | Cuidadores de pacientes geriátricos | Pendiente | Pendiente | Pendiente | Pendiente | Audios M4A en OneDrive. Correspondencia y grafía del nombre pendientes de cotejo |
+| AV2-P01 | Nelly Ramírez | Pacientes geriátricos | Pendiente | Pendiente | Pendiente | Pendiente | Audios M4A en OneDrive. Correspondencia con la sesión de subsanación pendiente de cotejo |
+| AV2-P02 | Lupe Ramírez | Pacientes geriátricos | Pendiente | Pendiente | Pendiente | Pendiente | Audios M4A en OneDrive. Correspondencia con su sesión pendiente de cotejo |
 
 | Código | Preguntas realizadas | Declaraciones del participante | Observaciones del evaluador | Interpretación posterior | Facilidad (1 a 5) | Referencia y limitaciones |
 |---|---|---|---|---|---|---|
-| AV2-C01 | Pendiente | Pendiente | Pendiente | Pendiente | Pendiente | Video recopilatorio desde 22:04. Transcripción y revisión de tareas pendientes |
-| AV2-C02 | Pendiente | Pendiente | Pendiente | Pendiente | Pendiente | Audio por identificar en el recopilatorio. Transcripción y revisión de tareas pendientes |
-| AV2-P01 | Pendiente | Pendiente | Pendiente | Pendiente | Pendiente | Audio por identificar en el recopilatorio. Fecha, propósito e instrumento de la sesión pendientes de verificar |
-| AV2-P02 | Pendiente | Pendiente | Pendiente | Pendiente | Pendiente | Audio por identificar en el recopilatorio. Transcripción y revisión de tareas pendientes |
+| AV2-C01 | Pendiente | Pendiente | Pendiente | Pendiente | Pendiente | MP4 original en OneDrive. Transcripción y revisión de tareas pendientes |
+| AV2-C02 | Pendiente | Pendiente | Pendiente | Pendiente | Pendiente | M4A por identificar en OneDrive. Transcripción y revisión de tareas pendientes |
+| AV2-P01 | Pendiente | Pendiente | Pendiente | Pendiente | Pendiente | M4A por identificar en OneDrive. Fecha, propósito e instrumento de la sesión pendientes de verificar |
+| AV2-P02 | Pendiente | Pendiente | Pendiente | Pendiente | Pendiente | M4A por identificar en OneDrive. Transcripción y revisión de tareas pendientes |
 
-Al verificar cada grabación, registrar la fecha real, la duración, los tiempos de referencia en el recopilatorio, las preguntas efectivamente realizadas, las respuestas originales o paráfrasis fieles y las acciones observadas. Documentar dificultades, aspectos positivos y mejoras sugeridas indicando si proceden del participante, de la observación o de una interpretación posterior. Usar el guion de §6.3.1 como instrumento previsto. El registro histórico de Nelly Ramírez corresponde al prototipo del curso 1ACC0238. Cualquier sesión de subsanación requiere un respaldo propio que identifique su fecha, propósito, instrumento y versión evaluada. Las entrevistas To-Be del TB2 se documentan en §8.3.4.
+Al verificar cada grabación, registrar la fecha real, la duración, los tiempos de referencia en el archivo original, las preguntas efectivamente realizadas, las respuestas originales o paráfrasis fieles y las acciones observadas. Documentar dificultades, aspectos positivos y mejoras sugeridas indicando si proceden del participante, de la observación o de una interpretación posterior. Usar el guion de §6.3.1 como instrumento previsto. El registro histórico de Nelly Ramírez corresponde al prototipo del curso 1ACC0238. Cualquier sesión de subsanación requiere un respaldo propio que identifique su fecha, propósito, instrumento y versión evaluada. Las entrevistas To-Be del TB2 se documentan en §8.3.4.
 
 ##### Registro histórico del curso 1ACC0238
 
@@ -4649,7 +4649,7 @@ Estos resultados corresponden a percepciones declaradas durante entrevistas sobr
 
 ##### Evaluación de la subsanación del AV2
 
-**Estado de la evidencia.** Se recibieron cuatro grabaciones y se publicó el video recopilatorio enlazado en §6.3.2. La entrevista en video está identificada como la de Samuel Alzamora. El cotejo de los tres audios con las participantes, las transcripciones, la revisión de tareas, los resultados individuales y el análisis heurístico siguen pendientes.
+**Estado de la evidencia.** Se proporcionaron cuatro archivos originales en la [carpeta de OneDrive de §6.3.2](#evidencia-audiovisual-de-las-entrevistas-de-subsanación-del-av2): tres audios M4A y un video MP4. El MP4 corresponde a Samuel Alzamora. Sigue pendiente cotejar qué archivo M4A corresponde a cada participante, incorporar las transcripciones individuales al informe, revisar las tareas, verificar las respuestas y completar la evaluación heurística de subsanación.
 
 La evaluación de la versión actual se sustentará en los resultados verificados de las sesiones de §6.3.2. Se revisarán las diez heurísticas de Nielsen y se registrará un hallazgo cuando exista una observación o declaración verificable relacionada con la pantalla o tarea. Las áreas por investigar incluyen confirmaciones, actividades pendientes y prioritarias, tamaño de controles, notificaciones, navegación, compartición de perfiles, permisos y ayuda contextual.
 
@@ -4664,8 +4664,8 @@ El guion de la matriz indica un campo pendiente o sin valor aplicable. Se regist
 | Indicador de la subsanación | Resultado disponible |
 |---|---|
 | Entrevistas previstas | 4, dos por segmento |
-| Grabaciones recibidas | 4 en el recopilatorio publicado, tres de audio y una en video |
-| Grabaciones identificadas | 1 en video. Los tres audios siguen pendientes de cotejo |
+| Archivos originales recibidos | 4 en OneDrive, tres M4A y un MP4 |
+| Entrevistas con grabación identificada | 1, Samuel Alzamora en el MP4. Los tres M4A siguen pendientes de cotejo |
 | Entrevistas con resultados individuales verificados | 0 |
 | Tareas observadas, tareas completadas y tasa de éxito | Pendiente de revisar las grabaciones y verificar los intentos |
 | Dificultades y distribución de facilidad percibida | Pendiente de verificar los resultados individuales |
