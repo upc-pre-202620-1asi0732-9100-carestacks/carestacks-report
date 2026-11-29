@@ -6564,11 +6564,6 @@ La confirmación usa `PATCH /api/agenda/{id}/confirm`, ruta existente según el 
 
 Las rutas y los payloads de Undo, Resolve, variante, sincronización, preferencias y tracking son propuestas pendientes de validación con el equipo de backend. No se verificó en esta sesión que estén implementadas en el servidor. La aplicación HTTP está preparada para consumirlas usando `API_BASE_URL`; la validación final se hizo con las implementaciones fake.
 
-#### Limitaciones
-
-La validación automatizada se realizó con datos sintéticos y repositorios fake; no se ejecutó contra un backend real. No se adjuntaron capturas de pantalla ni video de una ejecución manual en Android. Las rutas propuestas y sus payloads deben validarse con el equipo de backend antes de considerar esos flujos confirmados en producción.
-
-La evidencia acredita el funcionamiento de los flujos en pruebas automatizadas y que la aplicación compila; no representa resultados de uso con cuidadores ni una evaluación de métricas del experimento.
 
 #### Video
 
