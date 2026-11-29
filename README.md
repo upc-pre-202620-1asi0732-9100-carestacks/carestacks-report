@@ -6536,7 +6536,7 @@ ERQ-03 se aborda con una pregunta abierta sobre cómo se prepara un relevo y qu�
 
 ##### 8.3.4.2. Registro de Entrevistas
 
-Se cotejaron las cuatro grabaciones To-Be facilitadas por el responsable del proyecto, dos de cuidadoras y dos de pacientes geriátricas. Se comprobó la correspondencia con los códigos mediante los nombres de archivo y la presentación al inicio, se extrajeron metadatos de los contenedores y se transcribió el audio localmente. Las fichas presentan paráfrasis con tiempos aproximados desde el inicio de cada archivo. Los estados de consentimiento reflejan lo que consta en el material revisado. Se mantienen los códigos en el análisis. Los nombres que figuran en la tabla corresponden a los archivos facilitados.
+Se cotejaron las cuatro grabaciones To-Be facilitadas por el responsable del proyecto, dos de cuidadoras y dos de pacientes geriátricas. Se comprobó la correspondencia con los códigos mediante los nombres de archivo y la presentación al inicio, se extrajeron metadatos de los contenedores y se transcribió el audio localmente. Las fichas presentan paráfrasis con tiempos aproximados desde el inicio de cada archivo. El responsable del proyecto confirmó el consentimiento de participación de TB2-01, TB2-02, TB2-05 y TB2-06. Las fichas distinguen esa confirmación de las declaraciones que constan en las grabaciones. Se mantienen los códigos en el análisis. Los nombres que figuran en la tabla corresponden a los archivos facilitados.
 
 ###### Segmento 1. Cuidadoras de pacientes geriátricos
 
@@ -6552,7 +6552,7 @@ Se cotejaron las cuatro grabaciones To-Be facilitadas por el responsable del pro
 | **Fecha de sesión** | No acreditada. Fecha de creación del contenedor: 27/11/2026 07:35:55 UTC |
 | **Producto o material mostrado** | CareConnect, propuesta To-Be. Versión, pantallas y material exacto sin acreditar |
 | **Respaldo y verificación** | [Carpeta común de SharePoint](#evidencias-audiovisuales-de-las-entrevistas-to-be). Copia identificada por nombre de archivo y presentación al inicio. Metadatos y respuestas cotejados localmente |
-| **Consentimiento** | Aceptación verbal de participar y de grabar la conversación (00:22–00:28). El permiso de difusión o reutilización del respaldo sigue sin acreditar |
+| **Consentimiento** | Participación confirmada por el responsable. La grabación recoge la aceptación verbal de participar y de grabar (00:22–00:28). Difusión pública sin acreditar |
 
 **Objetivo.** Explorar cómo una cuidadora organizaría pendientes, confirmaciones y relevos, y qué necesitaría para corregir registros.
 
@@ -6580,7 +6580,7 @@ Declaró **3/5** para facilidad general. Propuso un resumen del día al entrar, 
 | **Fecha de sesión** | No acreditada. Sin fecha de creación en el contenedor |
 | **Producto o material mostrado** | CareConnect, propuesta To-Be. Versión, pantallas y material exacto sin acreditar |
 | **Respaldo y verificación** | [Carpeta común de SharePoint](#evidencias-audiovisuales-de-las-entrevistas-to-be). Copia identificada por nombre de archivo y presentación al inicio. Metadatos y respuestas cotejados localmente |
-| **Consentimiento** | Aceptación verbal de participar (00:34–00:46). El permiso de grabación o difusión queda sin acreditar en el material revisado |
+| **Consentimiento** | Participación confirmada por el responsable y aceptada verbalmente en la grabación (00:34–00:46). Autorización para grabar o difundir sin acreditar |
 
 **Objetivo.** Explorar la navegación, el reconocimiento del guardado y el uso esperado del estado compartido.
 
@@ -6612,7 +6612,7 @@ Las dos cuidadoras valoraron centralizar actividades y consultar el estado compa
 | **Fecha de sesión** | No acreditada. Fecha de creación del contenedor: 27/11/2026 16:20:52 UTC |
 | **Producto o material mostrado** | CareConnect, propuesta To-Be. Versión, pantallas y material exacto sin acreditar |
 | **Respaldo y verificación** | [Carpeta común de SharePoint](#evidencias-audiovisuales-de-las-entrevistas-to-be). Copia identificada por nombre de archivo y presentación al inicio. Metadatos y respuestas cotejados localmente |
-| **Consentimiento** | Participación, grabación y difusión sin constancia explícita en el respaldo revisado |
+| **Consentimiento** | Participación confirmada por el responsable fuera de la grabación. Autorización para grabar o difundir sin acreditar |
 
 **Objetivo.** Explorar la comprensión de Inicio, eventos de Agenda, corrección y avisos desde el rol paciente.
 
@@ -6638,7 +6638,7 @@ Pidió rótulos más claros, letras y botones más grandes y ayuda por voz. Valo
 | **Fecha de sesión** | No acreditada. Fecha de creación del contenedor: 27/11/2026 16:25:11 UTC |
 | **Producto o material mostrado** | CareConnect, propuesta To-Be. Versión, pantallas y material exacto sin acreditar |
 | **Respaldo y verificación** | [Carpeta común de SharePoint](#evidencias-audiovisuales-de-las-entrevistas-to-be). Copia identificada por nombre de archivo y presentación al inicio. Metadatos y respuestas cotejados localmente |
-| **Consentimiento** | Participación, grabación y difusión sin constancia explícita en el respaldo revisado |
+| **Consentimiento** | Participación confirmada por el responsable fuera de la grabación. Autorización para grabar o difundir sin acreditar |
 
 **Objetivo.** Explorar el reconocimiento de controles, confirmaciones, avisos y permisos de consulta desde el rol paciente.
 
@@ -6683,13 +6683,13 @@ Las dos participantes valoraron Inicio y los recordatorios, pidieron controles m
 
 El responsable confirmó la [carpeta de evidencias To-Be en Microsoft SharePoint](https://upcedupe-my.sharepoint.com/:f:/g/personal/u20221g099_upc_edu_pe/IgC9ZK4jwiRgS6_W0PTSlB3mASoJN_NfPc2ij6q4D7IvQcs?e=s1NWj9) como fuente institucional. El cotejo se realizó sobre las cuatro copias locales que facilitó para esta revisión. Los archivos de audio de TB2-01, TB2-05 y TB2-06 contienen una pista AAC en un contenedor MP4. TB2-02 corresponde al video MKV de Google Meet. Las duraciones son las del archivo completo. En tres audios consta la fecha de creación del contenedor. La fecha de cada sesión y la versión exacta del producto quedan sin acreditar.
 
-La aceptación verbal de participar y grabar consta para TB2-01. TB2-02 aceptó participar verbalmente. La autorización de grabación para TB2-02 y el consentimiento de TB2-05 y TB2-06 quedan sin acreditar en los respaldos revisados. El permiso para difundir las grabaciones queda por verificar por separado.
+La participación está confirmada por el responsable para las cuatro entrevistas. En TB2-01 consta la aceptación verbal de participar y de grabar. En TB2-02 consta la aceptación verbal de participar. Para TB2-05 y TB2-06 la fuente de confirmación es el responsable, fuera de las grabaciones. No se dispone de formularios firmados en el material revisado. La autorización para grabar TB2-02, TB2-05 y TB2-06 sigue sin acreditar, al igual que la autorización para difundir públicamente audio, video o datos personales de las cuatro participantes.
 
 ### 8.4. Experiment Aftermath & Analysis
 
 #### 8.4.1. Analysis and Interpretation of Results
 
-**Estado de la evidencia.** Las cuatro fichas de §8.3.4.2 (TB2-01, TB2-02, TB2-05 y TB2-06) se cotejaron con grabaciones locales. Los hallazgos se sustentan en declaraciones y las marcas aproximadas remiten al archivo de cada participante. La ejecución individual de T1–T6 y los resultados de EXP-01 y EXP-02 siguen sin registro verificable.
+**Estado de la evidencia.** Las cuatro fichas de §8.3.4.2 (TB2-01, TB2-02, TB2-05 y TB2-06) se cotejaron con grabaciones locales. El responsable confirmó el consentimiento de participación de las cuatro entrevistadas. TB2-01 y TB2-02 también lo expresaron en las grabaciones. En TB2-05 y TB2-06 la confirmación proviene del responsable. Los hallazgos se sustentan en declaraciones y las marcas aproximadas remiten al archivo de cada participante. La ejecución individual de T1–T6 y los resultados de EXP-01 y EXP-02 siguen sin registro verificable.
 
 **Verificación técnica disponible.** Las [pruebas de Agenda de TB1](assets/testing/agenda-auth-2026-10-04/verification.md) documentan el flujo As-Is. En otra rama del informe, la [verificación del backend To-Be](https://github.com/upc-pre-202620-1asi0732-9100-carestacks/carestacks-report/blob/00e67bd6e751764507c07bf48ffc02b37f91a786/assets/experiments/tb2-backend-2026-11-25/verification.md) documenta pruebas automatizadas y ensayos sintéticos de confirmación, reversión, sincronización autorizada, cierre con motivo y avisos. Su alcance es el backend de la versión indicada en ese artefacto. La integración en los clientes del TB2, el desempeño de participantes y los efectos de las variantes requieren registros propios.
 
@@ -6738,10 +6738,10 @@ Las prioridades se sugieren según la importancia del problema para completar un
 
 La muestra evaluable de una tarea incluye los intentos interactivos con resultado clasificable. Informar aparte interrupciones, tareas no ejecutadas y demostraciones. En T3, distinguir la interrupción por condición técnica de la clasificación de comprensión y consultar el registro separado de sincronización y acceso de §8.3.4.2. Usar como unidad persona–tarea, con el primer intento como base y reintentos documentados aparte. Reportar finalizaciones sin ayuda, con ayuda y fallos como conteos y proporciones sobre los intentos clasificables. Para tiempo, informar el número con tiempos válidos, mediana y rango en segundos por tarea y resultado. Para facilidad de uso, informar número de respuestas, distribución de 1 a 5 y mediana. Registrar intentos incorrectos incluso cuando se recuperen. Codificar la comprensión de las demostraciones por separado y preservar las diferencias por rol, modalidad, plataforma y versión. Los tiempos y calificaciones de sesión describen usabilidad formativa. Se cotejaron cuatro entrevistas. Las calificaciones generales declaradas fueron 3/5 en TB2-01 y TB2-05 y 4/5 en TB2-06. TB2-02 quedó sin calificación grabada. Para T1–T6 siguen pendientes las observaciones de ejecución, los tiempos, los errores y la facilidad por tarea.
 
-| Segmento | Cupos propuestos | Invitados / consentidos | Entrevistas cotejadas | Personas evaluables en ≥1 tarea interactiva | Retiros o faltantes y causa |
+| Segmento | Cupos propuestos | Invitación y consentimiento de participación | Entrevistas cotejadas | Personas evaluables en ≥1 tarea interactiva | Retiros o faltantes y causa |
 |---|---:|---|---|---|---|
-| Cuidadores | 4 | Total de invitados pendiente. Aceptación verbal de participación en TB2-01 y TB2-02 | 2 | Sin registro | 2 cupos de entrevista pendientes |
-| Pacientes geriátricos | 2 | Total de invitados y constancias de consentimiento pendientes | 2 | Sin registro | Retiros y otros faltantes sin registro |
+| Cuidadores | 4 | Total de invitadas pendiente. Dos consentimientos de participación confirmados por el responsable y expresados verbalmente en las grabaciones | 2 | Sin registro | 2 cupos de entrevista pendientes |
+| Pacientes geriátricos | 2 | Total de invitadas pendiente. Dos consentimientos de participación confirmados por el responsable fuera de las grabaciones | 2 | Sin registro | Retiros y otros faltantes sin registro |
 
 | Tarea | Intentos clasificables | Completadas sin ayuda | Completadas con ayuda | Fallidas | Interrumpidas / no ejecutadas | Tiempo por resultado (n, mediana, rango) | Facilidad (n, distribución, mediana) |
 |---|---|---|---|---|---|---|---|
@@ -6808,7 +6808,7 @@ Una recomendación de adopción requiere evidencia estadística, magnitud práct
 
 #### 8.4.2. Re-scored and Re-prioritized Question Backlog
 
-La línea base de §8.1.3 y §8.1.4 conserva los puntajes **62.5, 50.0, 32.0, 18.0 y 12.0**, respectivamente, y su orden vigente. H01–H08 orientan qué comprobar y aportan evidencia formativa. Las declaraciones cotejadas orientan la validación. Faltan registros de tareas, datos de participantes y resultados comparativos pertinentes para cambiar C, R, I o In. Los ensayos sintéticos respaldan la capacidad técnica dentro de su alcance. Las condiciones de revisión de la tabla quedan como propuestas para el Shareback. La aprobación de cualquier cambio se registrará en el acta.
+La línea base de §8.1.3 y §8.1.4 conserva los puntajes **62.5, 50.0, 32.0, 18.0 y 12.0**, respectivamente, y su orden vigente. H01–H08 orientan qué comprobar y aportan evidencia formativa. Las declaraciones cotejadas orientan la validación. Faltan registros de tareas, datos de participantes y resultados comparativos pertinentes para cambiar C, R, I o In. Los ensayos sintéticos respaldan la capacidad técnica dentro de su alcance. Las condiciones de revisión de la tabla se mantienen como propuestas documentadas. Cualquier cambio requiere una decisión confirmada y su registro en el acta.
 
 $$\text{Score} = \frac{R \times I \times In}{C}$$
 
@@ -6822,25 +6822,25 @@ R es riesgo, I impacto, In interés y C confianza. Cada factor usa una escala de
 | ERQ-04 | ¿Cómo varía la tasa de correcciones de confirmación entre cuidadores de 25–40 y 41–60 años, considerando su experiencia digital? | 18.0 | Contextual para la comparación etaria. H01 y H02 orientan qué observar para guardado y reversión. H04 aporta señales de accesibilidad del segmento paciente. | Tasa de correcciones en los dos rangos de cuidadores previstos y relación con su experiencia digital. La cobertura de los perfiles etarios de ERQ-04 queda sin acreditar en las grabaciones. | 2 | 4 | 3 | 3 | 18.0 | 4 / broad | C se revisaría con observaciones de la misma tarea en ambos rangos, registrando experiencia digital y correcciones. R o I podrían revisarse si las dificultades generan errores reiterados o impiden completar la confirmación en un perfil de uso. |
 | ERQ-05 | ¿Un indicador de continuidad del registro aumenta la retención de uso a siete días frente a una vista sin ese indicador? | 12.0 | Contextual. H03 y H06 aportan indicios de utilidad percibida al consultar estados y pendientes. Las entrevistas no evaluaron un indicador de continuidad. | Uso a siete días y efecto de mostrar el indicador frente a la vista de control. | 2 | 2 | 3 | 4 | 12.0 | 5 / broad | C se revisaría con datos de retorno activo de una cohorte seguida durante siete días y una comparación con y sin indicador. R o I podrían revisarse si se observa que la caída de uso compromete la continuidad del registro o que el indicador tiene escaso valor para esa decisión. |
 
-**Reevaluación definitiva pendiente.** En Shareback, registrar por ERQ la evidencia nueva, su calidad y alcance, el factor que justifica revisar, los valores anterior y propuesto, el cálculo y la decisión aprobada. Cuando la evidencia sea insuficiente se conserva la línea base y se documenta qué falta para revisarla.
+**Reevaluación definitiva pendiente.** En el seguimiento del Shareback, registrar por ERQ la evidencia nueva, su calidad y alcance, el factor que justifica revisar, los valores anterior y propuesto, el cálculo y la decisión que el equipo confirme. Cuando la evidencia sea insuficiente se conserva la línea base y se documenta qué falta para revisarla.
 
 ### 8.5. Continuous Learning
 
 #### 8.5.1. Shareback Session Artifacts: Learning Workflow
 
-**Estado del Shareback.** Sesión planificada. Los antecedentes disponibles sustentan la preparación del acta. La realización, las decisiones y las asignaciones del TB2 quedan pendientes de acreditación.
+**Estado del Shareback.** Realizado, según confirmación del responsable del proyecto. La sesión consistió en una revisión de los aprendizajes de las entrevistas To-Be del TB2. Los acuerdos específicos y las asignaciones efectivas quedan por confirmar.
 
 ##### Objetivo y fuentes
 
-El Shareback busca reunir los aprendizajes de la validación To-Be de CareConnect, contrastarlos con ERQ-01 a ERQ-05 y definir qué mejoras conviene validar primero antes de incorporarlas al Product Backlog. Se cotejaron cuatro entrevistas con dos cuidadoras geriátricas (TB2-01 y TB2-02) y dos pacientes geriátricas (TB2-05 y TB2-06). Sus comentarios orientan mejoras en la visibilidad de las confirmaciones, la recuperación de errores, la accesibilidad, los recordatorios y la coordinación. Los efectos de las propuestas requieren tareas observables y, cuando corresponda, comprobaciones técnicas.
+En el Shareback se revisaron los aprendizajes de la validación To-Be de CareConnect. El análisis se basó en cuatro entrevistas cotejadas, dos con cuidadoras geriátricas (TB2-01 y TB2-02) y dos con pacientes geriátricas (TB2-05 y TB2-06). Los comentarios identificaron oportunidades en la visibilidad de las confirmaciones, la recuperación de errores, la accesibilidad, los recordatorios y la coordinación. Las propuestas se relacionan con las ERQ y requieren tareas observables y, cuando corresponda, comprobaciones técnicas.
 
-**Insumos disponibles.** Las [fichas y la carpeta común de respaldos](#evidencias-audiovisuales-de-las-entrevistas-to-be), el análisis cualitativo de §8.4.1, las propuestas M01–M08b y el Question Backlog de §8.4.2 son la base de la sesión. §2.2 aporta contexto del producto. Las secciones 8.1–8.3 aportan preguntas, instrumentos y las historias del Product Backlog To-Be.
+**Insumos documentados.** Las [fichas y la carpeta común de respaldos](#evidencias-audiovisuales-de-las-entrevistas-to-be), el análisis cualitativo de §8.4.1, las propuestas M01–M08b y el Question Backlog de §8.4.2 sustentan el registro. §2.2 aporta contexto del producto. Las secciones 8.1–8.3 aportan preguntas, instrumentos y las historias del Product Backlog To-Be.
 
-**Verificaciones pendientes.** Acreditar las fechas de sesión, las versiones y el material presentado. Completar las constancias de consentimiento pendientes y comprobar el alcance de la autorización antes de compartir los respaldos. Validar qué flujos están disponibles para la observación interactiva.
+**Consentimiento y verificaciones pendientes.** El responsable confirmó el consentimiento de participación de las cuatro entrevistadas. Antes de compartir respaldos o datos de las participantes, verificar el alcance de las autorizaciones según §8.3.4.2. Acreditar las fechas de sesión, las versiones y el material presentado. Validar qué flujos están disponibles para la observación interactiva.
 
-##### Roles previstos y agenda propuesta
+##### Responsabilidades funcionales propuestas
 
-| Rol funcional propuesto | Responsabilidad para el Shareback | Referencia para proponer apoyo |
+| Rol funcional propuesto | Responsabilidad | Referencia para proponer apoyo |
 |---|---|---|
 | Facilitación de validación | Custodiar la correspondencia de códigos, revisar los permisos de uso y presentar la evidencia por segmento. | Javier Nikaido, autor de las fichas y de la planificación del Bloque 4 (`8a16b2a`, `d3c5fb7`). |
 | UX | Revisar accesibilidad, estados, avisos y claridad de permisos. Preparar tareas comparables por rol. | Santiago Baldeón, líder de UX/UI en la matriz del Sprint 1 de §5.2.1. |
@@ -6848,27 +6848,19 @@ El Shareback busca reunir los aprendizajes de la validación To-Be de CareConnec
 | Frontend móvil | Revisar los controles, los avisos y el uso de apoyos en cada cliente móvil. | Percy Muñiz, líder de prototipado móvil y web y responsable de tareas Flutter y Kotlin en §5.2.1. |
 | Backend | Verificar persistencia, reversión, sincronización, autorización y avisos en una versión identificada. | Javier Nikaido, líder de backend en §5.2.1, y Matias Salcedo, autor de la evidencia técnica To-Be referenciada en §8.4.1. |
 | Análisis experimental | Revisar trazabilidad, telemetría, límites de evidencia y condiciones para revisar cada ERQ. | Angela Espinoza, autora de la revisión de métodos y métricas del Capítulo VIII (`2c85a5d`), como candidata a revisión. |
-| Producto | Revisar el encaje de cada propuesta con el Product Backlog, priorizar y acordar responsables. | Rol propuesto. La titularidad para el Shareback queda por acordar. |
+| Producto | Revisar el encaje de cada propuesta con el Product Backlog, priorizar y acordar responsables. | Rol propuesto. La titularidad para el seguimiento queda por acordar. |
 | Relatoría | Registrar las decisiones, sus fundamentos, los responsables y la fecha de revisión. | Rol propuesto. La persona queda por acordar. |
 
 La coordinación del siguiente sprint puede apoyarse en Percy Muñiz, que preparó el Sprint Planning de §5.2.1. Los nombres de la tabla son candidatos sustentados por aportes anteriores. La asignación y la aceptación para el TB2 quedan pendientes de ratificación.
 
-| Tiempo | Actividad |
-|---|---|
-| 0–5 minutos | Presentar el objetivo y las fuentes disponibles. |
-| 5–15 minutos | Revisar H01–H08 y contrastar las observaciones por segmento. |
-| 15–25 minutos | Discutir ERQ-01 a ERQ-05 y la evidencia que aún requiere cada pregunta. |
-| 25–40 minutos | Evaluar y priorizar D01–D08b según los criterios de decisión. |
-| 40–45 minutos | Registrar acuerdos, responsables y criterios de seguimiento. |
+##### Aprendizajes y recomendaciones documentadas
 
-##### Puntos de discusión y aprendizajes
-
-Usar los [hallazgos H01–H08 y su trazabilidad](#841-analysis-and-interpretation-of-results) como insumo común para decidir en la sesión.
+Los [hallazgos H01–H08 y sus fuentes](#841-analysis-and-interpretation-of-results) documentan los aprendizajes de las entrevistas revisadas. Las recomendaciones que se derivaron del análisis son las siguientes.
 
 - **Confirmación y reversión.** Separar visibilidad de Deshacer, tiempo disponible y señal de guardado. Comparar las respuestas divergentes antes de plantear otra ventana.
 - **Agenda y acceso compartido.** Definir cómo observar la distinción de estados, incluido el cierre con motivo, y comprobar por separado la propagación y el bloqueo de una cuenta sin permiso.
 - **Accesibilidad y avisos.** Priorizar controles legibles y que cada persona identifique qué actividad y destinatario representa un aviso. Explorar frecuencia sin modificar las variantes del experimento.
-- **Decisión de producto.** Elegir qué propuestas pasan a prueba formativa, qué dependencias requieren revisión técnica y si existe evidencia para plantear ajustes en las ERQ.
+- **Producto.** Las propuestas sirven para priorizar pruebas formativas, identificar dependencias técnicas y precisar qué evidencia permitiría plantear ajustes en las ERQ.
 
 ##### Question Backlog
 
@@ -6885,7 +6877,7 @@ Entre propuestas de igual prioridad sugerida se aplican estos criterios en orden
 3. **Dependencias y factibilidad.** Dar precedencia a las verificaciones que habiliten otras pruebas y preparar las que puedan observarse con la versión y el rol disponibles.
 4. **Accesibilidad y riesgo.** Dar atención temprana a barreras que impidan una acción principal y a riesgos de reversión, entrega o acceso. Registrar su alcance y los apoyos requeridos.
 
-Si persiste el empate, registrar las opciones y la razón en el acta. El equipo podrá aprobar, ajustar, aplazar o descartar propuestas durante la sesión. Los criterios de cierre indican qué evidencia se necesita para decidir si corresponde aceptar el cambio o ajustar y volver a probar.
+La matriz registra las recomendaciones documentadas y la evidencia requerida para validarlas. Los estados de la última columna corresponden a propuestas por ratificar. El registro de seguimiento recogerá las decisiones que el equipo confirme y sus fundamentos.
 
 | ID | Hallazgo y propuesta / historia | Prioridad sugerida y motivo | Dependencia para validar | Responsable funcional propuesto | Criterio de aceptación y evidencia | Decisión y seguimiento propuesto |
 |---|---|---|---|---|---|---|
@@ -6921,29 +6913,28 @@ Las cuatro entrevistas se cotejaron con sus grabaciones. T1–T6 siguen sin un r
 | Acción de seguimiento | Vínculo | Rol propuesto | Criterio de cierre | Fecha / estado |
 |---|---|---|---|---|
 | Comprobar versiones, cierres, revocación y permisos antes de las sesiones. | US-02, US-07, TS-01, TS-02 | Ingeniería de web, móvil y backend | Lista de comprobaciones con versión y evidencia técnica que identifique las tareas ejecutables. | Por acordar / pendiente |
-| Completar los dos cupos de cuidador, acreditar los consentimientos pendientes y registrar las tareas observadas. | T1–T6, §8.3.4 | Facilitador de validación | Fichas con metadatos acreditados y referencias autorizadas, más una matriz de observación con modo y faltantes. | Por acordar / pendiente |
+| Completar los dos cupos de cuidador, verificar las autorizaciones de grabación y difusión pendientes y registrar las tareas observadas. | T1–T6, §8.3.4 | Facilitador de validación | Fichas con metadatos acreditados y referencias autorizadas, más una matriz de observación con modo y faltantes. | Por acordar / pendiente |
 | Verificar auditoría común, sincronización y entrega en piloto. | TS-02, TS-01, US-03, US-04, US-06 | Ingeniería y análisis | Exportación reproducible y concordancia con el cálculo manual en casos de prueba. | Por acordar / pendiente |
 | Revisar los resultados y las prioridades cuando corresponda. | ERQ-01–ERQ-05, §8.4.2 | Análisis y producto | Acta con decisión, fundamento, acción, responsable y fecha de revisión. | Por acordar / pendiente |
 
 **Criterios para nuevos experimentos.** Considerarlos cuando quede una incertidumbre relevante que requiera evidencia más allá de una revisión técnica o prueba formativa y exista una decisión de producto asociada. Comprobar que la hipótesis, comparación, métrica, salvaguardas, instrumentación, consentimiento y escala sean factibles. Las exploraciones de relevo y accesibilidad requieren instrumentos propios. Acordar cualquier protocolo nuevo o ajuste tras el piloto antes de iniciar la cohorte confirmatoria.
 
-**Acta preparada para validación del equipo.** La búsqueda en el repositorio, su historial y los PR consultados no aportó constancia de una reunión ni de una revisión asíncrona con acuerdos. Los puntos siguientes son una propuesta de acta. Su ratificación, los asistentes efectivos y la programación quedan por registrar.
+**Registro de la sesión y seguimiento.** El responsable confirmó que se realizó la revisión de aprendizajes de las entrevistas To-Be. La fecha, modalidad, asistentes, agenda efectiva, votaciones, aprobaciones y evidencias audiovisuales quedan sin acreditar. La tabla recoge lo confirmado y las recomendaciones documentadas, con sus decisiones específicas pendientes de confirmación.
 
-| Campo | Contenido preparado y registro requerido |
+| Campo | Registro y seguimiento |
 |---|---|
-| Objetivo e insumos | Revisar las cuatro fichas, H01–H08, el Question Backlog y la evidencia técnica de §8.4.1. Registrar qué respaldos autorizados y versiones se revisaron. |
-| Agenda | Usar la agenda propuesta de 45 minutos. Registrar fecha, modalidad, asistentes efectivos y cambios a la agenda cuando se realice la revisión. |
-| Decisión recomendada sobre tareas centrales | Llevar D02 y D01 a prueba formativa. Revisar D05 junto a ellas y la distinción de estados D04 después de verificar la versión. El criterio de cierre es el registro de primer intento y comprensión para T1, T2 y T4. |
-| Decisión recomendada sobre avisos y acceso | Probar D06 y D08b con cuentas ficticias. Verificar primero D08a para las tareas que dependan de dos sesiones. Mantener D03 y D07 como propuestas programables según capacidad. |
-| Decisión recomendada sobre el backlog | Conservar el orden ERQ y sus puntajes vigentes. Revisarlos cuando haya una observación o medición pertinente y registrar el factor, el cálculo y la aprobación. |
-| Ratificación y próximo sprint | Para cada ID, registrar si se aprueba, ajusta, aplaza o descarta y por qué. Confirmar responsable nominal, versión, fecha objetivo, criterio de cierre, evidencia enlazada y fecha de revisión. |
-| Aprobación y cierre | Pendientes. La relatoría registrará el enlace al acta o revisión asíncrona y quién ratificó cada decisión. Los impedimentos abiertos pasan a la siguiente revisión. |
+| Revisión confirmada | Se revisaron los aprendizajes de las entrevistas To-Be. Las cuatro fichas y H01–H08 documentan la evidencia cualitativa asociada. |
+| Recomendación sobre tareas centrales | Llevar D02 y D01 a prueba formativa. Revisar D05 junto a ellas y la distinción de estados D04 después de verificar la versión. El criterio de cierre es el registro de primer intento y comprensión para T1, T2 y T4. |
+| Recomendación sobre avisos y acceso | Probar D06 y D08b con cuentas ficticias. Verificar primero D08a para las tareas que dependan de dos sesiones. Mantener D03 y D07 como propuestas programables según capacidad. |
+| Recomendación sobre el backlog | Conservar el orden ERQ y sus puntajes vigentes. Revisarlos cuando haya una observación o medición pertinente y registrar el factor, el cálculo y la aprobación. |
+| Seguimiento y próximo sprint | Documentar por ID las decisiones cuando se confirmen, junto con su fundamento, responsable, versión, fecha objetivo, criterio de cierre, evidencia enlazada y fecha de revisión. |
+| Acuerdos específicos | Pendientes de confirmación. La relatoría registrará los acuerdos acreditados y su fuente cuando estén disponibles. |
 
-En la siguiente planificación de sprint, el responsable de producto revisará cada acción con su asignado y registrará el estado, los impedimentos y la evidencia de cierre. Los asuntos abiertos pasarán al próximo Shareback hasta que el equipo los cierre o aplace. El acta conservará el historial de decisiones y de versiones de los artefactos.
+En la siguiente planificación de sprint, el responsable de producto revisará cada acción con su asignado y registrará el estado, los impedimentos y la evidencia de cierre. Los asuntos abiertos quedan en el seguimiento hasta que el equipo confirme su cierre o aplazamiento. El acta conservará el historial de decisiones y de versiones de los artefactos.
 
 ##### Conclusión del Shareback
 
-Las entrevistas To-Be permitieron identificar oportunidades para que las personas reconozcan qué se registró, corrijan errores y encuentren la información que les corresponde. Deshacer y la confirmación visible son las primeras propuestas sugeridas para revisión. Los hallazgos también orientan mejoras de accesibilidad, claridad de avisos, diferenciación de estados y comprensión de permisos. La sesión permitirá acordar qué probar y qué evidencia se necesita para cerrar cada acción. Las conclusiones experimentales y la aprobación definitiva de cambios requieren evidencia adicional.
+La sesión revisó los aprendizajes sobre confirmación, reversión, accesibilidad, claridad de avisos, estados y permisos. Entre las recomendaciones documentadas, Deshacer y la confirmación visible conservan la prioridad sugerida para las pruebas. Quedan por confirmar las decisiones específicas y las asignaciones. Las conclusiones experimentales requieren sus propios resultados verificables.
 
 Material de preparación para la entrega en los guiones de [About-the-Team](assets/experiments/tb2-block-4/about-the-team.md) y [exposición del Bloque 4](assets/experiments/tb2-block-4/exposicion.md).
 
@@ -6989,14 +6980,14 @@ Finalmente, para las siguientes iteraciones del roadmap, se recomienda priorizar
 
 **Accesibilidad, avisos y permisos.** Las dos pacientes valoraron Inicio y los recordatorios. Sus comentarios respaldan revisar el tamaño y los rótulos de controles, identificar la actividad en el aviso y ofrecer una forma comprensible de silenciarlo. Ambas quisieron saber quién puede consultar sus actividades. Las próximas pruebas distinguirán legibilidad, comprensión del aviso, frecuencia y alcance del permiso (H04–H05 y H08).
 
-**Alcance de la evidencia.** Se cotejaron cuatro grabaciones. Estas sustentan opiniones y necesidades de diseño. Los artefactos técnicos de §8.4.1 documentan ensayos del backend con datos sintéticos. Quedan pendientes la observación individual de T1–T6 en una versión identificada y la ejecución comparativa de EXP-01 y EXP-02 bajo §8.2. El Question Backlog conserva su orden y sus puntajes. El Shareback propone la secuencia de validación y sus responsables funcionales. La ratificación corresponde al equipo.
+**Alcance de la evidencia.** Se cotejaron cuatro grabaciones. Estas sustentan opiniones y necesidades de diseño. El responsable confirmó el consentimiento de participación de las cuatro entrevistadas. La difusión pública de los respaldos y los datos personales requiere autorización específica, que sigue sin acreditar. Los artefactos técnicos de §8.4.1 documentan ensayos del backend con datos sintéticos. Quedan pendientes la observación individual de T1–T6 en una versión identificada y la ejecución comparativa de EXP-01 y EXP-02 bajo §8.2. El Question Backlog conserva su orden y sus puntajes. El Shareback se realizó y revisó los aprendizajes de las entrevistas To-Be, según confirmó el responsable. La secuencia de validación y los responsables funcionales figuran como propuestas. Los acuerdos específicos quedan por confirmar.
 
 #### Recomendaciones del TB2
 
 1. **Probar primero la confirmación, la reversión y sus controles.** Llevar D02 y D01 a T2 y T1 con US-05 y US-01. Incorporar la revisión de accesibilidad D05 (H01, H02 y H04). Registrar el primer intento, la ayuda, la interpretación del estado y el tiempo de reversión cuando exista interacción. Mantener los diez segundos previstos y evaluar otro plazo por separado.
 2. **Comprobar estados y permisos con cuentas ficticias.** En T4, pedir que se seleccione un motivo y se explique la diferencia entre pendiente, confirmada y cerrada (D04, H07, US-07 y US-02). En T3, verificar estado, latencia y exclusión de la cuenta sin permiso (D08a, H03, US-02 y TS-01). Añadir desde el rol paciente una comprobación del alcance de lectura (D08b, H08, US14 y US16 del Capítulo III).
 3. **Verificar la interpretación del aviso y el acceso al pendiente.** En T5 y en las comprobaciones de Agenda asociadas a T6, registrar si se entiende la actividad, qué destinatario recibe el aviso y si se localiza la ficha correcta (D06 y D03, H05–H06, US-03, US-04, US-01 y US-07). Evaluar en T6 si se comprende el ajuste de frecuencia y se conserva el acceso a Agenda (D07, H05, US-06). Mantener las condiciones A/B de EXP-02.
-4. **Completar el registro y ratificar el siguiente sprint.** Cerrar los cupos TB2-03 y TB2-04. Acreditar las fechas, versiones y autorizaciones pendientes. Preparar la matriz T1–T6 con observaciones y registrar en el acta las propuestas aceptadas, sus responsables y sus criterios de cierre. Reconciliar telemetría y capacidades por versión en piloto antes de reclutar cohortes experimentales o plantear un cambio de los puntajes ERQ.
+4. **Completar el registro y ratificar el siguiente sprint.** Cerrar los cupos TB2-03 y TB2-04. Acreditar las fechas y las versiones. Verificar las autorizaciones de grabación pendientes y cualquier permiso específico de difusión pública de audio, video o datos personales. Preparar la matriz T1–T6 con observaciones y documentar en el seguimiento del Shareback los acuerdos que se confirmen, sus responsables y sus criterios de cierre. Reconciliar telemetría y capacidades por versión en piloto antes de reclutar cohortes experimentales o plantear un cambio de los puntajes ERQ.
 
 ## Bibliografía
 
