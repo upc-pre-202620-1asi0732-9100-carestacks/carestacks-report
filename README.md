@@ -4300,36 +4300,62 @@ Participantes previstas: Nelly Ramírez y Lupe Ramírez.
 
 ##### Registro de subsanación del AV2
 
-Se recibieron cuatro archivos originales de las entrevistas de subsanación. El video corresponde a Samuel Alzamora. La correspondencia de los tres audios con las demás participantes sigue pendiente de cotejo. Las fechas se consignarán según el respaldo de cada sesión. Las realizadas después de la semana 12 se identificarán como evidencia de subsanación posterior.
+Se analizaron cuatro entrevistas guiadas de CareConnect, dos del segmento de cuidadores y dos del segmento de pacientes geriátricos. Se utilizó transcripción automática local en español y se cotejaron los pasajes ambiguos y las calificaciones con una segunda transcripción de los archivos. Las síntesis distinguen la pregunta del entrevistador, la respuesta del participante y la interpretación del equipo. Los tiempos son aproximados y se cuentan desde el inicio de cada archivo.
 
 ##### Evidencia audiovisual de las entrevistas de subsanación del AV2
 
-Las cuatro entrevistas originales se almacenan como archivos separados en la [carpeta de evidencias del AV2 en OneDrive](https://upcedupe-my.sharepoint.com/:f:/g/personal/u20221g099_upc_edu_pe/IgAuGifFSr34S5HzeTkhn_oXAUxgrehk2ZEhE3hWiOQNwGs?e=7LRwJa): tres grabaciones de audio M4A y una entrevista en video MP4.
+La [carpeta de evidencias del AV2 en OneDrive](https://upcedupe-my.sharepoint.com/:f:/g/personal/u20221g099_upc_edu_pe/IgAuGifFSr34S5HzeTkhn_oXAUxgrehk2ZEhE3hWiOQNwGs?e=7LRwJa) reúne tres archivos M4A y un MP4. El responsable del proyecto confirmó la correspondencia. Los nombres de la tabla son los de las copias identificadas para el análisis, cuyo contenido coincide byte a byte con las grabaciones originales.
 
-| Código de entrevista | Participante | Segmento | Formato | Archivo de evidencia | Estado de verificación |
+| Código | Participante | Segmento | Formato | Archivo identificado | Duración técnica |
 |---|---|---|---|---|---|
-| AV2-C01 | Samuel Alzamora | Cuidadores de pacientes geriátricos | MP4 | Archivo de video en OneDrive, nombre pendiente de confirmar | Entrevista identificada. Contenido pendiente de revisión |
-| AV2-C02 | Nicolle Raffo | Cuidadores de pacientes geriátricos | M4A | Archivo de audio en OneDrive pendiente de cotejo | Correspondencia pendiente de verificar |
-| AV2-P01 | Nelly Ramírez | Pacientes geriátricos | M4A | Archivo de audio en OneDrive pendiente de cotejo | Correspondencia pendiente de verificar |
-| AV2-P02 | Lupe Ramírez | Pacientes geriátricos | M4A | Archivo de audio en OneDrive pendiente de cotejo | Correspondencia pendiente de verificar |
+| AV2-C01 | Samuel Alzamora | Cuidador | MP4 | `AV2-C01_Samuel_Alzamora.mp4` | 05:39 |
+| AV2-C02 | Nicolle Raffo | Cuidadora | M4A | `AV2-C02_Nicolle_Raffo.m4a` | 06:12 |
+| AV2-P01 | Nelly Ramírez | Paciente geriátrica | M4A | `AV2-P01_Nelly_Ramirez.m4a` | 07:33 |
+| AV2-P02 | Lupe Ramírez | Paciente geriátrica | M4A | `AV2-P02_Lupe_Ramirez.m4a` | 08:10 |
+
+La duración corresponde al archivo. La fecha de cada sesión y la versión exacta de CareConnect quedan sin acreditar. Las marcas referencian declaraciones. Los audios carecen de registro visual y en los fotogramas revisados del MP4 se ve la videollamada, por lo que los recorridos mencionados se consignan como autoinformes.
 
 ##### Fichas de las entrevistas de subsanación
 
-| Código | Participante de referencia | Segmento | Fecha real | Modalidad | Duración | Versión o prototipo | Estado de la evidencia |
-|---|---|---|---|---|---|---|---|
-| AV2-C01 | Samuel Alzamora | Cuidadores de pacientes geriátricos | Pendiente | Pendiente | Pendiente | Pendiente | Entrevista identificada en el MP4 de OneDrive. Nombre del archivo pendiente de confirmar |
-| AV2-C02 | Nicolle Raffo | Cuidadores de pacientes geriátricos | Pendiente | Pendiente | Pendiente | Pendiente | Audios M4A en OneDrive. Correspondencia y grafía del nombre pendientes de cotejo |
-| AV2-P01 | Nelly Ramírez | Pacientes geriátricos | Pendiente | Pendiente | Pendiente | Pendiente | Audios M4A en OneDrive. Correspondencia con la sesión de subsanación pendiente de cotejo |
-| AV2-P02 | Lupe Ramírez | Pacientes geriátricos | Pendiente | Pendiente | Pendiente | Pendiente | Audios M4A en OneDrive. Correspondencia con su sesión pendiente de cotejo |
+###### AV2-C01 — Samuel Alzamora
 
-| Código | Preguntas realizadas | Declaraciones del participante | Observaciones del evaluador | Interpretación posterior | Facilidad (1 a 5) | Referencia y limitaciones |
-|---|---|---|---|---|---|---|
-| AV2-C01 | Pendiente | Pendiente | Pendiente | Pendiente | Pendiente | MP4 original en OneDrive. Transcripción y revisión de tareas pendientes |
-| AV2-C02 | Pendiente | Pendiente | Pendiente | Pendiente | Pendiente | M4A por identificar en OneDrive. Transcripción y revisión de tareas pendientes |
-| AV2-P01 | Pendiente | Pendiente | Pendiente | Pendiente | Pendiente | M4A por identificar en OneDrive. Fecha, propósito e instrumento de la sesión pendientes de verificar |
-| AV2-P02 | Pendiente | Pendiente | Pendiente | Pendiente | Pendiente | M4A por identificar en OneDrive. Transcripción y revisión de tareas pendientes |
+**Segmento y modalidad.** Cuidador de paciente geriátrico. Entrevista guiada por videollamada, MP4 de 05:39 en la carpeta de OneDrive indicada arriba. El objetivo fue evaluar la comprensión de CareConnect para organizar actividades y coordinar su registro entre cuidadores.
 
-Al verificar cada grabación, registrar la fecha real, la duración, los tiempos de referencia en el archivo original, las preguntas efectivamente realizadas, las respuestas originales o paráfrasis fieles y las acciones observadas. Documentar dificultades, aspectos positivos y mejoras sugeridas indicando si proceden del participante, de la observación o de una interpretación posterior. Usar el guion de §6.3.1 como instrumento previsto. El registro histórico de Nelly Ramírez corresponde al prototipo del curso 1ACC0238. Cualquier sesión de subsanación requiere un respaldo propio que identifique su fecha, propósito, instrumento y versión evaluada. Las entrevistas To-Be del TB2 se documentan en §8.3.4.
+Ante las preguntas sobre la pantalla principal y la siguiente actividad, Samuel valoró consultar medicamentos, citas y actividades desde un solo lugar. Dijo que las funciones principales se reconocían y que encontró la próxima actividad en Agenda. Sugirió destacarla también en la pantalla principal y diferenciar visualmente los estados. La Agenda fue su función favorita por permitirle revisar lo pendiente (00:18–01:54 y 04:49–05:04).
+
+Al preguntarle por la confirmación, propuso un mensaje visible que indicara que el registro quedó guardado. Dijo que pudo encontrar las alertas tras explorar la interfaz y pidió priorizar los avisos urgentes o pendientes. Valoró compartir el perfil para coordinar turnos, aunque indicó que el acceso era poco visible y que necesitaba saber si la otra persona podía consultar o modificar los datos (01:59–03:56 y 04:27–04:41).
+
+**Facilidad declarada.** 4/5. Valoró la comprensión general y señaló que compartir información podía ser más claro (05:09–05:29). La fuente permite comprobar lo declarado en la entrevista. La navegación, el guardado y el acceso de otro cuidador quedan por comprobar en tareas observadas.
+
+###### AV2-C02 — Nicolle Raffo
+
+**Segmento y modalidad.** Cuidadora de paciente geriátrico. Entrevista guiada registrada en M4A de 06:12, disponible en la carpeta de OneDrive. El objetivo fue evaluar la organización de la información, la Agenda y la coordinación entre cuidadores en CareConnect.
+
+Ante las preguntas sobre el inicio y la Agenda, Nicolle explicó que reunir medicamentos, citas y actividades en una aplicación le parecía útil. Describió el inicio como ordenado, pidió destacar las acciones frecuentes y declaró que encontró la próxima actividad en Agenda. Comprendió los estados pendiente y completada, y sugirió etiquetas e indicadores visuales para distinguirlos con mayor rapidez (00:12–02:00).
+
+Valoró especialmente la Agenda y la confirmación de actividades. Al preguntarle por la confirmación, propuso un mensaje explícito de guardado. Encontró la sección de notificaciones y sugirió priorizar las urgentes, separar pendientes de anteriores y filtrar por importancia. Consideró útil compartir el perfil, aunque esa función le generó dudas sobre dónde encontrarla y si la otra persona podría editar o solo consultar los datos (02:07–04:08 y 04:39–05:18).
+
+**Facilidad declarada.** 4/5. Respondió «Le pondría un 4» y explicó que compartir información y gestionar notificaciones requerían mayor claridad (05:43–06:03). El audio permite verificar la valoración y sus motivos. La visibilidad de los permisos y la confirmación después de guardar quedan por comprobar en la interfaz.
+
+###### AV2-P01 — Nelly Ramírez
+
+**Segmento y modalidad.** Paciente geriátrica. Entrevista guiada registrada en M4A de 07:33, disponible en la carpeta de OneDrive. El objetivo fue evaluar la comprensión de las actividades, los recordatorios y los controles de CareConnect. La ficha corresponde a la sesión de subsanación del AV2.
+
+Ante las preguntas sobre el inicio y las actividades, Nelly indicó que pudo entender la pantalla y reconocer los pendientes mediante su estado. Valoró tener la información del día en un solo lugar, aunque algunos botones le parecieron pequeños. Al preguntarle por la confirmación, dijo que al principio no sabía dónde presionar y sugirió agrandar o resaltar ese control (01:01–02:35).
+
+Identificó los recordatorios de medicamentos como la función más valiosa. Pidió que los avisos mencionaran qué medicamento estaba pendiente y propuso un aviso de existencias. También sugirió textos más legibles, rótulos en los íconos y ayuda sencilla o por voz. Aceptaría compartir información con un familiar que ella misma autorice (02:51–04:51 y 04:59–06:38).
+
+**Facilidad declarada.** Mencionó 3 o 4 al responder la pregunta de escala. Se conserva como respuesta verbal sin asignarle un único valor (07:16–07:22). El audio respalda la dificultad que describió para localizar la confirmación. El resultado de la tarea y la eficacia de los recordatorios requieren otra comprobación.
+
+###### AV2-P02 — Lupe Ramírez
+
+**Segmento y modalidad.** Paciente geriátrica. Entrevista guiada registrada en M4A de 08:10, disponible en la carpeta de OneDrive. El objetivo fue evaluar la comprensión de la Agenda, la confirmación, los avisos y los controles de CareConnect.
+
+Ante las preguntas sobre el inicio y la Agenda, Lupe dijo que le resultaba útil organizar las actividades y los medicamentos desde el celular con mayor autonomía. Encontró la próxima actividad en Agenda según su respuesta y propuso distinguirla mejor de las posteriores. Entendió que debía marcar la actividad como completada y sugirió resaltar el botón y mostrar un mensaje de registro (00:12–02:29).
+
+Dijo que algunos íconos eran pequeños o requerían explicación y propuso acompañarlos de palabras. Señaló que algunas notificaciones y ciertos íconos le exigían mirar más de una vez para entenderlos. Le preocupó que varios avisos se parecieran. Sugirió distinguir citas y medicamentos y mostrar la acción y el horario. Valoró especialmente la Agenda y los recordatorios, y expresó que quería elegir con quién compartir su información (02:37–05:40 y 05:52–06:42).
+
+**Facilidad declarada.** 4/5. Consideró comprensible la mayor parte de la aplicación y señaló que algunos íconos y avisos podían ser más claros (07:34–07:53). El audio recoge percepciones sobre legibilidad y prioridad. La comprensión de los avisos en uso queda por evaluar.
 
 ##### Registro histórico del curso 1ACC0238
 
@@ -4649,28 +4675,41 @@ Estos resultados corresponden a percepciones declaradas durante entrevistas sobr
 
 ##### Evaluación de la subsanación del AV2
 
-**Estado de la evidencia.** Se proporcionaron cuatro archivos originales en la [carpeta de OneDrive de §6.3.2](#evidencia-audiovisual-de-las-entrevistas-de-subsanación-del-av2): tres audios M4A y un video MP4. El MP4 corresponde a Samuel Alzamora. Sigue pendiente cotejar qué archivo M4A corresponde a cada participante, incorporar las transcripciones individuales al informe, revisar las tareas, verificar las respuestas y completar la evaluación heurística de subsanación.
+Las cuatro entrevistas identificadas de la [carpeta de OneDrive de §6.3.2](#evidencia-audiovisual-de-las-entrevistas-de-subsanación-del-av2) respaldan el siguiente análisis cualitativo de CareConnect. La matriz agrupa los comentarios por problema. Las marcas de tiempo corresponden a declaraciones del participante. La heurística y la recomendación son interpretaciones del equipo. El material permite documentar lo declarado y deja pendiente la observación de tareas sobre una versión identificada de la aplicación.
 
-La evaluación de la versión actual se sustentará en los resultados verificados de las sesiones de §6.3.2. Se revisarán las diez heurísticas de Nielsen y se registrará un hallazgo cuando exista una observación o declaración verificable relacionada con la pantalla o tarea. Las áreas por investigar incluyen confirmaciones, actividades pendientes y prioritarias, tamaño de controles, notificaciones, navegación, compartición de perfiles, permisos y ayuda contextual.
+Se utilizó la escala de Nielsen. El nivel 0 indica ausencia comprobada de un problema. Los niveles 1, 2, 3 y 4 corresponden a problemas cosméticos, menores, mayores y críticos, respectivamente. Una severidad requiere evidencia suficiente del impacto, la persistencia y el alcance del problema. Cuando falte esa evidencia se registra **Por evaluar**.
 
-**Matriz de hallazgos de la subsanación**
+###### Matriz de hallazgos de la subsanación
 
-| ID | Participante | Segmento | Pantalla o tarea | Evidencia observada | Problema identificado | Heurística relacionada | Severidad | Propuesta de mejora | Estado de validación |
-|---|---|---|---|---|---|---|---|---|---|
-| — | — | — | — | Grabaciones disponibles, revisión pendiente | — | — | No evaluado | — | Resultados individuales pendientes |
+| ID | Participante | Código de entrevista | Pantalla o función | Evidencia declarada | Minuto en el archivo | Problema de usabilidad | Heurística | Severidad | Justificación de severidad | Recomendación | Estado de validación |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| AV2-H01 | Samuel, Nicolle y Lupe | AV2-C01, AV2-C02, AV2-P02 | Agenda / guardado | Pidieron un mensaje que indique que la actividad quedó registrada. | C01 02:11–02:20, C02 02:19–02:26, P02 02:15–02:29 | La señal de guardado podría resultar insuficiente para saber si se registró la acción. | H1 | Por evaluar | Falta comprobar la respuesta visible y sus consecuencias ante guardado correcto o fallido. | Mostrar confirmación tras el guardado y un estado claro si falla. | Declarado. Pendiente de prueba |
+| AV2-H02 | Nelly y Lupe | AV2-P01, AV2-P02 | Agenda / acción de confirmar | Nelly indicó que al inicio no sabía dónde presionar. Lupe pidió distinguir el botón de los demás controles. | P01 02:06–02:35, P02 02:04–02:15 | La acción de confirmar puede pasar inadvertida o confundirse con otras. | H6 | Por evaluar | Falta observar el primer intento y comprobar si la dificultad persiste o impide completar la acción. | Dar al botón una etiqueta explícita, contraste y tamaño suficientes. | Declarado. Pendiente de prueba |
+| AV2-H03 | Samuel, Nicolle y Lupe | AV2-C01, AV2-C02, AV2-P02 | Inicio / Agenda | Propusieron destacar la siguiente actividad para encontrarla con mayor facilidad. | C01 01:21–01:28, C02 01:26–01:35, P02 01:39–01:50 | La próxima actividad podría requerir revisar varias entradas para localizarla. | H7 | Por evaluar | Faltan pasos y resultados observados para determinar el alcance de la búsqueda adicional. | Destacar la siguiente actividad y enlazarla desde Inicio. | Declarado. Pendiente de prueba |
+| AV2-H04 | Samuel y Nicolle | AV2-C01, AV2-C02 | Agenda / estados | Dijeron distinguir los estados y pidieron señales visuales más salientes. | C01 01:33–01:54, C02 01:39–02:00 | La distinción rápida entre pendiente y completada podría mejorarse. | H1 | Por evaluar | Ambos declararon comprender los estados. Faltan casos observados de confusión entre ellos. | Usar etiquetas persistentes e indicadores que no dependan solo del color. | Declarado. Pendiente de prueba |
+| AV2-H05 | Samuel, Nicolle y Lupe | AV2-C01, AV2-C02, AV2-P02 | Notificaciones / prioridad | Les preocupó distinguir el aviso más importante entre varios. Nicolle pidió además separar pendientes y anteriores. | C01 02:29–03:05, C02 02:40–03:19, P02 03:19–03:44 | Los avisos urgentes podrían competir visualmente con los demás. | H8 | Por evaluar | Falta observar si se omite un aviso prioritario con una lista representativa. | Mostrar primero los avisos prioritarios, diferenciar estados y ofrecer filtros. | Declarado. Pendiente de prueba |
+| AV2-H06 | Nelly y Lupe | AV2-P01, AV2-P02 | Notificaciones / contenido | Nelly pidió indicar qué medicamento está pendiente. Lupe pidió diferenciar tipos de actividad con texto y horario. | P01 03:27–03:49, P02 03:54–04:24 | Un aviso con poca información puede dejar incierta la acción que corresponde. | H2 | Por evaluar | Falta comprobar qué información muestran los avisos y qué entiende el usuario al leerlos. | Mostrar la acción, el tipo de actividad y su hora en palabras familiares. | Declarado. Pendiente de prueba |
+| AV2-H07 | Samuel y Nicolle | AV2-C01, AV2-C02 | Perfil / compartir | Indicaron que el acceso para compartir el perfil debería ser más visible. | C01 03:25–03:33, C02 03:36–03:44 | Puede costar encontrar el acceso a compartir el perfil. | H6 | Por evaluar | Falta observar si los cuidadores encuentran el acceso sin ayuda y dónde lo buscan. | Ofrecer un acceso visible desde Perfil con un rótulo que describa la acción. | Declarado. Pendiente de prueba |
+| AV2-H08 | Samuel y Nicolle | AV2-C01, AV2-C02 | Perfil / permisos | Preguntaron si la persona autorizada puede consultar o también modificar la información. | C01 03:36–03:56, C02 03:51–04:08 | La explicación disponible puede resultar insuficiente para anticipar el alcance del permiso. | H10 | Por evaluar | Falta verificar la pantalla de permisos y si la duda conduce a decisiones de acceso incorrectas. | Explicar lectura y edición con ejemplos antes de confirmar la autorización. | Declarado. Pendiente de prueba |
+| AV2-H09 | Nelly y Lupe | AV2-P01, AV2-P02 | Textos e íconos | Nelly señaló texto pequeño e íconos poco visibles. Lupe describió íconos pequeños o difíciles de interpretar. Ambas sugirieron rótulos. | P01 04:21–04:51, P02 02:37–03:10 | El tamaño y la falta de rótulos pueden dificultar reconocer controles. | H6 | Por evaluar | Falta probar la legibilidad e identificación de controles en los dispositivos y condiciones de uso previstos. | Aumentar el tamaño cuando corresponda y rotular las acciones principales. | Declarado. Pendiente de prueba |
+| AV2-H10 | Nelly | AV2-P01 | Orientación en pantalla | Pidió una explicación sencilla de los botones y planteó orientación por voz. | P01 04:59–05:20 | Puede faltar orientación accesible para interpretar controles desconocidos. | H10 | Por evaluar | Falta comprobar qué ayuda ofrece la interfaz y si resuelve la dificultad al primer uso. | Probar ayuda contextual breve y evaluar una alternativa por voz con el segmento. | Declarado. Pendiente de prueba |
 
-El guion de la matriz indica un campo pendiente o sin valor aplicable. Se registrarán los identificadores, el código de la sesión y el minuto de la grabación o la nota de observación al incorporar cada hallazgo. Se aplicará la escala de 0 a 4 documentada abajo. El nivel 0 requiere verificar que la situación evaluada no constituye un problema. Para declarar una mejora comprobada se requiere una nueva verificación.
+**Cobertura de las diez heurísticas.** La matriz registra H1 (visibilidad del estado), H2 (correspondencia con el mundo real), H6 (reconocimiento antes que recuerdo), H7 (flexibilidad y eficiencia), H8 (diseño estético y minimalista) y H10 (ayuda y documentación). H3 (control y libertad) queda por evaluar en una tarea de elección y revocación de acceso. Las pacientes describieron su preferencia por elegir a quién autorizar. H4 (consistencia y estándares), H5 (prevención de errores) y H9 (reconocimiento, diagnóstico y recuperación de errores) requieren inspección de pantallas y tareas específicas. La falta de evidencia se registra como pendiente de evaluación.
 
-| Indicador de la subsanación | Resultado disponible |
-|---|---|
-| Entrevistas previstas | 4, dos por segmento |
-| Archivos originales recibidos | 4 en OneDrive, tres M4A y un MP4 |
-| Entrevistas con grabación identificada | 1, Samuel Alzamora en el MP4. Los tres M4A siguen pendientes de cotejo |
-| Entrevistas con resultados individuales verificados | 0 |
-| Tareas observadas, tareas completadas y tasa de éxito | Pendiente de revisar las grabaciones y verificar los intentos |
-| Dificultades y distribución de facilidad percibida | Pendiente de verificar los resultados individuales |
-| Hallazgos registrados con evidencia de la subsanación | 0 |
-| Distribución por heurística y severidad | Pendiente de evaluación |
+###### Síntesis comparativa y conclusión de la subsanación
+
+| Participante | Fortalezas declaradas | Dificultades o mejoras planteadas | Facilidad declarada |
+|---|---|---|---|
+| Samuel | Agenda organizada y posibilidad de coordinar el cuidado entre familiares. | Destacar próxima actividad y alertas, confirmar guardado y aclarar permisos. | 4/5 |
+| Nicolle | Inicio ordenado, Agenda cronológica y confirmación de actividades. | Distinguir prioridades y estados, mostrar guardado y aclarar el acceso de otros cuidadores. | 4/5 |
+| Nelly | Actividades y estados comprensibles, con recordatorios de medicación como función favorita. | Encontrar dónde confirmar, leer textos y reconocer íconos. Pidió avisos más explícitos y ayuda contextual. | Mencionó 3 o 4, sin valor único |
+| Lupe | Agenda, recordatorios y autonomía percibida para organizar actividades. | Resaltar la confirmación, rotular íconos y distinguir avisos con texto y horario. | 4/5 |
+
+**Resultados descriptivos.** Se analizaron cuatro grabaciones y se documentaron diez hallazgos respaldados por declaraciones. De las cuatro respuestas a la pregunta de facilidad, tres fueron 4/5 y una mencionó 3 o 4. Los hallazgos se distribuyen entre H1 (2), H2 (1), H6 (3), H7 (1), H8 (1) y H10 (2). Los diez quedan con severidad **Por evaluar**. Tres participantes mencionaron la retroalimentación del guardado, tres la visibilidad de la siguiente actividad y tres la prioridad de los avisos. Los dos cuidadores señalaron la visibilidad de compartir perfil y la claridad de los permisos. Las dos pacientes plantearon mejoras en la confirmación, el contenido de los avisos y los controles visuales. Los recuentos corresponden a menciones en esta muestra.
+
+**Conclusión.** Las cuatro entrevistas aportan evidencia reciente sobre la utilidad percibida de la Agenda y los recordatorios, así como dificultades declaradas en la confirmación de actividades, la lectura de avisos y la coordinación de acceso. La primera prioridad es comprobar si los pacientes encuentran la acción de confirmar y si ambos segmentos reconocen su resultado. También conviene verificar que se identifiquen los avisos urgentes y que los cuidadores comprendan la diferencia entre consultar y editar antes de compartir el perfil. Estas prioridades orientan la siguiente evaluación.
+
+**Limitaciones.** Las entrevistas guiadas con cuatro participantes permiten identificar temas para una prueba posterior. El alcance es cualitativo y se limita a los dos participantes de cada segmento. La fecha de las sesiones y la versión exacta de la interfaz quedan sin acreditar. Las grabaciones sustentan autoinformes y sugerencias, con transcripción automática y cotejo de pasajes seleccionados. No se midieron tiempos de tarea ni tasas de éxito. Falta observar los flujos sobre una versión identificada antes de asignar severidades o declarar mejoras comprobadas.
 
 ##### Análisis histórico del curso 1ACC0238
 
@@ -4780,7 +4819,7 @@ La sección 6.1.4 documenta pruebas funcionales de los clientes web y móvil, in
 | HU-06 | Orientación inicial / Ayuda contextual | Comprobar si el usuario dispone de instrucciones comprensibles para completar acciones que desconoce. | Pendiente de verificación. | No registrada. | No evaluada |
 | HU-07 | Perfil / Gestión de accesos | Comprobar que el usuario encuentra la función de compartir perfil y comprende los permisos antes de concederlos. | Pendiente de verificación. | No registrada. | No evaluada |
 
-**Estado de la comprobación:** Las cuatro grabaciones de subsanación están disponibles. Sigue pendiente verificar si las tareas grabadas permiten reevaluar estos hallazgos históricos y, donde haya evidencia suficiente, asignar severidades actuales.
+**Estado de la comprobación.** Las declaraciones analizadas en la matriz de subsanación orientan una nueva prueba. La reevaluación de los hallazgos históricos requiere tareas observadas sobre una versión identificada de CareConnect.
 
 La escala de severidad debe aplicarse nuevamente cuando se disponga de resultados observados. Una severidad 0 solo corresponde a un problema descartado o inexistente después de la revisión, y no debe utilizarse para representar evaluaciones pendientes.
 
@@ -4861,7 +4900,7 @@ Asimismo, el análisis permitió reconocer oportunidades de mejora en los acceso
 
 Las valoraciones históricas sirven para organizar las prioridades de revisión, pero no permiten concluir que los problemas persistan o se hayan solucionado en la versión actual. Una nueva inspección, acompañada de capturas, versiones identificadas y resultados observados, será necesaria para establecer severidades actuales y calcular las métricas de cumplimiento.
 
-La subsanación del AV2 priorizará la revisión de las actividades esenciales de cuidado con las cuatro grabaciones recibidas. El estado de la reevaluación se actualizará al cotejar las grabaciones y verificar los resultados de las tareas.
+La matriz de subsanación documenta por separado las declaraciones de las cuatro entrevistas de AV2. La comparación con los hallazgos históricos queda sujeta a una prueba de tareas sobre la versión actual.
 
 **Referencias metodológicas**
 
