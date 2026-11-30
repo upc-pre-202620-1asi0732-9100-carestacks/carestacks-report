@@ -308,6 +308,11 @@ TB2:
     - [Conclusiones y recomendaciones](#conclusiones-y-recomendaciones)
       - [Conclusiones del AV2](#conclusiones-del-av2)
       - [Recomendaciones](#recomendaciones)
+      - [Recomendaciones AV2](#recomendaciones-av2)
+      - [Conclusiones del TB2](#conclusiones-del-tb2)
+      - [Recomendaciones del TB2](#recomendaciones-del-tb2)
+      - [Conclusiones generales](#conclusiones-generales)
+      - [Recomendaciones generales](#recomendaciones-generales)
     - [Video About-the-Team](#video-about-the-team)
   - [Bibliografía](#bibliografía)
   - [Anexos](#anexos)
@@ -4818,6 +4823,15 @@ La siguiente matriz define el seguimiento y la evidencia de cierre. No se atribu
 
 Las tareas de paciente vinculado, creación/edición de eventos y documentos y resolución de avisos quedaron fuera del alcance ejecutable de las cuentas auditadas. Esta limitación no se convierte en un defecto ni se considera cubierta por la inspección de menús y estados vacíos. El cierre requiere capturas, versión identificable y repetición de los casos aplicables; la recepción del documento por sí sola no acredita esa subsanación.
 
+###### Seguimiento de correcciones de la auditoría recibida (TB2)
+
+| Hallazgo | Severidad | Superficie | Estado | Corrección aplicada | Evidencia |
+|---|:---:|---|---|---|---|
+| UX-01 | 3 | Landing Page | Corregido | «Probar app» abre la Web App en una pestaña nueva. | Commit `50780d4`, PR #1 landing, §8.3.3.2 |
+| UX-02 | 2 | Landing Page | Corregido | Contacto por correo con asunto predefinido, sin necesidad de una cuenta de GitHub. | Commit `676390b`, PR #1 landing, §8.3.3.2 |
+| UX-03 | 2 | Landing Page | Corregido | El correo de contacto conserva el plan elegido, su precio y su periodo en el idioma activo. | Commit `6409696`, PR #1 landing, §8.3.3.2 |
+| UX-07 | 2 | Web App | Corregido | Selector ES/EN en el inicio de sesión y la navegación, idioma persistente, soporte de `?lang=` y traducción de los flujos principales. | Commits `e4508b4`–`1b04f0b`, PR #2 web, §8.3.3.3 |
+
 ## Capítulo VII: DevOps Practices
 
 Las secciones **7.1, 7.2 y 7.3** conservan la evidencia de **Continuous Integration, Continuous Delivery y Continuous Deployment** del Trabajo Parcial (04/10/2026). Para AV2 se incorpora **7.4 Continuous Monitoring**, con monitoreo, alertas, notificaciones y benchmark registrados en noviembre de 2026.
@@ -6005,10 +6019,177 @@ La prioridad conserva ERQ-01 antes de ERQ-02 y la dependencia de auditoría/cier
 El [desglose verificable](assets/experiments/av2-completion-2026-11-08/planning-tasks.json) contiene 37 tareas y 214 h propuestas. Todas las tareas están estimadas entre 4 y 8 h, cubren las nueve historias y tienen rol, aceptación y dependencias sin ciclos.
 
 ##### 8.3.3.2. Implemented To-Be Landing Page Evidence
+ 
+En este sprint, la Landing Page de CareConnect se actualizó con vista al pre-lanzamiento. El objetivo fue corregir los hallazgos de la auditoría recibida de NeuroDraw (§6.4.2) que afectan al primer contacto del visitante con el producto. Se atendieron tres hallazgos: UX-01, de severidad 3, y UX-02 y UX-03, de severidad 2. Los cambios se hicieron en la rama `feature/tb2-prelaunch` del repositorio [`carestacks-landing-page`](https://github.com/upc-pre-202620-1asi0732-9100-carestacks/carestacks-landing-page) y se integraron a `main` mediante el [Pull Request #1](https://github.com/upc-pre-202620-1asi0732-9100-carestacks/carestacks-landing-page/pull/1).
+ 
+| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
+|---|---|---|---|---|---|
+| carestacks-landing-page | feature/tb2-prelaunch | 50780d4 | fix(landing): open web app from try-app CTA (UX-01) | El botón «Probar app» del encabezado abre la Web App en una pestaña nueva, en vez de desplazar la página a la sección de planes. | 29/11/2026 |
+| carestacks-landing-page | feature/tb2-prelaunch | 676390b | fix(landing): replace GitHub issues contact with email (UX-02) | El contacto general, el CTA final y los enlaces del pie de página dejan de llevar a GitHub Issues y abren un correo con asunto predefinido, que no exige crear una cuenta. | 29/11/2026 |
+| carestacks-landing-page | feature/tb2-prelaunch | 6409696 | fix(landing): keep selected plan in contact email (UX-03) | Cada botón «Elegir plan» genera un correo cuyo asunto y cuerpo incluyen el plan elegido, su precio y su periodo, en el idioma activo. | 29/11/2026 |
+| carestacks-landing-page | main | c61dcdb | Merge pull request #1 from …/feature/tb2-prelaunch | Integración de las tres correcciones a `main`. | 29/11/2026 |
+ 
+**Verificación.** Las correcciones se compilaron (`npm run build`) y pasaron el análisis estático (`npm run lint`) sin errores ni advertencias. El pipeline de integración continua del repositorio se ejecutó sobre el Pull Request.
+ 
+![Pipeline de CI de la Landing Page aprobado en el PR #1](assets/experiments/tb2-web-landing-2026-11-29/lp-pr-ci-passed.png)
 
+*Figura 36. Checks de integración continua (Landing CI) aprobados en el Pull Request #1 de `carestacks-landing-page`.*
+ 
+**Evidencia antes y después**
+ 
+| Hallazgo | Antes | Después |
+|---|---|---|
+| UX-01: «Probar app» llevaba a Planes | ![](assets/experiments/tb2-web-landing-2026-11-29/lp-before-ux01-cta.png) | ![](assets/experiments/tb2-web-landing-2026-11-29/lp-after-ux01-cta.png) |
+| UX-02: el contacto exigía una cuenta de GitHub | ![](assets/experiments/tb2-web-landing-2026-11-29/lp-before-ux02-contacto.png) | ![](assets/experiments/tb2-web-landing-2026-11-29/lp-after-ux02-contacto.png) |
+| UX-03: la elección del plan no se conservaba | ![](assets/experiments/tb2-web-landing-2026-11-29/lp-before-ux03-plan.png) | ![](assets/experiments/tb2-web-landing-2026-11-29/lp-after-ux03-plan.png) |
+| UX-03: elección conservada también en inglés | — | ![](assets/experiments/tb2-web-landing-2026-11-29/lp-after-ux03-plan-en.png) |
+
+![Web App abierta en inglés mediante el parámetro ?lang=en](assets/experiments/tb2-web-landing-2026-11-29/web-after-ux07-lang-param.png)
+
+*Figura 37. La Web App inicia en inglés al recibir `?lang=en` en la URL.*
+ 
+**Limitación.** El despliegue de la Landing en Vercel no está configurado para actualizarse automáticamente con cada integración a `main`. Por eso las capturas del «después» se tomaron en el entorno local (`npm run dev`) a partir del mismo commit integrado. La versión pública se actualiza cuando se ejecuta el despliegue manual.
+
+ 
 ##### 8.3.3.3. Implemented To-Be Frontend-Web Application Evidence
+ 
+En la Frontend Web Application se corrigió el hallazgo UX-07 de la auditoría de NeuroDraw: «La Landing permite seleccionar inglés, pero las pantallas examinadas de la Web App solo se mostraron en español» (severidad 2, Inclusive Design). Se implementó un soporte de idiomas ES/EN ligero, sin dependencias nuevas ni generación de código. El trabajo se hizo en la rama `feature/tb2-web-i18n` del repositorio [`carestacks-web`](https://github.com/upc-pre-202620-1asi0732-9100-carestacks/carestacks-web) y se integró mediante el [Pull Request #2](https://github.com/upc-pre-202620-1asi0732-9100-carestacks/carestacks-web/pull/2).
+ 
+| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
+|---|---|---|---|---|---|
+| carestacks-web | feature/tb2-web-i18n | e4508b4 | feat(i18n): add lightweight ES/EN language controller | Controlador de idioma (`ValueNotifier`) con español por defecto, persistencia en `shared_preferences` y lectura del parámetro `?lang=es\|en` de la URL. Catálogo `AppStrings` con textos en ES y EN. | 29/11/2026 |
+| carestacks-web | feature/tb2-web-i18n | f488b3c | feat(i18n): add language switch to login and navigation (UX-07) | Selector `ES \| EN` accesible (Semantics y tooltip) en el inicio de sesión, en el menú lateral de escritorio y en la barra superior móvil. El cambio de idioma reconstruye la interfaz sin recargar la página ni perder lo escrito en los formularios. | 29/11/2026 |
+| carestacks-web | feature/tb2-web-i18n | f7482ae | feat(i18n): translate main screens and empty states (UX-07) | Traducción del inicio de sesión y el registro, la navegación, los títulos de página, los estados vacíos y sin permiso, y los botones principales de Home, Agenda, Documentos, Diario, Notificaciones y Perfil. | 29/11/2026 |
+| carestacks-web | feature/tb2-web-i18n | a349e74 | test(i18n): cover language switch and lang query param | Dos pruebas de widget: cambio a EN en el inicio de sesión con persistencia, y arranque en inglés a partir de `?lang=en` o del valor guardado. | 29/11/2026 |
+| carestacks-web | feature/tb2-web-i18n | 1b04f0b | ci(web): pin Flutter 3.47.3 to keep analyze reproducible | El pipeline usaba la última versión estable de Flutter, que marcó `material.dart` como obsoleto y hacía fallar `flutter analyze` en todo el proyecto. Se fijó en el CI la misma versión del entorno local (3.47.3) para que los resultados sean reproducibles. | 29/11/2026 |
+ 
+**Alcance del cambio.** Se modificaron 18 archivos (+791 / −109). No se tocaron la lógica de negocio, la configuración de la API (`lib/core/config/api_config.dart`) ni la capa de red. Los textos en español se conservaron sin cambios, de modo que las 36 pruebas previas siguen pasando sin modificaciones.
+ 
+**Verificación.** `flutter analyze` no reporta problemas y `flutter test` aprueba **38 pruebas**: las 36 previas y las 2 nuevas. El pipeline `web-ci.yml` (analyze, test y build web) se ejecutó con éxito sobre el Pull Request.
+ 
+![Pipeline de CI de la Web App aprobado en el PR #2](assets/experiments/tb2-web-landing-2026-11-29/web-pr-ci-passed.png)
+ 
+*Figura 38. Checks de integración continua aprobados en el Pull Request #2 de `carestacks-web`.*
+ 
+![Suite de pruebas de la Web App](assets/experiments/tb2-web-landing-2026-11-29/web-after-ux07-tests.png)
+ 
+*Figura 39. Ejecución de `flutter test` con 38 pruebas aprobadas.*
+ 
+**Evidencia antes y después**
+ 
+| Antes (solo español) | Después: inicio de sesión en EN | Después: navegación en EN |
+|---|---|---|
+| ![](assets/experiments/tb2-web-landing-2026-11-29/web-before-ux07-idioma.png) | ![](assets/experiments/tb2-web-landing-2026-11-29/web-after-ux07-login-en.png) | ![](assets/experiments/tb2-web-landing-2026-11-29/web-after-ux07-home-en.png) |
+ 
+**Pendiente de traducción.** El soporte cubre los flujos de mayor impacto, pero la Web App todavía no está traducida por completo. Siguen en español:
+ 
+- Los formatos de fecha relativos («hace 2 h»).
+- Los formularios de alta y edición de eventos, notas y documentos.
+- Algunos títulos de sección y badges de estado.
+- El buscador de documentos.
+- El atributo `lang` del documento HTML.
+Estos elementos se registran como trabajo pendiente para la siguiente iteración.
 
 ##### 8.3.3.4. Implemented To-Be Native-Mobile Application Evidence
+
+Esta sección documenta los flujos To-Be implementados en la aplicación móvil del cuidador de CareConnect, ubicada en el repositorio [`carestacks-mobile-app`](https://github.com/upc-pre-202620-1asi0732-9100-carestacks/carestacks-mobile-app) y desarrollada en Flutter. Los flujos cubiertos son la confirmación por pulsación sostenida, Deshacer durante 10 segundos, el cierre con motivo, la sincronización de la Agenda, las preferencias de notificación y el registro de eventos de tracking.
+
+La implementación quedó integrada en la rama `develop` en el commit [`92d1885`](https://github.com/upc-pre-202620-1asi0732-9100-carestacks/carestacks-mobile-app/commit/92d1885d5da6caef38a9c865ac1357cecf339d16), el 29 de noviembre de 2026. La validación documentada corresponde a pruebas automatizadas con datos sintéticos en GitHub Actions, sobre `ubuntu-latest`; no corresponde a una ejecución manual en un emulador o dispositivo Android. Los cinco PR de las fases se integraron a `develop` en orden: [#4](https://github.com/upc-pre-202620-1asi0732-9100-carestacks/carestacks-mobile-app/pull/4), [#5](https://github.com/upc-pre-202620-1asi0732-9100-carestacks/carestacks-mobile-app/pull/5), [#6](https://github.com/upc-pre-202620-1asi0732-9100-carestacks/carestacks-mobile-app/pull/6), [#7](https://github.com/upc-pre-202620-1asi0732-9100-carestacks/carestacks-mobile-app/pull/7) y [#8](https://github.com/upc-pre-202620-1asi0732-9100-carestacks/carestacks-mobile-app/pull/8).
+
+###### Entorno de ejecución
+
+La implementación y el CI usan Flutter 3.44.9 y Dart 3.12.2. El workflow fija Flutter 3.44.9 para que las validaciones sean reproducibles. El modo de datos se controla mediante `--dart-define=USE_FAKE=true`: en ese modo la aplicación usa implementaciones locales en memoria que simulan al servidor. Con `USE_FAKE=false`, usa los adaptadores HTTP y la URL configurada mediante `--dart-define=API_BASE_URL`.
+
+Las pruebas automatizadas ejercitan las implementaciones locales con datos sintéticos. No se registró una ejecución manual de los flujos contra un backend real ni en un emulador o dispositivo Android. Tampoco se adjuntaron capturas o un video de una ejecución manual.
+
+###### Arquitectura de la implementación
+
+El contrato está centralizado en `agenda_contract.dart` y define las interfaces `AgendaRepository`, `SyncChannel`, `NotificationPrefsRepository` y `TrackingSink`, junto con los modelos y códigos de eventos. Las implementaciones HTTP y locales se conectan desde `AgendaBindings`, según el valor de `USE_FAKE`.
+
+`FakeAgendaRepository` simula el comportamiento del servidor: mantiene un reloj propio, asigna una variante A o B por círculo, rechaza Deshacer una vez vencidos los 10 segundos, conserva el historial y guarda las acciones en un log de auditoría en memoria. Las acciones usan un `actionId` UUID generado por el cliente; los reintentos reutilizan ese identificador y no duplican registros. En el modo HTTP, la variante se consulta al repositorio; el cliente no asigna la variante experimental por sí mismo.
+
+###### Trazabilidad
+
+Los cambios se integraron mediante ramas feature y pull requests hacia `develop`:
+
+| Flujo | Historia/tarea | Pull request |
+|---|---|---|
+| Base de contrato, repositorios locales y tracking | Base común | [#4](https://github.com/upc-pre-202620-1asi0732-9100-carestacks/carestacks-mobile-app/pull/4) |
+| Confirmación sostenida | US-01, S1-11 | [#5](https://github.com/upc-pre-202620-1asi0732-9100-carestacks/carestacks-mobile-app/pull/5) |
+| Deshacer | US-05, S1-23 | [#6](https://github.com/upc-pre-202620-1asi0732-9100-carestacks/carestacks-mobile-app/pull/6) |
+| Cierre con motivo | US-07, S1-08 | [#7](https://github.com/upc-pre-202620-1asi0732-9100-carestacks/carestacks-mobile-app/pull/7) |
+| Sincronización y preferencias | TS-01, S1-16 y S1-19; US-06, S2-11 | [#8](https://github.com/upc-pre-202620-1asi0732-9100-carestacks/carestacks-mobile-app/pull/8) |
+
+###### Confirmación por pulsación sostenida
+
+En la variante B, el cuidador debe mantener presionado el botón durante un segundo. Un anillo animado muestra el progreso; si suelta antes, la acción se cancela y el indicador vuelve a cero. Al completar el segundo, la aplicación genera una respuesta háptica y llama a `AgendaRepository.confirm(eventId, actionId)`. En la variante A se conserva el botón de un toque. Ambas variantes registran `MED_CONFIRMED`.
+
+El control incluye `Semantics` con una acción alternativa para lectores de pantalla y mantiene un tamaño táctil mínimo de 48 dp.
+
+**Evidencia visual pendiente:** no se adjuntaron capturas de las variantes A o B. Insertar aquí las capturas reales una vez que se ejecute la aplicación en un emulador o dispositivo Android.
+
+###### Deshacer durante 10 segundos
+
+Después de confirmar, la interfaz muestra un banner con cuenta regresiva calculada a partir de `confirmedAt` y `undoDeadline` recibidos en el resultado de confirmación. Al tocar Deshacer, llama a `AgendaRepository.undo(originalActionId, actionId)` y presenta la respuesta del repositorio, incluido el error cuando la ventana expiró o falla la red. La confirmación original permanece en el historial.
+
+La acción emite `UNDO_TRIGGERED`. Las pruebas usan `fake_async` para avanzar el reloj simulado: Deshacer funciona a los 9 segundos, se rechaza a los 11 segundos y un reintento con el mismo `actionId` no duplica el registro.
+
+**Evidencia visual pendiente:** no se adjuntó una captura del banner de Deshacer.
+
+###### Cierre con motivo
+
+El botón Resolver abre una hoja inferior con motivos codificados y sin texto libre:
+
+- `PATIENT_REFUSED`
+- `UNAVAILABLE`
+- `OTHER_CAREGIVER_DID`
+- `MEDICATION_UNAVAILABLE`
+- `OTHER`
+
+El flujo llama a `AgendaRepository.resolveWithReason(eventId, reasonCode, actionId)` y emite `MED_RESOLVED_WITH_REASON`. No se contabiliza como confirmación ni emite `MED_CONFIRMED`; su comportamiento es el mismo en las variantes A y B. Las pruebas cubren el reintento idempotente y la propagación de errores de autorización, incluidos 401 y 403.
+
+**Evidencia visual pendiente:** no se adjuntó una captura del selector de motivos.
+
+###### Sincronización
+
+En el modo local, `FakeSyncChannel` expone un flujo de eventos de Agenda. La tarjeta se actualiza al recibir un cambio simulado desde otra sesión. La pantalla de debug incluye el botón «Simular otra sesión confirma». Al reconectar, la aplicación vuelve a solicitar el estado al servidor y no crea acciones de auditoría locales por ese cambio observado. El flujo emite `SYNC_STATE_OBSERVED`.
+
+La sincronización se verificó con pruebas de widget y el canal simulado; no se probó con dos dispositivos físicos ni con un backend real.
+
+**Evidencia visual pendiente:** no se adjuntó una captura de la actualización por cambio externo.
+
+###### Preferencias de notificación
+
+La pantalla de preferencias consulta el permiso del sistema mediante `permission_handler` 12.0.3 y revalida su estado al volver a primer plano (`AppLifecycleState.resumed`). Si el sistema no permite conocer el estado, la interfaz muestra «desconocido» y no asume que el permiso está activo. Revocar el permiso no bloquea las acciones de Agenda. Los cambios de preferencia emiten `NOTIFICATION_PREFERENCE_CHANGED`.
+
+**Evidencia visual pendiente:** no se adjuntó una captura de la pantalla de preferencias.
+
+###### Tracking y auditoría
+
+Los eventos implementados son `MED_CONFIRMED`, `UNDO_TRIGGERED`, `MED_RESOLVED_WITH_REASON`, `NOTIFICATION_PREFERENCE_CHANGED` y `SYNC_STATE_OBSERVED`. Cada evento incluye `experimentId`, `variantGroup`, `circleId` y `participantId` seudónimos, `eventId` UUID, timestamp UTC, versión de aplicación `0.1.0` y plataforma `mobile`.
+
+`TrackingService` valida que la variante sea `a` o `b` y rechaza propiedades sensibles como nombres, diagnósticos, texto de medicación, títulos, descripciones, notas, correo y teléfono. En modo fake, el panel de debug permite observar el log de auditoría en memoria.
+
+**Evidencia visual pendiente:** no se adjuntó una captura del panel de auditoría.
+
+###### Pruebas y validación
+
+La validación final del PR #8 se ejecutó en [GitHub Actions](https://github.com/upc-pre-202620-1asi0732-9100-carestacks/carestacks-mobile-app/actions/runs/46312305550). El workflow completó correctamente `flutter analyze`, `flutter test` y la compilación del APK Android debug. En la ejecución local de `flutter test --no-pub` pasaron las 32 pruebas; `dart analyze` reportó «No issues found».
+
+Las pruebas automatizadas cubren la cancelación de la pulsación antes de un segundo, la confirmación al completar un segundo, la presentación de controles según variante, idempotencia por `actionId`, la ventana de Deshacer de 10 segundos con `fake_async`, los motivos fijos, la ausencia de `MED_CONFIRMED` al resolver, la sincronización simulada, las preferencias de notificación y las propiedades comunes del tracking.
+
+No se registraron pruebas manuales en emulador o dispositivo Android. La evidencia presentada acredita las validaciones automatizadas y la compilación del CI; no acredita una evaluación de uso con cuidadores ni resultados de métricas del experimento.
+
+###### Contrato de API propuesto
+
+La confirmación usa `PATCH /api/agenda/{id}/confirm`, ruta existente según el alcance del proyecto. El contrato de la aplicación también define `POST /api/agenda/{id}/undo` y `POST /api/agenda/{id}/resolve`, además de rutas propuestas para consultar la variante, sincronización, preferencias y envío de tracking.
+
+Las rutas y los payloads de Undo, Resolve, variante, sincronización, preferencias y tracking son propuestas pendientes de validación con el equipo de backend. No se verificó en esta sesión que estén implementadas en el servidor. La aplicación HTTP está preparada para consumirlas usando `API_BASE_URL`; la validación final se hizo con las implementaciones fake.
+
+
+**Alineación de contrato con el backend To-Be (§8.3.3.5):** en la integración posterior en `carestacks-backend-api`, los flujos equivalentes operan bajo `PATCH /api/agenda/{id}/confirm`, `POST /api/agenda/{id}/undo`, `POST /api/agenda/{id}/resolve-with-reason` y `/api/experiments/{circles,events,scheduler,preferences}` (`develop` / `main`), mientras la rama `develop` -> `main` de `carestacks-mobile-app` (PR #8, merge `5de496d`) conserva las pruebas sobre adaptadores locales.
+
+El video demostrativo del producto To-Be (*About the Product*) se enlaza en la sección [8.6.1. About-the-Product Intro Video](#861-about-the-product-intro-video) y en el [Anexo: Videos](#anexo-videos).
 
 ##### 8.3.3.5. Implemented To-Be RESTful API and/or Serverless Backend Evidence
 
@@ -6041,7 +6222,7 @@ La especificación OpenAPI generada automáticamente en `/v3/api-docs` ([`openap
 
 ![Operaciones OpenAPI 3.0 To-Be verificadas](assets/experiments/tb2-backend-2026-11-25/openapi-tobe-endpoints.png)
 
-*Evidencia de endpoints To-Be exportada desde `/v3/api-docs` en `carestacks-backend-api`: asignación por círculo, stream SSE autenticado, confirmación reversible, cierre con motivo, planificador escalonado y exportación estadística.*
+*Figura 40. Evidencia de endpoints To-Be exportada desde `/v3/api-docs` en `carestacks-backend-api`: asignación por círculo, stream SSE autenticado, confirmación reversible, cierre con motivo, planificador escalonado y exportación estadística.*
 
 ###### Gate de verificación automatizada y ensayo técnico sintético
 
@@ -6049,7 +6230,7 @@ Se ejecutó el pipeline local completo mediante `mvn -B clean verify` con **JDK 
 
 ![Gate de pruebas Maven Surefire en TB2](assets/experiments/tb2-backend-2026-11-25/surefire-tb2-gate.png)
 
-*Evidencia de ejecución de `mvn -B clean verify` ([`surefire-results.json`](assets/experiments/tb2-backend-2026-11-25/surefire-results.json)): suites de dominio, fronteras de seguridad, aislamiento de Notificaciones, cálculos de Welch y ciclo de vida experimental con reloj controlado.*
+*Figura 41. Evidencia de ejecución de `mvn -B clean verify` ([`surefire-results.json`](assets/experiments/tb2-backend-2026-11-25/surefire-results.json)): suites de dominio, fronteras de seguridad, aislamiento de Notificaciones, cálculos de Welch y ciclo de vida experimental con reloj controlado.*
 
 | Suite incorporada o ampliada | Historias / controles verificados | Resultado comprobable |
 |---|---|---|
@@ -6070,7 +6251,7 @@ El análisis corresponde a la actividad registrada entre el 10 y el 29 de noviem
 
 ![Backend TB2 Insights](assets/Insights-backend-tb2.png)
 
-*Figura 36. Estadísticas de colaboración del repositorio Backend RESTful API durante el TB2.*
+*Figura 42. Estadísticas de colaboración del repositorio Backend RESTful API durante el TB2.*
 
 Durante el TB2, el repositorio del backend registró 2 commits de un integrante, excluyendo merges, orientados al módulo de experimentación To-Be y a sus pruebas. Al momento de la captura, estos cambios se encontraban en ramas de trabajo y no se habían integrado en `main`.
 
@@ -6080,7 +6261,7 @@ Estos resultados evidencian actividad de desarrollo del backend To-Be durante el
 
 ![Mobile TB2 Insights](assets/Insights-mobile-tb2.png)
 
-*Figura 37. Estadísticas de colaboración del repositorio Native Mobile Application durante el TB2.*
+*Figura 43. Estadísticas de colaboración del repositorio Native Mobile Application durante el TB2.*
 
 Durante el TB2, el repositorio móvil registró 19 commits de un integrante, excluyendo merges, y 5 Pull Requests fusionadas en `develop`, sobre los flujos To-Be de confirmación, deshacer, cierre con motivo, sincronización y preferencias. Al momento de la captura, estos cambios no se habían integrado en `main`.
 
@@ -6090,11 +6271,11 @@ La actividad registrada evidencia el desarrollo de la aplicación móvil To-Be, 
 
 ![Report TB2 Insights](assets/insights_report_commitsTB2.png)
 
-*Figura 38. Estadísticas de colaboración del repositorio Project Report durante el TB2.*
+*Figura 44. Estadísticas de colaboración del repositorio Project Report durante el TB2.*
 
 ![Report TB2 Network](assets/insights_report_branchsTB2.png)
 
-*Figura 39. Ramas del repositorio Project Report durante el TB2.*
+*Figura 45. Ramas del repositorio Project Report durante el TB2.*
 
 Durante el TB2, hasta el momento de la captura, el repositorio del informe registró 25 commits de cuatro integrantes, excluyendo merges, distribuidos en las ramas `develop`, `chapter-8`, `fix/av2-observaciones` y `feature/tb2-backend-evidence`. El gráfico muestra que estos cambios aún no se habían integrado en `main`.
 
@@ -6104,34 +6285,495 @@ Estos resultados evidencian la participación de cuatro integrantes en la docume
 
 Los resultados muestran diferencias en la distribución de las contribuciones entre los repositorios. Durante el TB2, el informe presenta actividad de cuatro integrantes, mientras que el backend y la aplicación móvil registran un autor cada uno. Esta distribución puede relacionarse con la especialización de responsabilidades del equipo, aunque requiere contrastarse con el historial de commits y los Sprint Backlogs para identificar las contribuciones específicas de cada integrante.
 
-Las capturas TB2 cubren backend, aplicación móvil e informe. La web, la Landing Page y la aplicación Android no registran commits durante este período, por lo que no se incluyen capturas nuevas. La evidencia de entregas anteriores se conserva en la sección 5.2.7. Los conteos de commits no equivalen por sí solos a horas de trabajo, calidad o valoración individual.
+Las capturas TB2 reflejan el corte previo a las integraciones finales del 29/11/2026 y cubren backend, aplicación móvil e informe. Con posterioridad a dichas capturas y antes del cierre de entrega TB2, se integraron en `main` los cambios de los cuatro productos activos: `carestacks-backend-api` (2 commits del módulo `experiments` integrados en `main`, `6ddc892`), `carestacks-mobile-app` (19 commits en los PRs #4–#8 integrados en `develop` y `main`, `5de496d`), `carestacks-landing-page` (3 commits en PR #1, `c61dcdb`), `carestacks-web` (5 commits en PR #2, `7d6942b`), además de la consolidación del informe en `carestacks-report`. La aplicación Android del paciente (`carestacks-frontend`) no registró commits nuevos en el período TB2 y conserva su evidencia de colaboración previa en §5.2.7. Los conteos de commits no equivalen por sí solos a horas de trabajo, calidad o valoración individual.
 
 #### 8.3.4. To-Be Validation Interviews
 
 ##### 8.3.4.1. Diseño de Entrevistas
 
+**Objetivo general.** Evaluar si los usuarios comprenden y, cuando el entorno lo permita, pueden ejecutar los flujos To-Be de registro y coordinación en CareConnect con eventos de medicación ficticios. Las sesiones producirán evidencia formativa de usabilidad para revisar el diseño y preparar el piloto técnico de §8.2.2.3.
+
+**Objetivos específicos**
+
+- Observar si los cuidadores identifican cómo confirmar, revertir y cerrar con motivo un registro, y si distinguen los estados resultantes.
+- Comprobar qué estado identifica un segundo cuidador, a quién atribuye acceso y cómo interpreta un aviso de registro pendiente.
+- Identificar barreras de legibilidad, comprensión, uso del gesto sostenido y acceso a las preferencias en web y móvil.
+- Registrar finalización, ayuda, errores, tiempo y facilidad percibida en tareas interactivas, y comprensión del flujo en demostraciones conceptuales.
+
+**Segmentos y selección.** El plan original contempló **seis participantes** seleccionados por conveniencia, cuatro del segmento cuidador y dos del segmento paciente. Buscaba diversidad de autonomía y experiencia digital e incluía perfiles de cuidadores de 25–40 y 41–60 años para explorar ERQ-04. Los criterios previstos fueron participación voluntaria, capacidad de comprender y otorgar consentimiento con apoyos de comunicación si fueran necesarios, y disponibilidad para una sesión. El protocolo permitía usar un dispositivo de prueba y apoyos habituales, y excluía a integrantes del equipo de producto y personas sin consentimiento.
+
+La muestra documentada en esta entrega quedó conformada por **cuatro participantes**, dos cuidadoras (TB2-01 y TB2-02) y dos pacientes geriátricas (TB2-05 y TB2-06). Las entrevistas aportan evidencia formativa. El número de casos y la selección por conveniencia limitan la comparación por edad y la generalización. El diseño experimental requiere su propia muestra.
+
+**Metodología y duración previstas.** El protocolo plantea una entrevista individual semiestructurada con prueba moderada y verbalización voluntaria, presencial o remota, de **35–45 minutos**. El registro de §8.3.4.2 recoge cuatro entrevistas cotejadas con sus grabaciones. La duración de cada archivo y la ejecución de tareas se documentan por separado del protocolo previsto. Se dedicarán 5 minutos al consentimiento y contexto, 5 a la familiarización, 20–25 a las tareas aplicables y 5–10 a las preguntas y el cierre. El moderador lee los objetivos de las tareas sin adelantar el gesto ni la ruta. El observador registra el primer intento y aplica la pauta de ayuda descrita debajo de las tareas. Para T3, una segunda persona del equipo opera la cuenta ficticia cuando haga falta. Las personas adultas mayores revisan la comprensión de estados, avisos y preferencias con su rol y permisos verificados. Las acciones reservadas al cuidador se presentan conceptualmente a ese segmento.
+
+**Consentimiento y cuidado de los datos.** Antes de la sesión, entregar una hoja de información comprensible con propósito, actividad, duración, posibles molestias, acceso a datos, contacto del equipo y derecho a omitir preguntas, hacer una pausa o retirarse sin consecuencias. Confirmar comprensión y registrar el consentimiento de participación. Solicitar aparte permiso voluntario para grabar pantalla o audio, indicando qué se capturará y quién tendrá acceso. Si se rechaza la grabación, usar notas seudonimizadas. Detener la grabación o recolección cuando se solicite y tramitar el retiro según los términos informados. Utilizar cuentas de prueba, evitar notificaciones personales y recoger únicamente los datos del instrumento. Guardar consentimientos, contactos y correspondencia de códigos por separado de las observaciones, en un espacio institucional con acceso restringido. Antes de reclutar, informar y registrar una fecha de eliminación de contactos, notas identificables y grabaciones acorde con el plazo de evaluación del curso. El informe conserva solo síntesis y referencias de acceso restringido cuando exista autorización. El repositorio contiene instrumentos vacíos y resultados desidentificados. Si se comparte una cita, redactar detalles identificables y comprobar que su uso esté cubierto por el consentimiento.
+
+**Escenarios sintéticos.** Crear un perfil «Caso de prueba», dos cuentas ficticias con autorización vigente, una cuenta de comprobación sin acceso y registros de Agenda con la etiqueta «Medicación ficticia». Preparar eventos independientes para confirmación, reversión y cierre, y una secuencia con t0 ficticio para avisos. Restablecer el estado entre tareas y registrar versión, plataforma, rol, apoyo y modalidad. Mientras falte evidencia de implementación To-Be en la versión de prueba, las acciones que dependan de ella se presentan en pantallas o tarjetas identificadas como demostración conceptual. Pasar a modo interactivo solo tras comprobar cada capacidad en esa versión y con los permisos del rol. La confirmación simple de As-Is puede usarse para familiarización, identificada como tal. Para T2, leer la consigna antes de iniciar la ventana de reversión. Para T5, preparar registros independientes con horarios escalonados para observar las transiciones durante la sesión. Si se muestran estados preconstruidos, registrarlos como demostración conceptual. Los tiempos de sesión se recogen por separado de la telemetría experimental.
+
+**Guion de introducción.** «Estamos evaluando CareConnect. La sesión usará cuentas y registros ficticios. Te pediremos que realices algunas actividades o que nos expliques qué entiendes de una pantalla. Puedes decir lo que buscas o esperas que ocurra, omitir una pregunta, hacer una pausa o terminar en cualquier momento. Usaremos tus observaciones para mejorar el diseño. Antes de comenzar, revisemos cómo se usarán los datos y si deseas autorizar la grabación».
+
+| Tarea y consigna | Historia / pregunta | Perfil y modo | Criterio observable y registro |
+|---|---|---|---|
+| **T1. Confirmar.** «Registra como confirmada esta actividad ficticia desde Agenda». | US-01 / ERQ-01 | Cuidador. Interactiva si la pulsación sostenida está disponible, conceptual en otro caso. | Mantiene el control 1 s, identifica el cambio de estado y la opción «Deshacer». Registrar toques breves, liberación anticipada, ayuda y barreras de interacción. |
+| **T2. Revertir.** «Acabas de confirmar el registro equivocado. Corrígelo». | US-05, US-01 / ERQ-01. ERQ-04, observación exploratoria. | Cuidador. Interactiva con reversión funcional, conceptual con secuencia de pantallas. | Activa «Deshacer» dentro de 10 s desde la confirmación aceptada y reconoce el estado corregido. Si existe auditoría, comprobar el vínculo con la acción original. Registrar si confunde reversión con cancelación de Agenda. |
+| **T3. Consultar estado compartido.** «Revisa este registro y explica qué estado muestra y qué significa». | US-02 / ERQ-01. El contexto de relevo orienta ERQ-03. | Cuidador o co-cuidador. Consulta adaptada al adulto mayor según permisos. Interactiva con dos sesiones activas, conceptual con pantallas. | **Participante:** identifica el estado mostrado y explica qué significa después de confirmar y revertir. **Sincronización:** el verificador contrasta el estado esperado con el de la segunda sesión autorizada y registra el tiempo desde la acción y si coincide en ≤5 s. **Acceso:** el verificador comprueba por separado que la cuenta sin permiso no recibe la actualización. En modo conceptual se valora la interpretación del estado con pantallas. Las dos comprobaciones técnicas quedan sin ejecutar. |
+| **T4. Cerrar con motivo.** «El escenario indica que esta actividad ficticia no se realizó. Documenta el motivo permitido y deja el registro resuelto». | US-07 / ERQ-01 y ERQ-02, capacidad común de cierre. | Cuidador. Interactiva si hay persistencia de motivo, conceptual en otro caso. | Elige un código de escenario, por ejemplo «No realizada en la simulación», y reconoce que el estado queda resuelto con motivo. Registrar cualquier confirmación por error. |
+| **T5. Interpretar avisos.** «Revisa esta secuencia y explica qué ocurre si el registro sigue pendiente y qué cambia si se resuelve». | US-03, US-04 / ERQ-02 | Ambos segmentos, según su rol. Interactiva con programación y entrega verificadas, conceptual mediante tarjetas secuenciales en otro caso. | Identifica aviso en t0, recordatorio al cuidador en +15 y aviso a co-cuidadores autorizados en +30 si sigue pendiente en B. Identifica que A solo avisa en t0 y que una resolución detiene los escalones. Registrar a quién cree que llega cada aviso y qué entiende por «pendiente». |
+| **T6. Ajustar preferencias.** «Silencia los avisos del escenario y vuelve a consultar Agenda». | US-06 / ERQ-02 | Ambos segmentos, según su rol. Interactiva con preferencias operativas, conceptual en otro caso. | Localiza y cambia la preferencia, identifica su alcance y conserva acceso a Agenda. Registrar tipo de permiso y estado desconocido cuando el sistema operativo impida observarlo. |
+
+ERQ-03 se aborda con una pregunta abierta sobre cómo se prepara un relevo y qué información cuesta localizar. Su línea base requiere una tarea independiente y cronometrada con las herramientas habituales. Para ERQ-04 se documentarán barreras de T1–T2 junto con rango de edad y experiencia digital cuando se cuente con ambos perfiles, sin inferir diferencias poblacionales. ERQ-05 queda para una cohorte futura de siete días con y sin el indicador de continuidad. Ninguna de estas tres preguntas agrega criterios de decisión a EXP-01 o EXP-02.
+
+**Preguntas abiertas**
+
+1. ¿Qué te indicó que el registro cambió? ¿Qué esperarías que viera otra persona con acceso?
+2. ¿Cómo distinguirías una confirmación, una reversión y un cierre con motivo?
+3. ¿Qué entendiste por «pendiente» en el aviso? ¿Qué parte del texto o del momento de envío te causó dudas?
+4. ¿Cómo preparas hoy un relevo y qué información te toma más tiempo localizar?
+5. ¿Qué dificultó encontrar, leer o activar los controles? ¿Qué cambiarías?
+
+**Preguntas cerradas.** Tras cada tarea interactiva, «¿Qué tan fácil fue realizarla?» (1 = muy difícil, 2 = difícil, 3 = ni fácil ni difícil, 4 = fácil, 5 = muy fácil). Para T3 y T5, «¿Quién puede ver o recibir este estado o aviso?» (cuidador asignado / co-cuidadores autorizados / ambos, según el caso / no sé). Para T4, «¿El cierre con motivo equivale a confirmar la actividad?» (sí / no / no sé). En T6, «¿Silenciar avisos cambia tu acceso a Agenda?» (sí / no / no sé). Registrar comprensión por elemento al observar demostraciones y reservar el tiempo y la escala de facilidad para las tareas ejecutadas.
+
+**Instrumento y criterios de registro.** Usar la ficha de sesión y la tabla de observación de §8.3.4.2. En modo interactivo registrar **completada sin ayuda**, **completada con ayuda**, **fallida**, **interrumpida** o **no ejecutada**. Registrar el primer intento, incluso si después hay una corrección. Cronometrar desde el fin de la consigna hasta el resultado o la interrupción e indicar pausas y su causa. Medir aparte el plazo técnico de T2 desde la confirmación y el de T3 desde la acción correspondiente.
+
+**T3 y condiciones técnicas.** Registrar la comprensión del estado mostrado, el resultado de sincronización y el resultado del control de acceso en campos distintos. Si la actualización llega tarde y la participante puede interpretar el estado cuando aparece, calificar su respuesta y registrar la demora por separado. Si la condición técnica impide completar la tarea, registrar **interrumpida por condición técnica** e indicar la causa. Una prueba con pantallas permite recoger comprensión conceptual y se registra por separado.
+
+**Comprensión.** Aplicar las categorías a la explicación observada. Dejar como dato faltante una respuesta que no pudo recogerse por interrupción o retiro.
+
+| Nivel | Regla | Ejemplo T3 | Ejemplo T5 |
+|---|---|---|---|
+| Correcta | Identifica los elementos esenciales y explica su significado sin errores. | Distingue el estado tras confirmar y revertir, y explica qué significa el estado que ve. | Distingue el aviso único de A de los avisos de B, identifica cuándo y quién recibe los adicionales y explica que se detienen al resolver el registro. |
+| Parcial | Reconoce parte de la información, con omisiones y sin invertir el estado o la regla central. | Identifica el estado que ve, pero omite qué cambia al revertir. | Reconoce que los avisos adicionales dependen del estado pendiente, pero omite un destinatario o un momento. |
+| Incorrecta | Confunde el estado o la regla central, o responde que desconoce su significado. | Interpreta un estado pendiente como confirmación. | Interpreta que los avisos adicionales siguen después de resolver el registro. |
+
+**Ayuda neutral.** Dar primero la consigna completa y dejar que la participante intente responder o actuar. Ofrecer ayuda después del primer intento si la solicita, indica que está bloqueada o llega al límite de observación fijado para esa consigna antes de la sesión. Repetir la consigna o preguntar «¿Qué buscarías ahora?» sin señalar un control ni dar la respuesta. Registrar motivo, momento, ayuda exacta y resultado antes y después. Distinguir la ayuda de moderación de las tecnologías de apoyo habituales. Si el moderador muestra la ruta o aporta la respuesta para continuar, registrar esa intervención como demostración. Distinguir «no aplica» de «dato faltante» e indicar la causa. La grabación, cuando esté autorizada, es un respaldo opcional.
+
+**Limitaciones.** La muestra pequeña de conveniencia, el entorno de prueba, la intervención del moderador, el aprendizaje por orden de tareas y la variación de dispositivo, conectividad, ayudas y fidelidad del prototipo limitan la generalización. Registrar esas condiciones y mantener las consignas comparables. Los resultados de sesión describen interacción o comprensión en el escenario. La respuesta a las hipótesis de las tarjetas requiere la asignación, el seguimiento y la auditoría de §8.2.
+
 ##### 8.3.4.2. Registro de Entrevistas
+
+Se cotejaron las cuatro grabaciones To-Be facilitadas por el responsable del proyecto, dos de cuidadoras y dos de pacientes geriátricas. Se comprobó la correspondencia con los códigos mediante los nombres de archivo y la presentación al inicio, se extrajeron metadatos de los contenedores y se transcribió el audio localmente. Las fichas presentan paráfrasis con tiempos aproximados desde el inicio de cada archivo. El responsable del proyecto confirmó el consentimiento de participación de TB2-01, TB2-02, TB2-05 y TB2-06. Las fichas distinguen esa confirmación de las declaraciones que constan en las grabaciones. Se mantienen los códigos en el análisis. Los nombres que figuran en la tabla corresponden a los archivos facilitados.
+
+###### Segmento 1. Cuidadoras de pacientes geriátricos
+
+###### Entrevista de validación To-Be 1
+
+| Campo | Información |
+|---|---|
+| **Código** | TB2-01 |
+| **Segmento** | Cuidadora de pacientes geriátricos |
+| **Archivo de la copia local** | `DANIACARDENAS.m4a.mp4` |
+| **Formato y duración técnica** | Audio AAC en contenedor MP4, 07:47 |
+| **Modalidad** | Entrevista guiada en audio. Modalidad presencial o remota sin acreditar |
+| **Fecha de sesión** | No acreditada. Fecha de creación del contenedor: 27/11/2026 07:35:55 UTC |
+| **Producto o material mostrado** | CareConnect, propuesta To-Be. Versión, pantallas y material exacto sin acreditar |
+| **Respaldo y verificación** | [Carpeta común de SharePoint](#evidencias-audiovisuales-de-las-entrevistas-to-be). Copia identificada por nombre de archivo y presentación al inicio. Metadatos y respuestas cotejados localmente |
+| **Consentimiento** | Participación confirmada por el responsable. La grabación recoge la aceptación verbal de participar y de grabar (00:22–00:28). Difusión pública sin acreditar |
+
+**Objetivo.** Explorar cómo una cuidadora organizaría pendientes, confirmaciones y relevos, y qué necesitaría para corregir registros.
+
+**Preguntas tratadas.** Navegación, confirmación, corrección en diez segundos, estado compartido, registro con motivo, preferencias y facilidad general.
+
+**Respuestas declaradas.** Valoró organizar actividades en Agenda y pidió ver los pendientes al entrar. Entendió el propósito de confirmar, aunque señaló que el gesto sostenido podría olvidarse al inicio por la costumbre de tocar una vez (00:37–02:09).
+
+Consideró útil corregir una confirmación. Dudó de que diez segundos basten si está atendiendo al paciente y propuso poder solicitar después una corrección con registro del motivo (02:28–02:54).
+
+Identificó la Agenda compartida como la función más útil para los cambios de turno y pidió que los estados estén actualizados y sean fáciles de distinguir. Prefirió motivos seleccionables con una explicación breve opcional y avisos adicionales configurables según la actividad o su importancia (03:11–04:23, 04:33–05:39 y 05:59–06:15).
+
+Declaró **3/5** para facilidad general. Propuso un resumen del día al entrar, acceso rápido al registro del turno anterior y menos pasos en las acciones principales (06:31–07:27).
+
+**Limitaciones.** El respaldo permite cotejar opiniones. El primer intento de navegación, la pulsación y la reversión quedan sin observación documentada.
+
+###### Entrevista de validación To-Be 2
+
+| Campo | Información |
+|---|---|
+| **Código** | TB2-02 |
+| **Segmento** | Cuidadora de pacientes geriátricos |
+| **Archivo de la copia local** | `KATRINAPACHECO.mkv` |
+| **Formato y duración técnica** | Video H.264 y audio AAC en contenedor Matroska, 04:55 |
+| **Modalidad** | Videollamada por Google Meet. La interfaz de la reunión es visible en el video |
+| **Fecha de sesión** | No acreditada. Sin fecha de creación en el contenedor |
+| **Producto o material mostrado** | CareConnect, propuesta To-Be. Versión, pantallas y material exacto sin acreditar |
+| **Respaldo y verificación** | [Carpeta común de SharePoint](#evidencias-audiovisuales-de-las-entrevistas-to-be). Copia identificada por nombre de archivo y presentación al inicio. Metadatos y respuestas cotejados localmente |
+| **Consentimiento** | Participación confirmada por el responsable y aceptada verbalmente en la grabación (00:34–00:46). Autorización para grabar o difundir sin acreditar |
+
+**Objetivo.** Explorar la navegación, el reconocimiento del guardado y el uso esperado del estado compartido.
+
+**Preguntas tratadas.** Navegación, guardado, plazo de Deshacer, coordinación entre personas autorizadas, cierre con motivo y avisos adicionales.
+
+**Respuestas declaradas.** Valoró organizar las actividades en una sola aplicación. Identificó Agenda como la sección más fácil de encontrar y dijo que al principio tuvo que revisar algunas pantallas para ubicar otras opciones (00:53–01:43).
+
+Consideró comprensible la confirmación y pidió una señal clara de guardado. Le pareció razonable mantener diez segundos para deshacer siempre que el control se vea. Valoró consultar información actualizada con otros cuidadores y recordó que el acceso debe limitarse a personas autorizadas (01:56–03:29).
+
+Valoró el motivo porque permite distinguir una actividad no realizada de un olvido de registro. Consideró que los avisos adicionales podían ser útiles según el caso. En el tramo final la conversación se aparta de la pregunta sobre silenciar o configurar avisos. Ese fragmento queda fuera del análisis de preferencias. La grabación termina sin una calificación de facilidad (03:48–04:07 y 04:27–04:55).
+
+**Limitaciones.** Los fotogramas revisados muestran la videollamada. La versión del producto y la ejecución de tareas en CareConnect quedan sin evidencia visual en esa revisión.
+
+###### Síntesis del segmento cuidador
+
+Las dos cuidadoras valoraron centralizar actividades y consultar el estado compartido. TB2-01 destacó el relevo, pidió que los pendientes estén accesibles y expresó dudas sobre la pulsación sostenida y el plazo de Deshacer. TB2-02 puso énfasis en la señal de guardado y consideró razonable el plazo si el control es visible. Ambas encontraron útil registrar motivos. TB2-01 propuso una frecuencia por tipo de actividad, mientras TB2-02 dejó condicionada la utilidad de avisos adicionales y el registro quedó sin una respuesta a la pregunta sobre silenciarlos.
+
+###### Segmento 2. Pacientes geriátricas
+
+###### Entrevista de validación To-Be 5
+
+| Campo | Información |
+|---|---|
+| **Código** | TB2-05 |
+| **Segmento** | Paciente geriátrica |
+| **Archivo de la copia local** | `NELLYRAMIREZ.m4a.mp4` |
+| **Formato y duración técnica** | Audio AAC en contenedor MP4, 03:31 |
+| **Modalidad** | Entrevista guiada en audio. Modalidad presencial o remota sin acreditar |
+| **Fecha de sesión** | No acreditada. Fecha de creación del contenedor: 27/11/2026 16:20:52 UTC |
+| **Producto o material mostrado** | CareConnect, propuesta To-Be. Versión, pantallas y material exacto sin acreditar |
+| **Respaldo y verificación** | [Carpeta común de SharePoint](#evidencias-audiovisuales-de-las-entrevistas-to-be). Copia identificada por nombre de archivo y presentación al inicio. Metadatos y respuestas cotejados localmente |
+| **Consentimiento** | Participación confirmada por el responsable fuera de la grabación. Autorización para grabar o difundir sin acreditar |
+
+**Objetivo.** Explorar la comprensión de Inicio, eventos de Agenda, corrección y avisos desde el rol paciente.
+
+**Preguntas tratadas.** Ubicación de la confirmación, tiempo para corregir, consulta por familiares, motivos, recordatorios, silenciamiento y facilidad de comprensión.
+
+**Respuestas declaradas.** Valoró Inicio y los recordatorios para organizar el día. Describió botones difíciles de interpretar y dijo que al principio no sabía dónde presionar para marcar una actividad. Quiso disponer de más de diez segundos para corregirla (00:16–01:14 y 02:26–02:35).
+
+Apoyó que familiares autorizados consulten las actividades si puede saber quién ve su información. Para registrar un motivo prefirió opciones predefinidas. Quiso recordatorios que pudiera silenciar durante el descanso y volver a activar con facilidad (01:20–02:18).
+
+Pidió rótulos más claros, letras y botones más grandes y ayuda por voz. Valoró la facilidad de comprensión con **3/5** porque algunas opciones requerirían una explicación en el primer uso (02:41–03:24).
+
+**Limitaciones.** La dificultad para encontrar el control fue declarada. El audio carece de registro visual de una tarea o de las pantallas mostradas.
+
+###### Entrevista de validación To-Be 6
+
+| Campo | Información |
+|---|---|
+| **Código** | TB2-06 |
+| **Segmento** | Paciente geriátrica |
+| **Archivo de la copia local** | `LUCILANAKAMURA.m4a.mp4` |
+| **Formato y duración técnica** | Audio AAC en contenedor MP4, 04:09 |
+| **Modalidad** | Entrevista guiada en audio. Modalidad presencial o remota sin acreditar |
+| **Fecha de sesión** | No acreditada. Fecha de creación del contenedor: 27/11/2026 16:25:11 UTC |
+| **Producto o material mostrado** | CareConnect, propuesta To-Be. Versión, pantallas y material exacto sin acreditar |
+| **Respaldo y verificación** | [Carpeta común de SharePoint](#evidencias-audiovisuales-de-las-entrevistas-to-be). Copia identificada por nombre de archivo y presentación al inicio. Metadatos y respuestas cotejados localmente |
+| **Consentimiento** | Participación confirmada por el responsable fuera de la grabación. Autorización para grabar o difundir sin acreditar |
+
+**Objetivo.** Explorar el reconocimiento de controles, confirmaciones, avisos y permisos de consulta desde el rol paciente.
+
+**Preguntas tratadas.** Navegación, confirmación, corrección, acceso de familiares, motivos, interpretación de avisos y facilidad de comprensión.
+
+**Respuestas declaradas.** Valoró Inicio y los recordatorios. Dijo comprender la confirmación y pidió un aviso de guardado más visible. Sugirió una cuenta regresiva para Deshacer y ampliar los íconos pequeños (00:36–01:31 y 02:55–03:06).
+
+Quiso saber quién puede acceder a sus datos y prefirió motivos predefinidos para evitar escribir. Pidió identificar la actividad pendiente en el aviso y poder silenciar recordatorios durante el descanso (01:37–02:51).
+
+Calificó la comprensión con **4/5**. Propuso diferenciar avisos por símbolos y colores y ampliar letras e íconos (03:11–04:00).
+
+**Limitaciones.** El respaldo permite cotejar opiniones. La identificación de controles, los permisos efectivos y el desempeño en las tareas quedan por observar.
+
+###### Síntesis del segmento paciente geriátrico
+
+Las dos participantes valoraron Inicio y los recordatorios, pidieron controles más distinguibles y quisieron saber quién puede consultar su información. TB2-05 describió dificultad inicial para ubicar la confirmación, pidió más tiempo para corregir y sugirió guía por voz. TB2-06 solicitó una señal visible de guardado, una cuenta regresiva y avisos que nombren la actividad pendiente. Ambas prefirieron motivos seleccionables y poder silenciar avisos al descansar. Las calificaciones 3/5 y 4/5 corresponden a facilidad de comprensión declarada.
+
+**Registro de observación por tarea.** Añadir una fila por código y tarea cuando se disponga de observación directa. Registrar el resultado del primer intento, la comprensión cuando corresponda y el apoyo según §8.3.4.1. Para T3, consignar los controles técnicos en la tabla aparte. Una interrupción por condición técnica queda fuera de los intentos clasificables de usabilidad y se reporta con su causa.
+
+| Código | Tarea | Rol / plataforma | Modo | Resultado de tarea | Comprensión y explicación | Inicio / fin / duración | Ayuda y resultado posterior | Facilidad (1–5) | Observación y fuente |
+|---|---|---|---|---|---|---|---|---|---|
+| — | — | — | — | — | — | — | — | — | — |
+
+**Comprobaciones técnicas de T3.** Registrar una fila por acción comprobada. En demostraciones conceptuales, indicar que estas comprobaciones no se ejecutaron.
+
+| Código / versión | Acción y estado esperado | Segunda sesión autorizada: estado observado, tiempo y resultado ≤5 s | Cuenta sin permiso: recepción o bloqueo observado | Causa de interrupción o dato faltante / fuente |
+|---|---|---|---|---|
+| — | — | — | — | — |
+
+**Matriz de consolidación.** El guion (—) en T1–T6 indica que el resultado individual está sin registro. En una demostración conceptual se registra comprensión. Los resultados, tiempos y tasas de tarea requieren observación interactiva documentada. Usar «no ejecutada» o «no aplica» solo cuando pueda acreditarse la condición.
+
+| Código | Segmento | Estado de entrevista | T1 | T2 | T3 | T4 | T5 | T6 | Evidencia |
+|---|---|---|---|---|---|---|---|---|---|
+| TB2-01 | Cuidadora | Grabación cotejada | — | — | — | — | — | — | Audio cotejado localmente, véase la ficha |
+| TB2-02 | Cuidadora | Grabación cotejada | — | — | — | — | — | — | Video de Google Meet cotejado localmente, véase la ficha |
+| TB2-05 | Paciente geriátrica | Grabación cotejada | — | — | — | — | — | — | Audio cotejado localmente, véase la ficha |
+| TB2-06 | Paciente geriátrica | Grabación cotejada | — | — | — | — | — | — | Audio cotejado localmente, véase la ficha |
+
+###### Evidencias audiovisuales de las entrevistas To-Be
+
+El responsable confirmó la [carpeta de evidencias To-Be en Microsoft SharePoint](https://upcedupe-my.sharepoint.com/:f:/g/personal/u20221g099_upc_edu_pe/IgC9ZK4jwiRgS6_W0PTSlB3mASoJN_NfPc2ij6q4D7IvQcs?e=s1NWj9) como fuente institucional. El cotejo se realizó sobre las cuatro copias locales que facilitó para esta revisión. Los archivos de audio de TB2-01, TB2-05 y TB2-06 contienen una pista AAC en un contenedor MP4. TB2-02 corresponde al video MKV de Google Meet. Las duraciones son las del archivo completo. En tres audios consta la fecha de creación del contenedor. La fecha de cada sesión y la versión exacta del producto quedan sin acreditar.
+
+La participación está confirmada por el responsable para las cuatro entrevistas. En TB2-01 consta la aceptación verbal de participar y de grabar. En TB2-02 consta la aceptación verbal de participar. Para TB2-05 y TB2-06 la fuente de confirmación es el responsable, fuera de las grabaciones. No se dispone de formularios firmados en el material revisado. La autorización para grabar TB2-02, TB2-05 y TB2-06 sigue sin acreditar, al igual que la autorización para difundir públicamente audio, video o datos personales de las cuatro participantes.
 
 ### 8.4. Experiment Aftermath & Analysis
 
 #### 8.4.1. Analysis and Interpretation of Results
 
+**Estado de la evidencia.** Las cuatro fichas de §8.3.4.2 (TB2-01, TB2-02, TB2-05 y TB2-06) se cotejaron con grabaciones locales. El responsable confirmó el consentimiento de participación de las cuatro entrevistadas. TB2-01 y TB2-02 también lo expresaron en las grabaciones. En TB2-05 y TB2-06 la confirmación proviene del responsable. Los hallazgos se sustentan en declaraciones y las marcas aproximadas remiten al archivo de cada participante. La ejecución individual de T1–T6 y los resultados de EXP-01 y EXP-02 siguen sin registro verificable.
+
+**Verificación técnica disponible.** Las [pruebas de Agenda de TB1](assets/testing/agenda-auth-2026-10-04/verification.md) documentan el flujo As-Is. En otra rama del informe, la [verificación del backend To-Be](https://github.com/upc-pre-202620-1asi0732-9100-carestacks/carestacks-report/blob/00e67bd6e751764507c07bf48ffc02b37f91a786/assets/experiments/tb2-backend-2026-11-25/verification.md) documenta pruebas automatizadas y ensayos sintéticos de confirmación, reversión, sincronización autorizada, cierre con motivo y avisos. Su alcance es el backend de la versión indicada en ese artefacto. La integración en los clientes del TB2, el desempeño de participantes y los efectos de las variantes requieren registros propios.
+
+##### A. Resultados cualitativos de entrevistas
+
+**Cuidadoras.** TB2-01 destacó la Agenda compartida para los relevos, pidió encontrar los pendientes con menos pasos y anticipó dificultad con la pulsación sostenida. TB2-02 destacó el estado compartido, pidió una señal de guardado y distinguió una actividad no realizada de un olvido de registro. Ambas valoraron documentar los motivos. TB2-01 propuso configurar la frecuencia según la actividad. TB2-02 solo expresó una utilidad condicionada para los avisos adicionales.
+
+**Pacientes geriátricas.** TB2-05 y TB2-06 valoraron Inicio y los recordatorios. La primera pidió claridad sobre dónde presionar, quién puede consultar la información y la posibilidad de una guía por voz. La segunda señaló el tamaño de los íconos, el tiempo restante para deshacer y la necesidad de identificar la actividad pendiente en cada aviso.
+
+**Coincidencias entre segmentos.** En ambos segmentos se valoró centralizar las actividades, reconocer cuándo se guarda una confirmación, poder corregirla y contar con avisos que puedan entenderse y gestionarse.
+
+**Diferencias entre segmentos.** Las cuidadoras se centraron en la rapidez, el relevo, la distinción de estados y la carga de avisos. Las pacientes enfatizaron la facilidad de reconocer controles, la claridad de Inicio y las notificaciones y la consulta por personas autorizadas. Las opiniones sobre los diez segundos incluyeron preocupación por el plazo y aceptación condicionada a que Deshacer se vea.
+
+**Construcción e interpretación de los temas.** Se agruparon las declaraciones cotejadas de §8.3.4.2 por funcionalidad y se contrastaron coincidencias y diferencias entre participantes. La matriz identifica el respaldo de cada hallazgo, su interpretación y la próxima validación. En las marcas de tiempo, 01, 02, 05 y 06 corresponden a los códigos TB2 respectivos.
+
+| ID | Hallazgo | Códigos | Funcionalidad | Evidencia declarada y diferencias | Tiempos por código TB2 | Interpretación y próxima validación | ERQ relacionadas |
+|---|---|---|---|---|---|---|---|
+| H01 | Visibilidad de la confirmación | TB2-02, TB2-06 | Guardado en Agenda | TB2-02 pidió una señal que aclare si el registro se guardó. TB2-06 pidió una señal más visible. TB2-05 describió una dificultad previa, localizar el control (H04). | 02 01:56–02:13, 06 00:57–01:13 | Una señal junto al registro permitiría reconocer el resultado. T1 debe comprobar la comprensión del estado tras guardar. | ERQ-01, ERQ-04 |
+| H02 | Deshacer y plazo de diez segundos | TB2-01, TB2-02, TB2-05, TB2-06 | Reversión | TB2-01 y TB2-05 cuestionaron el plazo. TB2-01 propuso una corrección posterior trazable y pidió indicar el tiempo restante. TB2-02 aceptó diez segundos si el botón es visible. TB2-06 pidió una cuenta regresiva. | 01 02:28–02:54 y 05:59–06:06, 02 02:34–02:47, 05 01:03–01:14, 06 01:18–01:32 | Separar visibilidad y duración. Observar T2 con el plazo vigente. Cualquier ventana alternativa requiere otra prueba. | ERQ-01, ERQ-04 |
+| H03 | Coordinación y sincronización | TB2-01, TB2-02 | Agenda compartida | TB2-01 valoró el estado actualizado en el relevo. TB2-02 destacó consultar lo que ya se hizo y limitar el acceso a personas autorizadas. | 01 03:11–03:41, 02 03:07–03:29 | El beneficio de coordinación es percibido. T3 debe separar lo que entiende la persona del estado, la latencia y la exclusión técnica de una cuenta sin permiso. ERQ-03 requiere observar el relevo habitual. | ERQ-01, ERQ-03 |
+| H04 | Controles y accesibilidad | TB2-01, TB2-05, TB2-06 | Inicio y confirmación | TB2-01 anticipó confusión con la pulsación sostenida. TB2-05 declaró dificultad para localizar el control y sugirió ayuda por voz. TB2-06 pidió íconos más grandes y avisos distinguibles. | 01 01:55–02:09, 05 00:49–00:56 y 02:41–03:24, 06 00:36–00:51 y 03:11–04:00 | T1 y T2 deben registrar identificación del control, ayuda y barreras por rol y plataforma. La preferencia por ayuda auditiva requiere evaluación propia. | ERQ-04 (contextual), ERQ-01 |
+| H05 | Claridad y frecuencia de avisos | TB2-01, TB2-02, TB2-05, TB2-06 | Avisos y preferencias | TB2-01 condicionó los avisos extra al tipo de actividad. TB2-02 les atribuyó utilidad con reservas. TB2-05 valoró poder silenciarlos y reactivarlos. TB2-06 pidió identificar la actividad y poder silenciar en el descanso. | 01 04:33–04:56, 02 04:27–04:35, 05 01:52–02:18, 06 02:17–02:51 | Comprobar comprensión del aviso en T5 y alcance del ajuste en T6. La preferencia declarada deja sin medir silenciamiento, entrega y resolución. | ERQ-02 |
+| H06 | Consulta de pendientes | TB2-01, TB2-06 | Agenda y aviso | TB2-01 pidió ver pendientes apenas entra. TB2-06 pidió que el aviso diga a qué actividad corresponde. | 01 01:20–01:34, 06 02:17–02:29 | Probar las dos vías para reconocer el mismo pendiente. Registrar acceso a la ficha desde el aviso y consulta directa en Agenda como comprobaciones complementarias. | ERQ-01, ERQ-02, ERQ-03 |
+| H07 | Cierre con motivo y estados | TB2-01, TB2-02, TB2-05, TB2-06 | Cierre de actividad | TB2-02 distinguió una actividad no realizada de un olvido de registro. TB2-01 pidió motivos seleccionables con texto breve opcional y estados más distinguibles. TB2-05 y TB2-06 prefirieron opciones para evitar escribir. | 01 03:55–04:23 y 06:06–06:15, 02 03:48–04:07, 05 01:35–01:49, 06 01:58–02:10 | T4 debe comprobar selección del motivo e interpretación del cierre. La diferenciación visual de estados requiere verificación en el flujo. | ERQ-01, ERQ-02 |
+| H08 | Comprensión del acceso autorizado | TB2-02, TB2-05, TB2-06 | Permisos y consulta compartida | TB2-02 pidió restringir el acceso a personas autorizadas. Las dos pacientes valoraron la consulta compartida y pidieron saber quién puede ver sus datos. | 02 03:17–03:29, 05 01:20–01:30, 06 01:37–01:54 | Comprobar la interpretación de la vista de permisos con cuentas ficticias. Usar T3 técnico para verificar el bloqueo, con un registro aparte de la explicación de la paciente. | ERQ-01 (contextual) |
+
+**Limitaciones metodológicas.** La muestra de cuatro entrevistas cubre dos personas por segmento. Las fechas de sesión, la versión exacta y los perfiles etarios para comparar ERQ-04 quedan sin acreditar. Las grabaciones permiten documentar percepciones y calificaciones generales declaradas. La comprensión en una demostración y el desempeño en T1–T6 requieren registros propios. TCOM, TSC, UR, TNR, LRMR, NOR, valores p e intervalos de confianza requieren datos del diseño experimental de §8.2.
+
+###### Matriz de mejoras propuestas
+
+Las prioridades reflejan la importancia de completar una acción, distinguir su resultado o consultar información de forma autorizada. El Shareback confirmó el orden documentado y aprobó las acciones correspondientes (D01–D08b) para validación y seguimiento. Las referencias a §8.3.2 identifican historias relacionadas. Agenda transversal y la orientación por voz son alcances por discutir con el equipo.
+
+| ID | Problema identificado | Mejora propuesta | Historia relacionada | Prioridad sugerida | Estado |
+|---|---|---|---|---|---|
+| M01 | H01. Se pidió una señal clara de que la actividad quedó guardada. | Mostrar una señal visible de guardado y el nuevo estado junto al registro. | US-01 | Alta, porque el resultado de la acción debe quedar claro. | Aprobada para validación y seguimiento (D01) |
+| M02 | H02. El control de reversión y el plazo generan dudas. | Mostrar Deshacer y el tiempo restante. Evaluar otro plazo mediante una prueba aparte. | US-05 | Alta, porque la corrección depende de una ventana breve. | Aprobada para validación y seguimiento (D02) |
+| M03 | H06. Consultar pendientes requiere encontrarlos con rapidez. | Mostrar pendientes al abrir Agenda y facilitar el acceso a su ficha. | US-01, US-07 (tarjeta y estado en Agenda) | Media, por su valor para la consulta diaria. | Aprobada para validación y seguimiento (D03) |
+| M04 | H07. Pendiente y no realizada pueden confundirse. | Diferenciar pendiente, confirmada y cerrada con motivo mediante texto y señal visual. | US-07, US-02 | Alta, porque afecta la interpretación del registro propio y compartido. | Aprobada para validación y seguimiento (D04) |
+| M05 | H04. Botones e íconos pequeños dificultan reconocer acciones. | Aumentar el tamaño de controles e íconos, acompañarlos con rótulos y explorar ayuda por voz. | US-01, US-05 (controles de confirmación y reversión) | Alta, porque la legibilidad condiciona el acceso a acciones centrales. | Aprobada para validación y seguimiento (D05) |
+| M06 | H05 y H06. Se pidió identificar con claridad la actividad en el aviso. | Mostrar la actividad, su estado y una ruta a Agenda con rótulos e íconos distinguibles. | US-03, US-04 | Alta, porque el aviso debe permitir reconocer qué revisar. | Aprobada para validación y seguimiento (D06) |
+| M07 | H05. La frecuencia de avisos puede resultar excesiva. | Explorar preferencias por tipo de actividad y mostrar su alcance. Conservar el protocolo de EXP-02 durante su evaluación. | US-06 | Media, hasta observar el uso de preferencias y la entrega de avisos. | Aprobada para validación y seguimiento (D07) |
+| M08a | H03. Las cuidadoras valoran consultar un estado actualizado para coordinarse. | Facilitar que el co-cuidador autorizado consulte el estado actualizado. | US-02 (Capítulo VIII) | Alta, por su relación con la coordinación. | Aprobada para validación y seguimiento (D08a) |
+| M08b | H08. Las pacientes valoran la consulta autorizada y ambas pidieron identificar quién tiene acceso. | Hacer visible el alcance del acceso en la vista de permisos de la paciente. | US14 y US16 (Capítulo III, historias relacionadas de Gestión de Consentimiento) | Alta, por su relación con la comprensión de permisos. | Aprobada para validación y seguimiento (D08b) |
+
+##### B. Resultados de pruebas de usabilidad
+
+La muestra evaluable de una tarea incluye los intentos interactivos con resultado clasificable. Informar aparte interrupciones, tareas no ejecutadas y demostraciones. En T3, distinguir la interrupción por condición técnica de la clasificación de comprensión y consultar el registro separado de sincronización y acceso de §8.3.4.2. Usar como unidad persona–tarea, con el primer intento como base y reintentos documentados aparte. Reportar finalizaciones sin ayuda, con ayuda y fallos como conteos y proporciones sobre los intentos clasificables. Para tiempo, informar el número con tiempos válidos, mediana y rango en segundos por tarea y resultado. Para facilidad de uso, informar número de respuestas, distribución de 1 a 5 y mediana. Registrar intentos incorrectos incluso cuando se recuperen. Codificar la comprensión de las demostraciones por separado y preservar las diferencias por rol, modalidad, plataforma y versión. Los tiempos y calificaciones de sesión describen usabilidad formativa. Se cotejaron cuatro entrevistas. Las calificaciones generales declaradas fueron 3/5 en TB2-01 y TB2-05 y 4/5 en TB2-06. TB2-02 quedó sin calificación grabada. Para T1–T6 siguen pendientes las observaciones de ejecución, los tiempos, los errores y la facilidad por tarea.
+
+| Segmento | Plan original | Invitación y consentimiento de participación | Entrevistas documentadas | Personas evaluables en ≥1 tarea interactiva | Retiros registrados |
+|---|---:|---|---|---|---|
+| Cuidadores | 4 | Total de invitadas pendiente. Dos consentimientos de participación confirmados por el responsable y expresados verbalmente en las grabaciones | 2 | Sin registro | Sin registro |
+| Pacientes geriátricos | 2 | Total de invitadas pendiente. Dos consentimientos de participación confirmados por el responsable fuera de las grabaciones | 2 | Sin registro | Sin registro |
+
+| Tarea | Intentos clasificables | Completadas sin ayuda | Completadas con ayuda | Fallidas | Interrumpidas / no ejecutadas | Tiempo por resultado (n, mediana, rango) | Facilidad (n, distribución, mediana) |
+|---|---|---|---|---|---|---|---|
+| T1. Confirmar | Pendiente | — | — | — | — | — | — |
+| T2. Revertir | Pendiente | — | — | — | — | — | — |
+| T3. Consultar estado | Pendiente | — | — | — | — | — | — |
+| T4. Cerrar con motivo | Pendiente | — | — | — | — | — | — |
+| T5. Interpretar avisos | Pendiente | — | — | — | — | — | — |
+| T6. Ajustar preferencias | Pendiente | — | — | — | — | — | — |
+
+| Tarea / versión / modo | Dificultad observada | Error de interacción o comprensión | Consecuencia y recuperación | Personas afectadas / evaluables | Fuente |
+|---|---|---|---|---|---|
+| Pendiente | — | — | — | — | — |
+
+**Preparación del análisis cuantitativo de EXP-01 y EXP-02.** Verificar versiones, elegibilidad preasignada, eventos MEDICATION sintéticos, asignación original 1:1 por círculo de cuidado, exclusión mutua de círculos y cuidadores, seguimiento de 14 días por experimento y corte por evento en t0+90. Cruzar los eventos de §8.2.7 mediante IDs de círculo, evento, acción y aviso. Deduplicar reintentos, conservar t0 y las marcas horarias de auditoría, y verificar observación de estado o entrega cuando corresponda. La primera confirmación aceptada que permanezca vigente tras la ventana de 10 s cuenta como válida. Una confirmación válida o un cierre con motivo resuelven el registro. El cierre con motivo no aporta al numerador de TCOM. Informar casos con pérdida de seguimiento, retiros y denominadores cero por métrica y grupo. Un dato faltante se identifica con su causa y un denominador cero deja la métrica sin cálculo.
+
+| Experimento | Variante | Asignados / expuestos | Círculos evaluables para la primaria | Eventos preasignados / seguimiento completo | Pérdidas y motivos | Objetivo evaluable / reclutar por grupo (§8.2.4) |
+|---|---|---|---|---|---|---|
+| EXP-01 | A | Pendiente | Pendiente | Pendiente | Pendiente | 138 / 163 |
+| EXP-01 | B | Pendiente | Pendiente | Pendiente | Pendiente | 138 / 163 |
+| EXP-02 | A | Pendiente | Pendiente | Pendiente | Pendiente | 112 / 132 |
+| EXP-02 | B | Pendiente | Pendiente | Pendiente | Pendiente | 112 / 132 |
+
+Calcular cada métrica **por círculo** según §8.2.2.1. Reportar en cada grupo la media con igual peso por círculo y el número de círculos evaluables con sus denominadores. Para las primarias informar medias A y B, efecto B−A con intervalo bilateral del 95 % y prueba t de Welch unilateral con α=0.05 según §8.2.5. Las métricas secundarias y salvaguardas se describirán sin tratar eventos, usuarios del mismo círculo o sesiones como observaciones independientes. Si la muestra alcanza solo escala de piloto, reportar descripción y factibilidad y mantener esa cohorte fuera del análisis confirmatorio. Con datos insuficientes o seguimiento no reconstruible, la decisión queda inconclusa. Un contraste no significativo deja sin evidencia suficiente para rechazar la hipótesis nula. No se estiman efectos, intervalos ni valores p con las tablas pendientes.
+
+##### C. Resultados cuantitativos de EXP-01
+
+**Comparación prevista.** A conserva el botón actual con confirmación REST y recarga del emisor. B añade pulsación sostenida de 1 s, reversión durante 10 s y propagación a otras sesiones autorizadas. Ambos grupos comparten auditoría y condiciones. El efecto corresponde al paquete de funcionalidades.
+
+| Métrica y definición por círculo | Datos requeridos | Media A | Media B | Comparación o criterio predefinido | Cumplimiento |
+|---|---|---|---|---|---|
+| **TCOM.** 100 × eventos con confirmación válida en [t0−30, t0+30] / eventos elegibles con seguimiento completo. | t0, evento elegible, confirmaciones válidas y reversiones del servidor. | Pendiente | Pendiente | Welch B>A con p<0.05, B−A ≥15 puntos porcentuales y B ≥80 %. | Pendiente |
+| **TSC.** 100 × confirmaciones válidas con estado coincidente en ≤5 s en otra sesión autorizada activa / confirmaciones válidas con otra sesión autorizada activa. | Verificador independiente, permiso, estado observado y plazo medido con reloj monotónico común. | Pendiente | Pendiente | B ≥95 %. | Pendiente |
+| **UR.** 100 × acciones de confirmación revertidas en ≤10 s / acciones de confirmación aceptadas. | IDs de acción y confirmación original y marcas de auditoría. | Pendiente | Pendiente | B ≤4 %. A carece de reversión. Indicar esa limitación al reportar el control. | Pendiente |
+| **TNR.** 100 × eventos sin resolución al corte t0+90 / eventos elegibles con seguimiento completo. | Agenda preasignada e historial de confirmación o cierre hasta el corte. | Pendiente | Pendiente | B ≤3 %. | Pendiente |
+
+| Efecto de TCOM (B−A, puntos porcentuales) | IC bilateral 95 % | Valor p unilateral | Decisión según tarjeta y calidad de datos |
+|---|---|---|---|
+| Pendiente | Pendiente | Pendiente | Pendiente |
+
+##### D. Resultados cuantitativos de EXP-02
+
+**Comparación prevista.** A recibe un aviso instrumentado al minuto 0. B recibe el mismo aviso y agrega +15 al cuidador y +30 a co-cuidadores autorizados si sigue pendiente. La interfaz, Agenda, entrega observable y auditoría se mantienen comparables, con EXP-01 desactivado. La reducción relativa se calcula como 100 × (media A − media B) / media A, únicamente si la media A es mayor que cero.
+
+| Métrica y definición por círculo | Datos requeridos | Media A | Media B | Comparación o criterio predefinido | Cumplimiento |
+|---|---|---|---|---|---|
+| **LRMR.** Media sobre todos los eventos elegibles con seguimiento completo de min(max(t_res − (t0+30), 0), 60) minutos. Un evento sin resolver hasta +90 aporta 60 minutos. | t0 congelado, primera resolución válida, observación completa hasta +90 y trazas de envío y entrega. | Pendiente | Pendiente | Welch B<A con p<0.05 y reducción relativa ≥40 %. Con A = 0, la reducción queda indefinida y la meta sin acreditar. | Pendiente |
+| **TNR.** 100 × eventos sin resolución al corte t0+90 / eventos elegibles con seguimiento completo. | Agenda preasignada e historial de confirmación o cierre hasta el corte. | Pendiente | Pendiente | B ≤3 %. | Pendiente |
+| **NOR.** 100 × usuarios con aviso entregado que después silencian o desactivan los avisos durante la ventana / usuarios con al menos un aviso entregado en el círculo. | Acuses de entrega y cambios de preferencia o permiso observables. Si el permiso no puede observarse, consignar el faltante. | Pendiente | Pendiente | B ≤5 %. | Pendiente |
+
+| Efecto de LRMR (B−A, minutos) | Reducción relativa | IC bilateral 95 % de B−A | Valor p unilateral | Decisión según tarjeta y calidad de datos |
+|---|---|---|---|---|
+| Pendiente | Pendiente | Pendiente | Pendiente | Pendiente |
+
+Una recomendación de adopción requiere evidencia estadística, magnitud práctica y cumplimiento conjunto de los criterios de la tarjeta correspondiente. Si se incumple una salvaguarda con datos válidos, revisar el diseño. Si faltan datos, registrar la causa y mantener la decisión pendiente o inconclusa según el estado de ejecución. TCOM y LRMR describen registros de software. Las conclusiones se limitan a la coordinación, la interacción y el seguimiento en los escenarios evaluados.
+
+| Amenaza o limitación | Qué afecta | Control previsto y dato que debe reportarse | Estado de verificación |
+|---|---|---|---|
+| Muestra de conveniencia y escenarios sintéticos | Generalización de entrevistas y pruebas. | Documentar composición, apoyos, fidelidad del entorno y diferencias frente al contexto habitual. | Pendiente |
+| Moderación, orden y aprendizaje | Comparabilidad de tareas. | Usar consignas comunes y registrar orden, ayudas, pausas y versión. | Pendiente |
+| Contaminación y exposición distinta por plataforma | Comparabilidad experimental. | Verificar asignación original, círculos y cuidadores disjuntos, versión, plataforma y exposición efectiva por grupo. | Pendiente |
+| Consentimiento revocado o pérdida de telemetría, visibilidad o entrega | Denominadores, seguimiento y clasificación de eventos. | Contrastar bitácora de permisos y exportación, acuses de entrega y verificaciones independientes. Informar motivos y faltantes por grupo. | Pendiente |
+| Variabilidad, escala o seguimiento insuficientes | Precisión y factibilidad del contraste. | Informar círculos evaluables por grupo, seguimiento de 14 días y resultado del piloto. Aplicar la regla de escala de §8.2.4. | Pendiente |
+
 #### 8.4.2. Re-scored and Re-prioritized Question Backlog
+
+La línea base de §8.1.3 y §8.1.4 conserva los puntajes **62.5, 50.0, 32.0, 18.0 y 12.0**, respectivamente, y su orden vigente. H01–H08 orientan qué comprobar y aportan evidencia formativa. Las declaraciones cotejadas orientan la validación. Faltan registros de tareas, datos de participantes y resultados comparativos pertinentes para cambiar C, R, I o In. Los ensayos sintéticos respaldan la capacidad técnica dentro de su alcance. El equipo confirmó mantener estos puntajes y el orden vigente hasta contar con nueva evidencia experimental. Las condiciones de revisión precisan qué información debe obtenerse para proponer un cambio posterior.
+
+$$\text{Score} = \frac{R \times I \times In}{C}$$
+
+R es riesgo, I impacto, In interés y C confianza. Cada factor usa una escala de 1 a 5. Para desempatar, se usa el mayor riesgo, el mayor impacto y luego el menor ID, en ese orden.
+
+| ID | Pregunta original | Score original | Hallazgos y aporte nuevo | Incertidumbre abierta | C | R | I | In | Score revisado | Prioridad resultante | Criterio para revisar C, R o I |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| ERQ-01 | ¿Qué efecto tiene añadir confirmación reversible y sincronización entre sesiones al botón existente sobre la TCOM, frente al flujo actual instrumentado? | 62.5 | Directa para el diseño, no confirmatoria. H01–H03 recogen las señales de guardado, las discrepancias sobre Deshacer y el valor percibido de la sincronización. H06–H08 aportan contexto de estados y permisos. | Efecto del paquete sobre TCOM y comportamiento de la sincronización y reversión en las variantes instrumentadas. | 2 | 5 | 5 | 5 | 62.5 | 1 / deep, EXP-01 | C se revisaría con tareas comparables que comprueben el flujo y datos por círculo que permitan estimar el efecto sobre TCOM. R o I podrían revisarse si se observa que los estados desactualizados o las confirmaciones erróneas cambian decisiones de coordinación. |
+| ERQ-02 | ¿Qué efecto tiene un protocolo de avisos a los minutos 0, +15 y +30 sobre la LRMR y el silenciamiento, frente a un aviso único al minuto 0? | 50.0 | Directa para el diseño, no confirmatoria. H05 aborda claridad, frecuencia y preocupación por exceso de avisos. H06 aporta contexto sobre cómo se localiza el pendiente. | Efecto del escalamiento en LRMR y silenciamiento, con entrega y cambios de preferencia observables. | 2 | 5 | 4 | 5 | 50.0 | 2 / deep, EXP-02 | C se revisaría con registros comparables de resolución, entrega y silenciamiento entre variantes. R o I podrían revisarse si se documenta que la saturación interrumpe el seguimiento o que el escalamiento resulta importante para resolver registros. |
+| ERQ-03 | ¿Cuánto tiempo dedican los cuidadores a localizar y comunicar la información necesaria para un relevo usando sus herramientas habituales? | 32.0 | Contextual. H03 y H06 muestran que TB2-01 valoró la Agenda compartida para relevos y pidió acceso a pendientes e historial. TB2-02 valoró los estados sincronizados. | Tiempo y pasos de un relevo con las herramientas habituales, medidos en una tarea estandarizada. | 2 | 4 | 4 | 4 | 32.0 | 3 / broad | C se revisaría con relevos observados y cronometrados de forma comparable usando herramientas habituales. R o I podrían revisarse si se comprueba que buscar y comunicar la información representa una parte relevante del relevo o causa pérdidas de información. |
+| ERQ-04 | ¿Cómo varía la tasa de correcciones de confirmación entre cuidadores de 25–40 y 41–60 años, considerando su experiencia digital? | 18.0 | Contextual para la comparación etaria. H01 y H02 orientan qué observar para guardado y reversión. H04 aporta señales de accesibilidad del segmento paciente. | Tasa de correcciones en los dos rangos de cuidadores previstos y relación con su experiencia digital. La cobertura de los perfiles etarios de ERQ-04 queda sin acreditar en las grabaciones. | 2 | 4 | 3 | 3 | 18.0 | 4 / broad | C se revisaría con observaciones de la misma tarea en ambos rangos, registrando experiencia digital y correcciones. R o I podrían revisarse si las dificultades generan errores reiterados o impiden completar la confirmación en un perfil de uso. |
+| ERQ-05 | ¿Un indicador de continuidad del registro aumenta la retención de uso a siete días frente a una vista sin ese indicador? | 12.0 | Contextual. H03 y H06 aportan indicios de utilidad percibida al consultar estados y pendientes. Las entrevistas no evaluaron un indicador de continuidad. | Uso a siete días y efecto de mostrar el indicador frente a la vista de control. | 2 | 2 | 3 | 4 | 12.0 | 5 / broad | C se revisaría con datos de retorno activo de una cohorte seguida durante siete días y una comparación con y sin indicador. R o I podrían revisarse si se observa que la caída de uso compromete la continuidad del registro o que el indicador tiene escaso valor para esa decisión. |
+
+**Reevaluación posterior.** Cuando exista nueva evidencia experimental, registrar por ERQ su calidad y alcance, el factor que justifica revisar, los valores anterior y propuesto, el cálculo y la decisión que el equipo confirme.
 
 ### 8.5. Continuous Learning
 
 #### 8.5.1. Shareback Session Artifacts: Learning Workflow
 
+**Estado del Shareback.** Shareback realizado. El responsable del proyecto confirmó las decisiones de seguimiento, las prioridades y las responsabilidades funcionales documentadas.
+
+##### Objetivo y fuentes
+
+En el Shareback se revisaron los aprendizajes de la validación To-Be de CareConnect. El análisis se basó en cuatro entrevistas cotejadas, dos con cuidadoras geriátricas (TB2-01 y TB2-02) y dos con pacientes geriátricas (TB2-05 y TB2-06). Los comentarios identificaron oportunidades en la visibilidad de las confirmaciones, la recuperación de errores, la accesibilidad, los recordatorios y la coordinación. Las propuestas se relacionan con las ERQ y requieren tareas observables y, cuando corresponda, comprobaciones técnicas.
+
+**Insumos documentados.** Las [fichas y la carpeta común de respaldos](#evidencias-audiovisuales-de-las-entrevistas-to-be), el análisis cualitativo de §8.4.1, las propuestas M01–M08b y el Question Backlog de §8.4.2 sustentan el registro. §2.2 aporta contexto del producto. Las secciones 8.1–8.3 aportan preguntas, instrumentos y las historias del Product Backlog To-Be.
+
+**Consentimiento y verificaciones pendientes.** El responsable confirmó el consentimiento de participación de las cuatro entrevistadas. Antes de compartir respaldos o datos de las participantes, verificar el alcance de las autorizaciones según §8.3.4.2. Acreditar las fechas de sesión, las versiones y el material presentado. Validar qué flujos están disponibles para la observación interactiva.
+
+##### Responsabilidades funcionales confirmadas
+
+| Rol funcional | Responsabilidad | Asignación nominal confirmada por el responsable |
+|---|---|---|
+| Facilitación de validación | Custodiar la correspondencia de códigos, revisar los permisos de uso y presentar la evidencia por segmento. | Javier Nikaido |
+| UX | Revisar accesibilidad, estados, avisos y claridad de permisos. Preparar tareas comparables por rol. | Santiago Baldeón |
+| Frontend web | Revisar en web la Agenda, los estados de confirmación y el acceso compartido. | Matias Salcedo |
+| Frontend móvil | Revisar los controles, los avisos y el uso de apoyos en cada cliente móvil. | Percy Muñiz |
+| Backend | Verificar persistencia, reversión, sincronización, autorización y avisos en una versión identificada. | Javier Nikaido y Matias Salcedo |
+| Análisis experimental | Revisar trazabilidad, telemetría, límites de evidencia y condiciones para revisar cada ERQ. | Angela Espinoza |
+| Coordinación del siguiente sprint | Organizar el seguimiento de prioridades, dependencias y acciones de validación. | Percy Muñiz |
+| Producto | Revisar el encaje de cada propuesta con el Product Backlog, priorizar y acordar responsables. | Sin designación nominal documentada |
+| Relatoría | Registrar las decisiones, sus fundamentos, los responsables y la fecha de revisión. | Sin designación nominal documentada |
+
+Las asignaciones corresponden a la confirmación del responsable del proyecto. La aceptación individual de los integrantes queda sin constancia en este registro.
+
+##### Aprendizajes y recomendaciones documentadas
+
+Los [hallazgos H01–H08 y sus fuentes](#841-analysis-and-interpretation-of-results) documentan los aprendizajes de las entrevistas revisadas. Las recomendaciones que se derivaron del análisis son las siguientes.
+
+- **Confirmación y reversión.** Separar visibilidad de Deshacer, tiempo disponible y señal de guardado. Comparar las respuestas divergentes antes de plantear otra ventana.
+- **Agenda y acceso compartido.** Definir cómo observar la distinción de estados, incluido el cierre con motivo, y comprobar por separado la propagación y el bloqueo de una cuenta sin permiso.
+- **Accesibilidad y avisos.** Priorizar controles legibles y que cada persona identifique qué actividad y destinatario representa un aviso. Explorar frecuencia sin modificar las variantes del experimento.
+- **Producto.** Las propuestas sirven para priorizar pruebas formativas, identificar dependencias técnicas y precisar qué evidencia permitiría plantear ajustes en las ERQ.
+
+##### Question Backlog
+
+El equipo confirmó mantener los puntajes y el orden de §8.4.2 hasta contar con nueva evidencia experimental. ERQ-01 mantiene **62.5**, ERQ-02 **50.0**, ERQ-03 **32.0**, ERQ-04 **18.0** y ERQ-05 **12.0**. Las entrevistas aportan evidencia cualitativa exploratoria para orientar las próximas validaciones. La oportunidad del registro, la sincronización y la resolución de pendientes requieren los datos de sus diseños de evaluación. El tiempo de relevo y las diferencias entre perfiles requieren sus propios registros, y ERQ-05 exige observar la retención con y sin el indicador de continuidad.
+
+##### Criterios de decisión y seguimiento de propuestas
+
+Para cada hallazgo, presentar su fuente, versión y modo de exposición cuando consten, junto con la interpretación, sus límites y la ERQ asociada. Revisar las observaciones discordantes. Vincular cada decisión con el hallazgo y con la historia del Capítulo III o de §8.3.2, según corresponda. Registrar qué alcance queda por definir cuando una historia cubra solo parte de la propuesta. Cuando falte evidencia, el equipo podrá acordar su recolección o aplazar la decisión.
+
+El orden confirmado conserva los criterios usados para priorizar propuestas de igual nivel:
+
+1. **Impacto en la tarea.** Revisar primero lo que pueda impedir una acción principal, interpretar su resultado o entender quién tiene acceso.
+2. **Fuerza de la evidencia.** Considerar qué códigos respaldan la propuesta, cuán específicas son las observaciones y qué diferencias siguen abiertas.
+3. **Dependencias y factibilidad.** Dar precedencia a las verificaciones que habiliten otras pruebas y preparar las que puedan observarse con la versión y el rol disponibles.
+4. **Accesibilidad y riesgo.** Dar atención temprana a barreras que impidan una acción principal y a riesgos de reversión, entrega o acceso. Registrar su alcance y los apoyos requeridos.
+
+El responsable confirmó las nueve propuestas para evaluación y seguimiento, con el orden y las prioridades de la matriz. La implementación y las pruebas quedan por verificar. Los registros de ejecución se incorporarán cuando estén disponibles. Las fechas objetivo quedan sin acreditar.
+
+| ID | Hallazgo y propuesta / historia | Prioridad confirmada y motivo | Dependencia para validar | Responsables confirmados | Criterio de aceptación y evidencia requerida | Decisión confirmada | Seguimiento y evidencia pendiente |
+|---|---|---|---|---|---|---|---|
+| D02 | H02. Hacer visible Deshacer y la cuenta regresiva. US-05. | Alta, primera. La corrección depende de una ventana breve y los relatos difieren sobre su duración. | Reversión operativa e inicio de la ventana de 10 s identificado. | UX, web y móvil (Santiago Baldeón, Matias Salcedo y Percy Muñiz), con backend (Javier Nikaido y Matias Salcedo). | T2. Registrar primer intento, ayuda, tiempo y estado final. Aceptar la tarea cuando la participante localice Deshacer, revierta a tiempo y reconozca el estado corregido. | Aprobada para validar la visibilidad de Deshacer y la cuenta regresiva con el plazo vigente de 10 s. | Ejecución pendiente. Probar visibilidad con 10 s y considerar otro plazo en un estudio separado. |
+| D01 | H01. Mostrar guardado y estado nuevo junto al registro. US-01. | Alta, segunda. La señal permite interpretar el resultado de la acción. | Confirmación accesible y respuesta de guardado verificable. | Web y móvil (Matias Salcedo y Percy Muñiz), con UX (Santiago Baldeón). | T1. Registrar intento y ayuda. La participante reconoce la señal y distingue el nuevo estado tras guardar. | Aprobada para validar la confirmación visible y el estado actualizado. | Ejecución pendiente. Llevar a prueba junto a D02. |
+| D04 | H07. Distinguir pendiente, confirmada y cerrada con motivo. US-07 y US-02. | Alta. Interpretar mal el cierre afecta el registro propio y compartido. | Motivos permitidos y estados disponibles en la versión. | Web y móvil (Matias Salcedo y Percy Muñiz), con backend (Javier Nikaido y Matias Salcedo) y UX (Santiago Baldeón). | T4. Conservar el motivo y la explicación de la participante. La persona distingue el cierre con motivo de la confirmación y de un pendiente. | Aprobada para validar etiquetas distintas para pendiente, confirmada y cerrada con motivo. | Ejecución pendiente. Revisar etiquetas y repetir si persiste la confusión. |
+| D06 | H05 y H06. Nombrar la actividad en el aviso y abrir su ficha en Agenda. US-03 y US-04. | Alta. La identificación del pendiente condiciona la respuesta al aviso. | Contenido del aviso y navegación contextual. Entrega verificada para la prueba interactiva. | Móvil y web (Percy Muñiz y Matias Salcedo), con UX (Santiago Baldeón) y backend (Javier Nikaido y Matias Salcedo). | T5 y comprobación complementaria. Registrar si identifica actividad, destinatario y condiciones del aviso. Cuando el enlace funcione, comprobar que lleve a la ficha correcta. | Aprobada para validar avisos que identifiquen la actividad y den acceso a Agenda. | Ejecución pendiente. Probar primero comprensión y después apertura y entrega. |
+| D08b | H08. Mostrar quién puede consultar información desde el rol paciente. US14 y US16 del Capítulo III. | Alta. La comprensión del permiso afecta la decisión de compartir. | Vista por rol y cuentas ficticias con alcances distintos. | UX y móvil (Santiago Baldeón y Percy Muñiz), con backend (Javier Nikaido y Matias Salcedo). | Comprobación complementaria de T3. Registrar quién puede consultar, qué puede ver y qué ayuda tuvo la paciente. Contrastar su explicación con el permiso configurado. | Aprobada para comprobar la comprensión de permisos desde el rol paciente. | Ejecución pendiente. Separar comprensión de la comprobación técnica D08a. |
+| D03 | H06. Dar acceso directo a los pendientes en Agenda. US-01 y US-07. | Media. Reduce búsquedas durante la consulta diaria y puede probarse con una vista preparada. | Agenda con pendientes y actividades resueltas distinguibles. | Web y móvil (Matias Salcedo y Percy Muñiz), con UX (Santiago Baldeón). | Comprobación de Agenda al volver en T6. Registrar si localiza el pendiente correcto, pasos y ayuda. | Aprobada para evaluar el acceso directo a pendientes. | Ejecución pendiente. Precisar el alcance de navegación en el Product Backlog. |
+| D05 | H04. Revisar tamaños, rótulos y ayuda auditiva opcional. US-01 y US-05. | Alta. Una barrera de accesibilidad puede impedir confirmar o revertir. | Controles por plataforma y apoyos habituales del rol. | UX y móvil (Santiago Baldeón y Percy Muñiz), con apoyo web (Matias Salcedo). | T1 y T2 según rol. Registrar qué controles reconoce, qué ayuda requiere y qué barrera persiste. La prueba conceptual del rol paciente solo acredita comprensión. | Aprobada para revisar accesibilidad, tamaños, rótulos y orientación opcional. | Ejecución pendiente. Aplicar a D01 y D02 y estudiar la ayuda auditiva por separado. |
+| D07 | H05. Explorar opciones de frecuencia y explicar su alcance. US-06. | Media. Los relatos indican preferencias distintas y falta observar su uso. | Preferencias operativas y escenario independiente de las variantes A/B. | Producto (sin designación nominal) y análisis (Angela Espinoza), con móvil (Percy Muñiz) y backend (Javier Nikaido y Matias Salcedo). | T6. Registrar si identifica el alcance del ajuste y conserva acceso a Agenda. Documentar desconocimiento del permiso del sistema cuando corresponda. | Aprobada para explorar las preferencias de avisos. | Ejecución pendiente. Mantener el protocolo de EXP-02 durante su evaluación. |
+| D08a | H03. Comprobar sincronización y restricción de acceso. US-02 y TS-01. | Alta. El estado compartido debe ser coherente y llegar solo a cuentas autorizadas. | Segunda sesión autorizada, cuenta de control sin acceso, versión e instrumentación. | Backend (Javier Nikaido y Matias Salcedo), web (Matias Salcedo) y móvil (Percy Muñiz), con análisis (Angela Espinoza). | T3 técnico. Guardar estado esperado y recibido tras confirmar y revertir, latencia de hasta 5 s y evidencia de bloqueo. Registrar por separado la interpretación de la participante. | Aprobada para verificar la sincronización y las restricciones de acceso. | Ejecución pendiente. Resolver impedimentos de integración antes de probar con participantes. |
+
+El orden confirmado empieza por D02 y D01 por su impacto en la recuperación y el registro. D05 acompaña ambas validaciones por accesibilidad y D08a es un requisito técnico para las tareas que dependan de la sincronización. D03 y D07 conservan prioridad media.
+
+##### Estado y criterios de validación de T1–T6
+
+Las cuatro entrevistas se cotejaron con sus grabaciones. T1–T6 siguen sin un registro que acredite ejecución interactiva. Los comentarios orientan las pruebas formativas. Cada modo se registra según §8.3.4.1 y §8.3.4.2, y una tarea sin ejecutar se clasifica como «no ejecutada». En modo conceptual se registra comprensión. Para acreditar ejecución funcional se necesita una prueba interactiva. Los registros deberán identificar versión o material mostrado, modo, rol, primer intento y ayuda, según corresponda.
+
+| Tarea y objetivo | Rol | Modalidad posible | Resultado verificable disponible | Evidencia específica pendiente | Criterio para darla por validada |
+|---|---|---|---|---|---|
+| T1. Confirmar una actividad de prueba e identificar el nuevo estado. | Cuidador. | Interactiva con pulsación sostenida disponible o conceptual con pantallas. | Sin registro verificable. | Registro de pulsación, señal de guardado, respuesta y ayuda. | En interacción, mantiene el control 1 s y reconoce el cambio y la opción Deshacer. En modo conceptual, identifica el estado que se muestra. |
+| T2. Revertir una confirmación errónea. | Cuidador. | Interactiva con reversión funcional o conceptual con una secuencia de pantallas. | Sin registro verificable. | Registro de localización de Deshacer, tiempo si hay interacción, errores y explicación del estado corregido. | En interacción, revierte dentro de 10 s y reconoce el estado corregido. En modo conceptual, identifica el alcance de Deshacer y el resultado esperado. |
+| T3. Consultar y explicar un estado compartido. | Cuidador o co-cuidador. Consulta adaptada al adulto mayor según permisos. | Interactiva con dos sesiones activas o conceptual con pantallas. | Sin registro verificable. | Registro de la respuesta al estado mostrado. En interacción, registrar por separado estado y latencia en la segunda sesión y el control de acceso. | La persona identifica y explica el estado. El verificador documenta por separado si la actualización coincide en ≤5 s y si la cuenta sin permiso queda excluida. Si una condición técnica impide completar la tarea, registrar la interrupción con su causa. |
+| T4. Cerrar con motivo una actividad de prueba. | Cuidador. | Interactiva si el motivo queda registrado o conceptual en otro caso. | Sin registro verificable. | Registro del motivo seleccionado y explicación del estado resultante. | En interacción, elige un motivo permitido y reconoce que el cierre resuelve el pendiente. En modo conceptual, distingue ese cierre de una confirmación. |
+| T5. Interpretar los avisos y sus destinatarios. | Ambos segmentos, según su rol. | Interactiva con programación y entrega verificadas o conceptual con tarjetas secuenciales. | Sin registro verificable. | Registro de la comprensión del momento, destinatario y condiciones de cada aviso. | Distingue el aviso único de A de los avisos de B, identifica cuándo y quién recibe los avisos adicionales y explica que se detienen al resolver el registro. |
+| T6. Ajustar preferencias y volver a consultar Agenda. | Ambos segmentos, según su rol. | Interactiva con preferencias operativas o conceptual en otro caso. | Sin registro verificable. | Registro de la acción o explicación del ajuste, su alcance y el acceso a Agenda. | En interacción, cambia la preferencia y vuelve a consultar Agenda. En modo conceptual, explica qué afecta el ajuste y qué acceso conserva. |
+
+##### Registro de Shareback y seguimiento de acuerdos
+
+**Acciones de seguimiento.** Las responsabilidades funcionales y las asignaciones nominales acreditadas constan en §8.5.1. La ejecución y las fechas objetivo quedan pendientes.
+
+| Acción de seguimiento | Vínculo | Rol responsable | Criterio de cierre | Fecha / estado |
+|---|---|---|---|---|
+| Comprobar versiones, cierres, revocación y permisos antes de las sesiones. | US-02, US-07, TS-01, TS-02 | Ingeniería de web, móvil y backend | Lista de comprobaciones con versión y evidencia técnica que identifique las tareas ejecutables. | Fecha sin acreditar. Ejecución pendiente |
+| Verificar las autorizaciones de grabación y difusión pendientes y documentar T1–T6 cuando se observen. | T1–T6, §8.3.4 | Facilitador de validación | Fichas con metadatos acreditados y referencias autorizadas, más una matriz de observación con modo y faltantes. | Fecha sin acreditar. Ejecución pendiente |
+| Verificar auditoría común, sincronización y entrega en piloto. | TS-02, TS-01, US-03, US-04, US-06 | Ingeniería y análisis | Exportación reproducible y concordancia con el cálculo manual en casos de prueba. | Fecha sin acreditar. Ejecución pendiente |
+| Revisar los resultados y las prioridades cuando corresponda. | ERQ-01–ERQ-05, §8.4.2 | Análisis y producto | Acta con decisión, fundamento, acción, responsable y fecha de revisión. | Fecha sin acreditar. Ejecución pendiente |
+
+**Criterios para nuevos experimentos.** Considerarlos cuando quede una incertidumbre relevante que requiera evidencia más allá de una revisión técnica o prueba formativa y exista una decisión de producto asociada. Comprobar que la hipótesis, comparación, métrica, salvaguardas, instrumentación, consentimiento y escala sean factibles. Las exploraciones de relevo y accesibilidad requieren instrumentos propios. Acordar cualquier protocolo nuevo o ajuste tras el piloto antes de iniciar la cohorte confirmatoria.
+
+**Acta del Shareback.** El responsable confirmó la realización de la sesión, la revisión de aprendizajes, las decisiones y las responsabilidades registradas a continuación. La fecha, modalidad, asistentes, votaciones y evidencias audiovisuales quedan sin acreditar.
+
+| Campo | Registro y seguimiento |
+|---|---|
+| Revisión confirmada | Se revisaron los aprendizajes de las entrevistas To-Be. Las cuatro fichas y H01–H08 documentan la evidencia cualitativa asociada. |
+| Priorización confirmada | Se conservó el orden documentado en la matriz. D02 y D01 abren la validación formativa. D05 acompaña la revisión de accesibilidad y D04 depende de verificar los estados en la versión que se pruebe. |
+| Decisiones D01–D08b | Las nueve acciones quedaron aprobadas para evaluación y seguimiento. La matriz conserva sus dependencias, criterios de aceptación y responsables. |
+| Question Backlog | El equipo confirmó el orden y los puntajes vigentes hasta contar con nueva evidencia experimental. |
+| Responsabilidades y asignaciones | El responsable confirmó los roles funcionales y las asignaciones nominales de la tabla. Producto y relatoría conservan sus funciones, con designación nominal sin documentar. Percy Muñiz coordinará el siguiente sprint. |
+| Implementación y verificación | Pendientes de verificar. El seguimiento registrará por ID la versión, el resultado de la validación y su evidencia, junto con la fecha de revisión cuando se documente. |
+
+En la siguiente planificación de sprint, el responsable de producto revisará cada acción con su asignado y registrará el estado, los impedimentos y la evidencia de cierre. Los asuntos abiertos quedan en el seguimiento hasta que el equipo confirme su cierre o aplazamiento. El acta conservará el historial de decisiones y de versiones de los artefactos.
+
+##### Conclusión del Shareback
+
+La sesión revisó aprendizajes de cuatro entrevistas sobre confirmación, reversión, accesibilidad, avisos, estados y permisos. El responsable confirmó las nueve acciones para evaluación y seguimiento, el orden de prioridades y las responsabilidades funcionales. La validación comienza por D02 y D01. Los resultados de implementación, de tareas y de experimentos quedan por verificar.
+
+Material de preparación para la entrega en los guiones de [About-the-Team](assets/experiments/tb2-block-4/about-the-team.md) y [exposición del Bloque 4](assets/experiments/tb2-block-4/exposicion.md).
+
 ### 8.6. To-Be Software Platform Pre-launch
 
 #### 8.6.1. About-the-Product Intro Video
 
-#### 8.6.2. Resumen usando Gees Framework
+El video introductorio *About the Product* para el pre-lanzamiento To-Be de CareConnect se encuentra publicado en Microsoft Stream:
 
----
+- [Ver Video About-the-Product (TB2) en Microsoft Stream](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202319881_upc_edu_pe/IQAw-Ci2h6ErS5_88_bPtYmOAcbqsUmNq8FtoqE9p3QGfbU?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=JgPMh8)
+
+#### 8.6.2. Resumen usando Gees Framework
+ 
+El marco GEES resume el impacto de una solución de ingeniería en cuatro dimensiones: **G**lobal, **E**conómica, **E**nvironmental (ambiental) y **S**ocial. Son las mismas que considera el Student Outcome 4.c.2. Se aplica a la plataforma To-Be de pre-lanzamiento de CareConnect (Landing Page y Web App) para distinguir lo implementado y verificado en esta entrega de lo que todavía requiere medición.
+ 
+| Dimensión | Decisión o cambio en la plataforma To-Be | Evidencia en esta entrega | Pendiente de medir |
+|---|---|---|---|
+| **Global** | La Web App ofrece español e inglés, igual que la Landing (UX-07). Así se reduce la barrera para cuidadores de familias transnacionales o migrantes. | Selector ES/EN, parámetro `?lang=` y 2 pruebas automatizadas (§8.3.3.3). | Cobertura total de textos y uso real de cada idioma. |
+| **Económica** | El contacto y la elección de plan ya no exigen una cuenta externa (UX-02, UX-03), y el modelo de planes se presenta con claridad. La plataforma opera sobre servicios de nivel gratuito (Vercel, Render, Neon), lo que permite sostener un esquema accesible para las familias. | Commits `676390b` y `6409696` (§8.3.3.2); infraestructura descrita en §7.3 y §7.4. | Conversión de visitantes a solicitudes de plan y costo de operación con usuarios reales. |
+| **Environmental** | El soporte de idiomas no agregó dependencias ni generación de código, y el monitoreo usa herramientas livianas, de modo que la carga de cómputo y de transferencia se mantiene contenida. | Ninguna dependencia nueva en `pubspec.yaml`; métricas de Lighthouse y cold start del benchmark de §7.4. | Consumo energético y peso de la Web App tras el cambio. Lighthouse reportó un rendimiento móvil bajo que sigue pendiente. |
+| **Social** | El CTA principal lleva al producto (UX-01) y los canales de contacto son accesibles para visitantes con poca familiaridad digital. El selector de idioma incluye etiquetas accesibles para lectores de pantalla. | Hallazgos UX-01, UX-02, UX-03 y UX-07 cerrados con evidencia antes y después (§6.4.2). | Validación de las correcciones con cuidadores y adultos mayores. |
+ 
+**Conclusión.** Las correcciones de esta entrega mejoran el acceso al producto (dimensión social), reducen fricciones de costo y de registro (económica), amplían el alcance lingüístico (global) y no aumentan el consumo de recursos (ambiental). Los beneficios para cuidadores y pacientes todavía no se han medido con usuarios. Por eso se presentan como mejoras implementadas y verificadas técnicamente, no como impactos comprobados, y su validación queda vinculada a los experimentos del Capítulo VIII.
 
 ## Conclusiones
-
 
 ### Conclusiones y recomendaciones
 
@@ -6154,6 +6796,23 @@ En cuanto a la evolución del producto, se recomienda priorizar las mejoras de u
 Desde el enfoque de arquitectura y calidad, se recomienda mantener la consistencia entre los diagramas de clases, el modelo de base de datos y la implementación de los servicios. Asimismo, deben verificarse las restricciones referenciales, las autorizaciones entre pacientes y cuidadores y la trazabilidad de las actividades de cuidado. Estas verificaciones deberán complementarse con pruebas automatizadas, análisis estático y mecanismos de monitoreo que permitan identificar fallos de manera oportuna.
 
 Finalmente, para las siguientes iteraciones del roadmap, se recomienda priorizar experimentos vinculados con las hipótesis de mayor relevancia para la propuesta de valor, particularmente la confirmación compartida de actividades y la coordinación entre cuidadores. Cada experimento debe establecer previamente sus condiciones, métricas, criterios de éxito y mecanismos de recopilación de datos. De esta manera, CareConnect podrá evolucionar a partir de resultados verificables y no únicamente de supuestos, favoreciendo decisiones fundamentadas sobre el desarrollo de nuevas funcionalidades y la mejora continua de la plataforma.
+
+#### Conclusiones del TB2
+
+**Coordinación del cuidado.** Las dos cuidadoras valoraron consultar el estado de las actividades en una Agenda compartida. TB2-01 explicó su utilidad para el relevo y pidió acceso directo a pendientes. TB2-02 destacó poder consultar la información actualizada con otros cuidadores autorizados. También se valoró registrar motivos para distinguir una actividad no realizada de un olvido de registro. Esas declaraciones orientan las propuestas sobre Agenda, estados y cierre (H03, H06 y H07).
+
+**Confirmación y recuperación.** TB2-02 y TB2-06 pidieron una señal más visible de guardado. TB2-05 describió una dificultad anterior al guardado: encontrar dónde confirmar. Ante el plazo de diez segundos, TB2-01 y TB2-05 expresaron dudas y TB2-02 lo consideró razonable si Deshacer es visible. TB2-06 sugirió una cuenta regresiva. La primera prueba formativa propuesta evaluará la visibilidad y el reconocimiento del nuevo estado con el plazo vigente. Una duración alternativa requiere un estudio aparte (H01–H02, D01–D02).
+
+**Accesibilidad, avisos y permisos.** Las dos pacientes valoraron Inicio y los recordatorios. Sus comentarios respaldan revisar el tamaño y los rótulos de controles, identificar la actividad en el aviso y ofrecer una forma comprensible de silenciarlo. Ambas quisieron saber quién puede consultar sus actividades. Las próximas pruebas distinguirán legibilidad, comprensión del aviso, frecuencia y alcance del permiso (H04–H05 y H08).
+
+**Alcance de la evidencia.** Se cotejaron cuatro grabaciones. Estas sustentan opiniones y necesidades de diseño. El responsable confirmó el consentimiento de participación de las cuatro entrevistadas. La difusión pública de los respaldos y los datos personales requiere autorización específica, que sigue sin acreditar. Los artefactos técnicos de §8.4.1 documentan ensayos del backend con datos sintéticos. Quedan pendientes la observación individual de T1–T6 en una versión identificada y la ejecución comparativa de EXP-01 y EXP-02 bajo §8.2. El equipo confirmó mantener el orden y los puntajes del Question Backlog hasta contar con nueva evidencia experimental. El Shareback revisó los aprendizajes de una muestra de cuatro participantes, dos por segmento. El responsable confirmó las nueve acciones de seguimiento, su orden y las responsabilidades funcionales. La aprobación corresponde a su evaluación y seguimiento. Los resultados de implementación y validación quedan por verificar.
+
+#### Recomendaciones del TB2
+
+1. **Probar primero la confirmación, la reversión y sus controles.** Llevar D02 y D01 a T2 y T1 con US-05 y US-01. Incorporar la revisión de accesibilidad D05 (H01, H02 y H04). Registrar el primer intento, la ayuda, la interpretación del estado y el tiempo de reversión cuando exista interacción. Mantener los diez segundos previstos y evaluar otro plazo por separado.
+2. **Comprobar estados y permisos con cuentas ficticias.** En T4, pedir que se seleccione un motivo y se explique la diferencia entre pendiente, confirmada y cerrada (D04, H07, US-07 y US-02). En T3, verificar estado, latencia y exclusión de la cuenta sin permiso (D08a, H03, US-02 y TS-01). Añadir desde el rol paciente una comprobación del alcance de lectura (D08b, H08, US14 y US16 del Capítulo III).
+3. **Verificar la interpretación del aviso y el acceso al pendiente.** En T5 y en las comprobaciones de Agenda asociadas a T6, registrar si se entiende la actividad, qué destinatario recibe el aviso y si se localiza la ficha correcta (D06 y D03, H05–H06, US-03, US-04, US-01 y US-07). Evaluar en T6 si se comprende el ajuste de frecuencia y se conserva el acceso a Agenda (D07, H05, US-06). Mantener las condiciones A/B de EXP-02.
+4. **Ejecutar el seguimiento acordado.** Trabajar con el registro de cuatro entrevistas y acreditar sus fechas y versiones. Verificar las autorizaciones de grabación pendientes y cualquier permiso específico de difusión pública de audio, video o datos personales. Preparar la matriz T1–T6 con observaciones y registrar por propuesta la evidencia de validación y el cumplimiento de sus criterios de cierre, con las responsabilidades confirmadas en el Shareback. Reconciliar telemetría y capacidades por versión en piloto antes de reclutar cohortes experimentales o plantear un cambio de los puntajes ERQ.
 
 #### Conclusiones generales
 El desarrollo de CareConnect permitió comprender mejor las dificultades que enfrentan los cuidadores y pacientes geriátricos al organizar sus actividades diarias. Las entrevistas documentadas mostraron interés por contar con una agenda compartida, recordatorios y mecanismos que permitan consultar el estado de las actividades. También se identificaron aspectos que requieren mejoras, especialmente en la visibilidad de las confirmaciones, la facilidad de navegación y la comprensión de las notificaciones.
@@ -6226,56 +6885,51 @@ La etapa de verificación y experimentación muestra las pruebas, el análisis e
 
 ## Bibliografía
 
-ACM/IEEE-CS Joint Task Force on Software Engineering Ethics and Professional Practices. (1999). *Software engineering code of ethics and professional practice* (Version 5.2). Association for Computing Machinery. https://www.acm.org/code-of-ethics/software-engineering-code
+ACM/IEEE-CS Joint Task Force on Software Engineering Ethics and Professional Practices. (1999). *Software engineering code of ethics and professional practice* (Versión 5.2). Association for Computing Machinery. https://www.acm.org/code-of-ethics/software-engineering-code
 
-Beard, J. R., Officer, A., de Carvalho, I. A., et al. (2016). The World report on ageing and health: A policy framework for healthy ageing. *The Lancet*, *387*(10033), 2145–2154. https://doi.org/10.1016/S0140-6736(15)00516-4
+Android Developers. (s. f.). *Use Java 8 language features and APIs*. https://developer.android.com/studio/write/java8-support
 
-Colegio de Ingenieros del Perú. (s.f.). *Código de ética del Colegio de Ingenieros del Perú*. https://cdcallao.cip.org.pe/wp-content/uploads/2024/09/codigo_de_etica_del_cip.pdf
+Beard, J. R., Officer, A., de Carvalho, I. A., Sadana, R., Pot, A. M., Michel, J.-P., Lloyd-Sherlock, P., Epping-Jordan, J. E., Peeters, G. M. E. E., Mahanani, W. R., Thiyagarajan, J. A., & Chatterji, S. (2016). The World report on ageing and health: A policy framework for healthy ageing. *The Lancet*, *387*(10033), 2145–2154. https://doi.org/10.1016/S0140-6736(15)00516-4
 
-Instituto Nacional de Estadística e Informática. (2024). *Situación de la población adulta mayor: Informe técnico N.° 01*. https://www.inei.gob.pe/media/MenuRecursivo/boletines/informe-tecnico-poblacion-adulta-mayor.pdf
+Better Stack. (s. f.). *Get started with monitoring*. https://betterstack.com/docs/uptime/monitoring-start/
+
+Colegio de Ingenieros del Perú. (s. f.). *Código de ética del Colegio de Ingenieros del Perú*. https://cdcallao.cip.org.pe/wp-content/uploads/2024/09/codigo_de_etica_del_cip.pdf
+
+Cucumber. (s. f.). *Gherkin reference*. https://cucumber.io/docs/gherkin/reference/
+
+GitHub. (s. f.). *Understanding GitHub Actions*. https://docs.github.com/en/actions/get-started/understand-github-actions
+
+GitLab. (s. f.). *CI/CD for external repositories*. https://docs.gitlab.com/ci/ci_cd_for_external_repos/
+
+Google. (s. f.). *desugar_jdk_libs: Change log* [Repositorio de software]. GitHub. https://github.com/google/desugar_jdk_libs/blob/master/CHANGELOG.md
+
+Instituto Nacional de Estadística e Informática. (2024). *Situación de la población adulta mayor* (Informe técnico N.° 01). https://www.inei.gob.pe/media/MenuRecursivo/boletines/informe-tecnico-poblacion-adulta-mayor.pdf
+
+Jenkins Project. (s. f.). *Using Jenkins agents*. https://www.jenkins.io/doc/book/using/using-agents/
 
 Ley 29733. (2011). *Ley de protección de datos personales*. Congreso de la República del Perú. https://www.congreso.gob.pe/Docs/DGP/DIDP/files/ley_29733.pdf
 
-Microsoft. (s.f.). *REST API guidelines*. GitHub. https://github.com/microsoft/api-guidelines
+louislam. (s. f.). *Uptime Kuma* [Software]. GitHub. https://github.com/louislam/uptime-kuma
 
-Organización Mundial de la Salud. (2025). *Ageing and health*. https://www.who.int/news-room/fact-sheets/detail/ageing-and-health
+Microsoft. (s. f.). *Microsoft REST API guidelines* [Repositorio de software]. GitHub. https://github.com/microsoft/api-guidelines
 
-The Cucumber Open Source Project. (s.f.). *Gherkin reference*. Cucumber. https://cucumber.io/docs/gherkin/reference/
+National Institute of Standards and Technology. (s. f.). Confidence limits for the mean. En *NIST/SEMATECH e-Handbook of statistical methods*. https://www.itl.nist.gov/div898/handbook/eda/section3/eda352.htm
 
----
+Netlify. (s. f.). *Build configuration overview*. https://docs.netlify.com/build/configure-builds/overview/
 
+NeuroDraw. (2026, 8 de noviembre). *Auditoría de experiencias de usuario de CareConnect* [Informe no publicado recibido por CareStacks el 9 de noviembre de 2026]. [Documento original](assets/audits/received-neurodraw-2026-11-09/auditoria-careconnect-neurodraw.txt)
 
-NeuroDraw. (2026, 8 de noviembre). *Auditoría de experiencias de usuario de CareConnect* [Informe recibido por CareStacks el 9 de noviembre de 2026]. [Documento original](assets/audits/received-neurodraw-2026-11-09/auditoria-careconnect-neurodraw.txt).
+Organización Mundial de la Salud. (2025). *Envejecimiento y salud* [Nota descriptiva]. https://www.who.int/news-room/fact-sheets/detail/ageing-and-health
 
-National Institute of Standards and Technology. (s. f.). *Confidence limits for the mean*. https://www.itl.nist.gov/div898/handbook/eda/section3/eda352.htm
+Railway. (s. f.). *Deploy a Spring Boot app*. https://railway.com/guides/spring-boot
 
-### Referencias técnicas incorporadas en AV2
+Render. (s. f.-a). *Deploy for free*. https://render.com/docs/free
 
-Android Developers. (s. f.). *Use Java 8 language features and APIs*. Recuperado el 8 de noviembre de 2026, de https://developer.android.com/studio/write/java8-support
+Render. (s. f.-b). *Deploy hooks*. https://render.com/docs/deploy-hooks
 
-Better Stack. (s. f.). *Get started with monitoring*. Recuperado el 8 de noviembre de 2026, de https://betterstack.com/docs/uptime/monitoring-start/
+UptimeRobot. (s. f.). *Plans & pricing*. https://uptimerobot.com/pricing/
 
-GitHub. (s. f.). *Understanding GitHub Actions*. Recuperado el 8 de noviembre de 2026, de https://docs.github.com/en/actions/get-started/understand-github-actions
-
-GitLab. (s. f.). *CI/CD for external repositories*. Recuperado el 8 de noviembre de 2026, de https://docs.gitlab.com/ci/ci_cd_for_external_repos/
-
-Google. (s. f.). *desugar_jdk_libs: Change log*. Recuperado el 8 de noviembre de 2026, de https://github.com/google/desugar_jdk_libs/blob/master/CHANGELOG.md
-
-Jenkins Project. (s. f.). *Using Jenkins agents*. Recuperado el 8 de noviembre de 2026, de https://www.jenkins.io/doc/book/using/using-agents/
-
-louislam. (s. f.). *Uptime Kuma [Repositorio de software]*. Recuperado el 8 de noviembre de 2026, de https://github.com/louislam/uptime-kuma
-
-Netlify. (s. f.). *Build configuration overview*. Recuperado el 8 de noviembre de 2026, de https://docs.netlify.com/build/configure-builds/overview/
-
-Railway. (s. f.). *Deploy a Spring Boot app*. Recuperado el 8 de noviembre de 2026, de https://railway.com/guides/spring-boot
-
-Render. (s. f.). *Deploy for free*. Recuperado el 8 de noviembre de 2026, de https://render.com/docs/free
-
-Render. (s. f.). *Deploy hooks*. Recuperado el 8 de noviembre de 2026, de https://render.com/docs/deploy-hooks
-
-UptimeRobot. (s. f.). *Plans & pricing*. Recuperado el 8 de noviembre de 2026, de https://uptimerobot.com/pricing/
-
-Vercel. (s. f.). *Deploying Git repositories with Vercel*. Recuperado el 8 de noviembre de 2026, de https://vercel.com/docs/git
+Vercel. (s. f.). *Deploying Git repositories with Vercel*. https://vercel.com/docs/git
 
 ## Anexos
 
@@ -6307,3 +6961,4 @@ Vercel. (s. f.). *Deploying Git repositories with Vercel*. Recuperado el 8 de no
 | AV2 | Video de exposición | [Ver exposición AV2 en Microsoft Stream](https://upcedupe-my.sharepoint.com/personal/u20221g099_upc_edu_pe/_layouts/15/stream.aspx?id=%2Fpersonal%2Fu20221g099%5Fupc%5Fedu%5Fpe%2FDocuments%2FEXPOSICION%20AV2%2FCareConnect%5FAV2%5FFINAL%2Emp4&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview%2E1f355e74%2D6a1d%2D43df%2D80a6%2Dffc4b34f62b5) |
 | TB2 | Video de exposición | [Ver exposición TB2 en Microsoft Stream](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202415495_upc_edu_pe/IQCBdCwBkO-VRY3vUAuMF1YVAcgeJQSgMsB7dS_NWFj0lZ8?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=dTUTp5) |
 | TB2 | Video About-the-Team | [Ver About-the-Team TB2 en Microsoft Stream](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202415495_upc_edu_pe/IQAzmBwfF4dhTpvghWxZ112sAdv2L7tkWxMDRQ_yuDZqTUs?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=pMBacI) |
+| TB2 | Video About-the-Product | [Ver About-the-Product TB2 en Microsoft Stream](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202319881_upc_edu_pe/IQAw-Ci2h6ErS5_88_bPtYmOAcbqsUmNq8FtoqE9p3QGfbU?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=JgPMh8) |
