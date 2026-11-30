@@ -6477,9 +6477,9 @@ En este sprint, la Landing Page de CareConnect se actualizó con vista al pre-la
  
 **Verificación.** Las correcciones se compilaron (`npm run build`) y pasaron el análisis estático (`npm run lint`) sin errores ni advertencias. El pipeline de integración continua del repositorio se ejecutó sobre el Pull Request.
  
-![Build de la Landing Page sin errores](assets/experiments/tb2-web-landing-2026-11-29/lp-build-ok.png)
- 
-*Figura: compilación de producción de la Landing Page tras aplicar las correcciones.*
+![Pipeline de CI de la Landing Page aprobado en el PR #1](assets/experiments/tb2-web-landing-2026-11-29/lp-pr-ci-passed.png)
+
+*Figura: checks de integración continua (Landing CI) aprobados en el Pull Request #1 de `carestacks-landing-page`.*
  
 **Evidencia antes y después**
  
