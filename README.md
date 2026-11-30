@@ -1,4 +1,110 @@
  <!--
+=====================================================================
+ PLANTILLA — Informe de Trabajo Final · 1ASI0732 Diseño de Experimentos
+ Un solo archivo README.md (archivo principal del repositorio del informe).
+ Estructura completa según el statement: 3 Partes, 8 Capítulos + anexos.
+ Reemplazar cada <placeholder> y cada bloque > _Guía:_ con el contenido real.
+ Recordar: actualizar y VERIFICAR la Tabla de Contenidos antes de cada entrega.
+=====================================================================
+-->
+
+
+<!-- CARÁTULA -->
+
+<div align="center">
+
+<img src="assets/UPC_logo_transparente.png" alt="Logo UPC" width="180"/>
+
+# Universidad Peruana de Ciencias Aplicadas
+
+---
+
+## Carrera de Ingeniería de Software
+
+---
+
+**1ASI0732**
+
+**Diseño de Experimentos de Ingeniería de Software**
+
+**NRC**
+
+9100
+
+## Informe de Trabajo Final (TB2)
+
+**Docente**
+
+Sanchez Ponce, Alex Humberto
+
+**Startup**
+
+CareStacks
+
+**Producto**
+
+CareConnect
+
+**Integrantes**
+
+</div>
+<div align="center">
+ 
+| Código | Apellidos y Nombres |
+|---|---|
+| U202319881 | Baldeon Armas, Santiago Armando |
+| U202415495 | Espinoza Cruz, Angela Milagros |
+| U202319563 | Muñiz Huayanca, Percy Alonso |
+| U20221G099 | Nikaido Vargas, Javier Masaru |
+| U202319698 | Salcedo Champi, Matias Rodolfo |
+
+
+
+**Período 2026-20**
+
+Noviembre, 2026
+
+</div>
+
+---
+
+# REGISTRO DE VERSIONES DEL INFORME
+
+| **Versión** | **Fecha** | **Autor** | **Descripción de modificación** |
+|:---:|:---:|---|---|
+| 0.1.0 | 31/08/2026 | Matias Salcedo | Creó la plantilla base del informe final (`main`) |
+| 0.2.0 | 01/09/2026 – 08/09/2026 | Matias Salcedo | Redactó el Capítulo III, desarrollando las user stories, el product backlog, el impact mapping, el to-be scenario mapping y el llenado de la carátula (`chapter-3`) |
+| 0.3.0 | 04/09/2026 – 05/09/2026 | Angela Espinoza | Desarrolló el Capítulo II a partir de las personas, los empathy maps, los journey maps y el análisis de needfinding (`chapter-2`) |
+| 0.4.0 | 07/09/2026 | Javier Nikaido | Elaboró los diagramas de arquitectura, de clases y de base de datos del Capítulo IV (`chapter-4`) |
+| 0.5.0 | 07/09/2026 | Angela Espinoza | Amplió el Capítulo II incorporando el enfoque Lean UX (problem statement, hipótesis y canvas), los segmentos objetivo y el análisis competitivo (`chapter-2`) |
+| 0.6.0 | 08/09/2026 | Matias Salcedo | Completó la especificación de requerimientos del Capítulo III y afinó el backlog junto con el impact map (`chapter-3`) |
+| 0.7.0 | 09/09/2026 | Angela Espinoza / Santiago Baldeon | Redactaron el Capítulo I describiendo el perfil de la startup y los perfiles de los integrantes del equipo (`chapter-1`, `chapter-2`) |
+| 0.8.0 | 09/09/2026 – 10/09/2026 | Javier Nikaido | Implementó y documentó la Landing Page junto con su configuración de despliegue para el Capítulo V (`chapter-5`) |
+| 0.9.0 | 10/09/2026 | Percy Muñiz | Incorporó la evidencia de la aplicación móvil en iOS, el prototipado y los sprint backlogs del Capítulo V (`chapter-5`) |
+| 0.10.0 | 10/09/2026 | Javier Nikaido | Revisó los perfiles de los integrantes y ajustó la guía de requisitos del Capítulo IV (`chapter-1`, `chapter-4`) |
+| 0.11.0 | 11/09/2026 | Matias Salcedo | Completó la sección de diseño UX web del Capítulo II (`chapter-2`) |
+| 0.12.0 | 14/09/2026 | Angela Espinoza | Añadió el As-Is Scenario Mapping, el glosario de ubiquitous language, las referencias en formato APA 7 y reescribió el proceso Lean UX (`chapter-1`, `chapter-2`) |
+| 0.13.0 | 14/09/2026 | Javier Nikaido / Percy Muñiz | Revisaron el class dictionary y el stack tecnológico, migraron el frontend a Flutter y ajustaron la configuración de despliegue (`chapter-4`, `chapter-5`) |
+| 0.14.0 | 15/09/2026 | Santiago Baldeon | Elaboró los wireframes y mockups de la aplicación móvil del Capítulo IV (`chapter-4`) |
+| 1.0.0 | 16/09/2026 | Matias Salcedo | AV1 Report |
+| 1.1.0 | 30/09/2026 | Matias Salcedo | Implementó el i18n (español/inglés) en la Landing Page y documentó su verificación (`docs/landing-i18n`) |
+| 1.2.0 | 01/10/2026 | Javier Nikaido | Desarrolló la sección 7.1 Continuous Integration del Capítulo VII (`chapter-7`) |
+| 1.3.0 | 03/10/2026 | Matias Salcedo | Desarrolló el Capítulo VI: Product Verification & Validation (`chapter-6`) |
+| 1.4.0 | 03/10/2026 | Percy Muñiz | Desarrolló las secciones 7.2 Continuous Delivery y 7.3 Continuous Deployment (`chapter-7`) |
+| 1.5.0 | 04/10/2026 | Javier Nikaido | Rediseñó la base de datos con diagramas UML normalizados por Bounded Context (`chapter-4`) |
+| 1.6.0 | 04/10/2026 | Angela Espinoza | Homogeneizó los criterios de aceptación en Gherkin y completó los precios del análisis competitivo (`chapter-2`, `chapter-3`, `chapter-5`) |
+| 1.7.0 | 01/10/2026 | Angela Espinoza | Actualizó la carátula, el Student Outcome y el Team Collaboration Insights del TB1 (`develop`) |
+| 1.8.0 | 04/10/2026 | Santiago Baldeon | Desarrolló el Acuerdo de Servicio SaaS y las conclusiones, y elaboró el guion y el video de exposición del TB1 (`develop`) |
+| 2.0.0 | 04/10/2026 | Matias Salcedo | Consolidó la verificación TB1, corrigió los resultados y conclusiones, e incorporó el capítulo 7 y el acuerdo SaaS con evidencia y límites de entrega |
+| 2.1.0 | 21/10/2026 | Matias Salcedo | Desarrolló el Capítulo VIII: Experiment Planning (8.1) y Experiment Design inicial (8.2) con Question Backlog, Experiment Cards, Hipótesis Null/Alternative, Domain Metrics y Condiciones (`chapter-8`) |
+| 2.1.1 | 24/10/2026 | Matias Salcedo | Revisó el bloque D contra la guía AV2 y el enunciado: corrigió el As-Is, trazó preguntas y tarjetas, unificó hipótesis y métricas, explicitó condiciones y separó planificación de resultados (`chapter-8`) |
+| 2.2.0 | 07/11/2026 | Matias Salcedo | Consolidó D con los cuatro commits de Emy127: alineó escala, métodos, tracking e historias con el As-Is real; completó las tarjetas con cálculos reproducibles y documentó la corrección de enlaces de la landing en `chapter-8` |
+| 2.3.0 | 08/11/2026 | Matias Salcedo / equipo CareStacks | Integró los aportes AV2 de los capítulos IV, VI, VII y VIII en `develop`, conservando la carátula y conclusiones AV2; corrigió referencias y registró la [verificación y los vacíos de entrega](assets/integration/av2-2026-11-08/verification.md). |
+| 2.3.1 | 08/11/2026 | Matias Salcedo | Completó la planificación del Sprint Backlog To-Be y la comparación de herramientas DevOps; corrigió compatibilidad Android y controles del backend, con [resultados y faltantes actualizados](assets/experiments/av2-completion-2026-11-08/verification.md). |
+| 2.3.2 | 09/11/2026 | Matias Salcedo | Incorporó la auditoría recibida de NeuroDraw en §6.4.2, conservó el documento original y registró ocho hallazgos con seguimiento de correcciones y límites de evidencia. |
+| 2.3.3 | 09/11/2026 | Matias Salcedo / Emy127 | Integró los cuatro commits nuevos de chapter-8, revisó la precisión de escala y métricas, conservó el Sprint Backlog y contrastó los archivos de entrega con la guía AV2 ([verificación e inventario](assets/integration/av2-chapter8-2026-11-09/verification.md)). |
+| 2.3.4 | 09/11/2026 | Javier Nikaido | Actualizó el Project Report Collaboration Insights y las evidencias de colaboración del AV2. Incorporó estadísticas de commits, contribuciones y Pull Requests de los repositorios del informe, backend y aplicación móvil, así como el Network Graph del repositorio. Actualizó el README y agregó las capturas correspondientes en `assets/`.|
+| 2.3.5 | 09/11/2026 | Matias Salcedo | Consolidó en `main` los insights y las versiones nuevos de ambas ramas, verificó sus cuatro capturas, corrigió las figuras 33–35 e incorporó en anexos el enlace del video final AV2 de Microsoft Stream. |
 | 2.4.0 | 25/11/2026 | Matias Salcedo | Implementó el backend To-Be y documentó sus pruebas en `feature/tb2-backend-evidence` |
 | 2.5.0 | 26/11/2026 – 27/11/2026 | Javier Nikaido | Documentó la validación To-Be, el análisis experimental y las conclusiones en `chapter-8` |
 | 2.6.0 | 27/11/2026 | Angela Espinoza | Elaboró guiones y presentaciones, y actualizó la carátula y el Student Outcome en `develop` |
@@ -307,7 +413,6 @@ TB2:
   - [Conclusiones](#conclusiones)
     - [Conclusiones y recomendaciones](#conclusiones-y-recomendaciones)
       - [Conclusiones del AV2](#conclusiones-del-av2)
-      - [Recomendaciones](#recomendaciones)
       - [Recomendaciones AV2](#recomendaciones-av2)
       - [Conclusiones del TB2](#conclusiones-del-tb2)
       - [Recomendaciones del TB2](#recomendaciones-del-tb2)
