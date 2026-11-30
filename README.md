@@ -6837,12 +6837,12 @@ Las cuatro entrevistas se cotejaron con sus grabaciones. T1–T6 siguen sin un r
 
 **Acciones de seguimiento.** Las responsabilidades funcionales y las asignaciones nominales acreditadas constan en §8.5.1. La ejecución y las fechas objetivo quedan pendientes.
 
-| Acción de seguimiento | Vínculo | Rol responsable | Criterio de cierre | Fecha / estado |
-|---|---|---|---|---|
-| Comprobar versiones, cierres, revocación y permisos antes de las sesiones. | US-02, US-07, TS-01, TS-02 | Ingeniería de web, móvil y backend | Lista de comprobaciones con versión y evidencia técnica que identifique las tareas ejecutables. | Fecha sin acreditar. Ejecución pendiente |
-| Verificar las autorizaciones de grabación y difusión pendientes y documentar T1–T6 cuando se observen. | T1–T6, §8.3.4 | Facilitador de validación | Fichas con metadatos acreditados y referencias autorizadas, más una matriz de observación con modo y faltantes. | Fecha sin acreditar. Ejecución pendiente |
-| Verificar auditoría común, sincronización y entrega en piloto. | TS-02, TS-01, US-03, US-04, US-06 | Ingeniería y análisis | Exportación reproducible y concordancia con el cálculo manual en casos de prueba. | Fecha sin acreditar. Ejecución pendiente |
-| Revisar los resultados y las prioridades cuando corresponda. | ERQ-01–ERQ-05, §8.4.2 | Análisis y producto | Acta con decisión, fundamento, acción, responsable y fecha de revisión. | Fecha sin acreditar. Ejecución pendiente |
+| Acción de seguimiento | Vínculo | Rol responsable | Criterio de cierre | 
+|---|---|---|---|
+| Comprobar versiones, cierres, revocación y permisos antes de las sesiones. | US-02, US-07, TS-01, TS-02 | Ingeniería de web, móvil y backend | Lista de comprobaciones con versión y evidencia técnica que identifique las tareas ejecutables. | 
+| Verificar las autorizaciones de grabación y difusión pendientes y documentar T1–T6 cuando se observen. | T1–T6, §8.3.4 | Facilitador de validación | Fichas con metadatos acreditados y referencias autorizadas, más una matriz de observación con modo y faltantes. | 
+| Verificar auditoría común, sincronización y entrega en piloto. | TS-02, TS-01, US-03, US-04, US-06 | Ingeniería y análisis | Exportación reproducible y concordancia con el cálculo manual en casos de prueba. |
+| Revisar los resultados y las prioridades cuando corresponda. | ERQ-01–ERQ-05, §8.4.2 | Análisis y producto | Acta con decisión, fundamento, acción, responsable y fecha de revisión. |
 
 **Criterios para nuevos experimentos.** Considerarlos cuando quede una incertidumbre relevante que requiera evidencia más allá de una revisión técnica o prueba formativa y exista una decisión de producto asociada. Comprobar que la hipótesis, comparación, métrica, salvaguardas, instrumentación, consentimiento y escala sean factibles. Las exploraciones de relevo y accesibilidad requieren instrumentos propios. Acordar cualquier protocolo nuevo o ajuste tras el piloto antes de iniciar la cohorte confirmatoria.
 
