@@ -6488,8 +6488,14 @@ En este sprint, la Landing Page de CareConnect se actualizó con vista al pre-la
 | UX-01: «Probar app» llevaba a Planes | ![](assets/experiments/tb2-web-landing-2026-11-29/lp-before-ux01-cta.png) | ![](assets/experiments/tb2-web-landing-2026-11-29/lp-after-ux01-cta.png) |
 | UX-02: el contacto exigía una cuenta de GitHub | ![](assets/experiments/tb2-web-landing-2026-11-29/lp-before-ux02-contacto.png) | ![](assets/experiments/tb2-web-landing-2026-11-29/lp-after-ux02-contacto.png) |
 | UX-03: la elección del plan no se conservaba | ![](assets/experiments/tb2-web-landing-2026-11-29/lp-before-ux03-plan.png) | ![](assets/experiments/tb2-web-landing-2026-11-29/lp-after-ux03-plan.png) |
+| UX-03: elección conservada también en inglés | — | ![](assets/experiments/tb2-web-landing-2026-11-29/lp-after-ux03-plan-en.png) |
+
+![Web App abierta en inglés mediante el parámetro ?lang=en](assets/experiments/tb2-web-landing-2026-11-29/web-after-ux07-lang-param.png)
+
+*Figura: la Web App inicia en inglés al recibir `?lang=en` en la URL.*
  
 **Limitación.** El despliegue de la Landing en Vercel no está configurado para actualizarse automáticamente con cada integración a `main`. Por eso las capturas del «después» se tomaron en el entorno local (`npm run dev`) a partir del mismo commit integrado. La versión pública se actualiza cuando se ejecuta el despliegue manual.
+
  
 ##### 8.3.3.3. Implemented To-Be Frontend-Web Application Evidence
  
@@ -7160,56 +7166,51 @@ Finalmente, para las siguientes iteraciones del roadmap, se recomienda priorizar
 
 ## Bibliografía
 
-ACM/IEEE-CS Joint Task Force on Software Engineering Ethics and Professional Practices. (1999). *Software engineering code of ethics and professional practice* (Version 5.2). Association for Computing Machinery. https://www.acm.org/code-of-ethics/software-engineering-code
+ACM/IEEE-CS Joint Task Force on Software Engineering Ethics and Professional Practices. (1999). *Software engineering code of ethics and professional practice* (Versión 5.2). Association for Computing Machinery. https://www.acm.org/code-of-ethics/software-engineering-code
 
-Beard, J. R., Officer, A., de Carvalho, I. A., et al. (2016). The World report on ageing and health: A policy framework for healthy ageing. *The Lancet*, *387*(10033), 2145–2154. https://doi.org/10.1016/S0140-6736(15)00516-4
+Android Developers. (s. f.). *Use Java 8 language features and APIs*. https://developer.android.com/studio/write/java8-support
 
-Colegio de Ingenieros del Perú. (s.f.). *Código de ética del Colegio de Ingenieros del Perú*. https://cdcallao.cip.org.pe/wp-content/uploads/2024/09/codigo_de_etica_del_cip.pdf
+Beard, J. R., Officer, A., de Carvalho, I. A., Sadana, R., Pot, A. M., Michel, J.-P., Lloyd-Sherlock, P., Epping-Jordan, J. E., Peeters, G. M. E. E., Mahanani, W. R., Thiyagarajan, J. A., & Chatterji, S. (2016). The World report on ageing and health: A policy framework for healthy ageing. *The Lancet*, *387*(10033), 2145–2154. https://doi.org/10.1016/S0140-6736(15)00516-4
 
-Instituto Nacional de Estadística e Informática. (2024). *Situación de la población adulta mayor: Informe técnico N.° 01*. https://www.inei.gob.pe/media/MenuRecursivo/boletines/informe-tecnico-poblacion-adulta-mayor.pdf
+Better Stack. (s. f.). *Get started with monitoring*. https://betterstack.com/docs/uptime/monitoring-start/
+
+Colegio de Ingenieros del Perú. (s. f.). *Código de ética del Colegio de Ingenieros del Perú*. https://cdcallao.cip.org.pe/wp-content/uploads/2024/09/codigo_de_etica_del_cip.pdf
+
+Cucumber. (s. f.). *Gherkin reference*. https://cucumber.io/docs/gherkin/reference/
+
+GitHub. (s. f.). *Understanding GitHub Actions*. https://docs.github.com/en/actions/get-started/understand-github-actions
+
+GitLab. (s. f.). *CI/CD for external repositories*. https://docs.gitlab.com/ci/ci_cd_for_external_repos/
+
+Google. (s. f.). *desugar_jdk_libs: Change log* [Repositorio de software]. GitHub. https://github.com/google/desugar_jdk_libs/blob/master/CHANGELOG.md
+
+Instituto Nacional de Estadística e Informática. (2024). *Situación de la población adulta mayor* (Informe técnico N.° 01). https://www.inei.gob.pe/media/MenuRecursivo/boletines/informe-tecnico-poblacion-adulta-mayor.pdf
+
+Jenkins Project. (s. f.). *Using Jenkins agents*. https://www.jenkins.io/doc/book/using/using-agents/
 
 Ley 29733. (2011). *Ley de protección de datos personales*. Congreso de la República del Perú. https://www.congreso.gob.pe/Docs/DGP/DIDP/files/ley_29733.pdf
 
-Microsoft. (s.f.). *REST API guidelines*. GitHub. https://github.com/microsoft/api-guidelines
+louislam. (s. f.). *Uptime Kuma* [Software]. GitHub. https://github.com/louislam/uptime-kuma
 
-Organización Mundial de la Salud. (2025). *Ageing and health*. https://www.who.int/news-room/fact-sheets/detail/ageing-and-health
+Microsoft. (s. f.). *Microsoft REST API guidelines* [Repositorio de software]. GitHub. https://github.com/microsoft/api-guidelines
 
-The Cucumber Open Source Project. (s.f.). *Gherkin reference*. Cucumber. https://cucumber.io/docs/gherkin/reference/
+National Institute of Standards and Technology. (s. f.). Confidence limits for the mean. En *NIST/SEMATECH e-Handbook of statistical methods*. https://www.itl.nist.gov/div898/handbook/eda/section3/eda352.htm
 
----
+Netlify. (s. f.). *Build configuration overview*. https://docs.netlify.com/build/configure-builds/overview/
 
+NeuroDraw. (2026, 8 de noviembre). *Auditoría de experiencias de usuario de CareConnect* [Informe no publicado recibido por CareStacks el 9 de noviembre de 2026]. [Documento original](assets/audits/received-neurodraw-2026-11-09/auditoria-careconnect-neurodraw.txt)
 
-NeuroDraw. (2026, 8 de noviembre). *Auditoría de experiencias de usuario de CareConnect* [Informe recibido por CareStacks el 9 de noviembre de 2026]. [Documento original](assets/audits/received-neurodraw-2026-11-09/auditoria-careconnect-neurodraw.txt).
+Organización Mundial de la Salud. (2025). *Envejecimiento y salud* [Nota descriptiva]. https://www.who.int/news-room/fact-sheets/detail/ageing-and-health
 
-National Institute of Standards and Technology. (s. f.). *Confidence limits for the mean*. https://www.itl.nist.gov/div898/handbook/eda/section3/eda352.htm
+Railway. (s. f.). *Deploy a Spring Boot app*. https://railway.com/guides/spring-boot
 
-### Referencias técnicas incorporadas en AV2
+Render. (s. f.-a). *Deploy for free*. https://render.com/docs/free
 
-Android Developers. (s. f.). *Use Java 8 language features and APIs*. Recuperado el 8 de noviembre de 2026, de https://developer.android.com/studio/write/java8-support
+Render. (s. f.-b). *Deploy hooks*. https://render.com/docs/deploy-hooks
 
-Better Stack. (s. f.). *Get started with monitoring*. Recuperado el 8 de noviembre de 2026, de https://betterstack.com/docs/uptime/monitoring-start/
+UptimeRobot. (s. f.). *Plans & pricing*. https://uptimerobot.com/pricing/
 
-GitHub. (s. f.). *Understanding GitHub Actions*. Recuperado el 8 de noviembre de 2026, de https://docs.github.com/en/actions/get-started/understand-github-actions
-
-GitLab. (s. f.). *CI/CD for external repositories*. Recuperado el 8 de noviembre de 2026, de https://docs.gitlab.com/ci/ci_cd_for_external_repos/
-
-Google. (s. f.). *desugar_jdk_libs: Change log*. Recuperado el 8 de noviembre de 2026, de https://github.com/google/desugar_jdk_libs/blob/master/CHANGELOG.md
-
-Jenkins Project. (s. f.). *Using Jenkins agents*. Recuperado el 8 de noviembre de 2026, de https://www.jenkins.io/doc/book/using/using-agents/
-
-louislam. (s. f.). *Uptime Kuma [Repositorio de software]*. Recuperado el 8 de noviembre de 2026, de https://github.com/louislam/uptime-kuma
-
-Netlify. (s. f.). *Build configuration overview*. Recuperado el 8 de noviembre de 2026, de https://docs.netlify.com/build/configure-builds/overview/
-
-Railway. (s. f.). *Deploy a Spring Boot app*. Recuperado el 8 de noviembre de 2026, de https://railway.com/guides/spring-boot
-
-Render. (s. f.). *Deploy for free*. Recuperado el 8 de noviembre de 2026, de https://render.com/docs/free
-
-Render. (s. f.). *Deploy hooks*. Recuperado el 8 de noviembre de 2026, de https://render.com/docs/deploy-hooks
-
-UptimeRobot. (s. f.). *Plans & pricing*. Recuperado el 8 de noviembre de 2026, de https://uptimerobot.com/pricing/
-
-Vercel. (s. f.). *Deploying Git repositories with Vercel*. Recuperado el 8 de noviembre de 2026, de https://vercel.com/docs/git
+Vercel. (s. f.). *Deploying Git repositories with Vercel*. https://vercel.com/docs/git
 
 ## Anexos
 
