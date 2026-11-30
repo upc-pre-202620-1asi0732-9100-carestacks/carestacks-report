@@ -4744,6 +4744,15 @@ Los errores serán puntuados tomando en cuenta la siguiente escala de severidad:
 - Indicar un plazo estimado (por ejemplo, “Suele tomar 1 a 2 días hábiles”).
 - Informar que se enviará un correo cuando la cuenta esté activa.
 
+###### Seguimiento de correcciones de la auditoría recibida (TB2)
+
+| Hallazgo | Severidad | Superficie | Estado | Corrección aplicada | Evidencia |
+|---|:---:|---|---|---|---|
+| UX-01 | 3 | Landing Page | Corregido | «Probar app» abre la Web App en una pestaña nueva. | Commit `50780d4`, PR #1 landing, §8.3.3.2 |
+| UX-02 | 2 | Landing Page | Corregido | Contacto por correo con asunto predefinido, sin necesidad de una cuenta de GitHub. | Commit `676390b`, PR #1 landing, §8.3.3.2 |
+| UX-03 | 2 | Landing Page | Corregido | El correo de contacto conserva el plan elegido, su precio y su periodo en el idioma activo. | Commit `6409696`, PR #1 landing, §8.3.3.2 |
+| UX-07 | 2 | Web App | Corregido | Selector ES/EN en el inicio de sesión y la navegación, idioma persistente, soporte de `?lang=` y traducción de los flujos principales. | Commits `e4508b4`–`1b04f0b`, PR #2 web, §8.3.3.3 |
+
 
 ## Capítulo VII: DevOps Practices
 
