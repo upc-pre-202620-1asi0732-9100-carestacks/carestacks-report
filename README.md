@@ -4214,542 +4214,178 @@ En estos cuatro Pull Requests el autor y quien integra el cambio son integrantes
 
 ### 6.3. Validation Interviews
 
-Esta sección reúne las entrevistas de validación de CareConnect documentadas previamente por CareStacks y organiza sus resultados para el análisis de la experiencia de usuario. La validación se centra en la comprensión de la interfaz, la utilidad percibida y las oportunidades de mejora para los segmentos de cuidadores y pacientes geriátricos.
+Esta sección documenta las cuatro entrevistas semiestructuradas realizadas para la subsanación del AV2 de CareConnect. Participaron Samuel Alzamora y Nicolle Raffo, del segmento de cuidadores de pacientes geriátricos, y Nelly Ramírez y Lupe Ramírez, del segmento de pacientes geriátricos.
 
-**Procedencia de la evidencia:** Los seis registros y las valoraciones heurísticas provienen del informe del curso 1ACC0238 - Aplicaciones para Dispositivos Móviles (2026-10). Se incorporan como evidencia previa reutilizada para la AV2 de Diseño de Experimentos, no como entrevistas nuevas realizadas durante la semana 12. El producto evaluado fue la Landing Page / prototipo de CareConnect.
+Las declaraciones que recogen las grabaciones de §6.3.2 sustentan el análisis heurístico de §6.3.3.
 
 #### 6.3.1. Diseño de Entrevistas
 
-**Objetivo:** Validar la facilidad de uso, comprensión y utilidad de las principales funcionalidades de CareConnect mediante entrevistas breves de aproximadamente 5 minutos.
+##### Protocolo de subsanación del AV2
 
-**Participantes:** Se cuenta con seis entrevistas previas, distribuidas en cuatro cuidadores de pacientes geriátricos y dos pacientes geriátricos. Las sesiones documentadas tuvieron una duración aproximada de tres a cuatro minutos.
+**Objetivo general.** Explorar la facilidad de uso, la comprensión, la navegación y la accesibilidad de CareConnect. Las entrevistas abordaron la ubicación de las funciones principales, los estados y la confirmación de actividades, las notificaciones, los permisos y la legibilidad de textos y controles.
 
-**Tareas de validación propuestas**
+**Entrevistas realizadas.** Se realizaron cuatro entrevistas guiadas y semiestructuradas, dos por segmento. El guion recogió percepciones, dificultades y sugerencias sobre la aplicación. Cuando una persona indicó que había encontrado una función o comprendido un estado, su respuesta se registró como autoinforme. Las grabaciones respaldan esas declaraciones y dejan pendiente verificar el desempeño en tareas observadas.
 
-**Segmento 1: Cuidadores**
+**Tareas de usabilidad propuestas.** Las tablas de cada segmento describen tareas para una prueba posterior. En esa prueba se solicitará un primer intento sin ayuda y se registrarán la pantalla, el resultado observable, la ayuda requerida, las dificultades y el tiempo cuando se mida.
 
-1. Encontrar la próxima actividad del paciente en la Agenda.
-2. Consultar una notificación o alerta del paciente.
+###### Segmento 1. Cuidadores de pacientes geriátricos
 
-**Segmento 2: Pacientes geriátricos**
+Participantes entrevistados: Samuel Alzamora y Nicolle Raffo.
 
-1. Consultar la siguiente actividad programada del día.
-2. Confirmar una actividad ficticia como realizada.
+1. Después de revisar CareConnect, ¿qué te pareció la aplicación?
+2. ¿Te resultó fácil entender la pantalla principal?
+3. ¿Pudiste encontrar la próxima actividad del paciente?
+4. ¿Se distingue cuáles actividades están pendientes y cuáles ya fueron realizadas?
+5. ¿Qué te pareció la función para confirmar una actividad?
+6. ¿Qué opinas de las notificaciones?
+7. ¿Te resultó fácil encontrar la sección de notificaciones?
+8. ¿Qué te pareció la opción para compartir el perfil del paciente?
+9. ¿Se entiende quién puede acceder a la información del paciente?
+10. ¿Qué opinas del tamaño de los botones y los íconos?
+11. ¿Hubo alguna función que te resultara difícil de utilizar?
+12. ¿Cuál fue la función que más te gustó?
+13. ¿Qué mejorarías de CareConnect?
+14. Del 1 al 5, ¿qué tan fácil te pareció utilizar CareConnect?
 
-**Preguntas finales**
+| Tarea propuesta | Acción |
+|---|---|
+| T1 | Localizar la próxima actividad en Agenda. |
+| T2 | Identificar el estado de una actividad. |
+| T3 | Localizar la sección de notificaciones. |
+| T4 | Identificar una alerta importante. |
+| T5 | Encontrar la función de compartir perfil. |
+| T6 | Explicar qué información puede consultar otro cuidador autorizado. |
 
-1. Del 1 al 5, ¿qué tan fácil te pareció utilizar CareConnect?
-2. ¿Hubo alguna parte que te resultó difícil o confusa?
-3. ¿Qué mejorarías de la aplicación?
+###### Segmento 2. Pacientes geriátricos
 
-**Registro de resultados:** Se documentarán las tareas completadas, las dificultades observadas y las respuestas de los participantes. Las entrevistas anteriores aportan comentarios sobre el prototipo, pero no registran resultados individuales de las tareas anteriores ni puntuaciones numéricas de facilidad de uso.
+Participantes entrevistadas: Nelly Ramírez y Lupe Ramírez.
+
+1. Después de ver CareConnect, ¿qué le pareció la aplicación?
+2. ¿Le resultó fácil entender la pantalla principal?
+3. ¿Pudo encontrar su próxima actividad?
+4. ¿Pudo identificar las actividades pendientes?
+5. ¿Qué le pareció la opción para confirmar una actividad?
+6. ¿Qué opina de los recordatorios de medicamentos?
+7. ¿Las notificaciones le parecieron claras?
+8. ¿Qué le parecieron los textos y los íconos?
+9. ¿Le gustaría que la aplicación tuviera alguna ayuda?
+10. ¿Qué le parece compartir información con un familiar autorizado?
+11. ¿Cuál fue la función que más le gustó?
+12. ¿Hubo alguna función que le resultara difícil de comprender?
+13. ¿Qué mejoraría de CareConnect?
+14. Del 1 al 5, ¿qué tan fácil le pareció utilizarla?
+
+| Tarea propuesta | Acción |
+|---|---|
+| T1 | Encontrar la siguiente actividad del día. |
+| T2 | Identificar si una actividad está pendiente. |
+| T3 | Localizar la opción para confirmar una actividad. |
+| T4 | Reconocer un recordatorio de medicamento. |
+| T5 | Interpretar la información presentada en una notificación. |
+| T6 | Identificar botones o íconos y explicar su función. |
 
 #### 6.3.2. Registro de Entrevistas
 
-Se recuperaron seis entrevistas de validación realizadas previamente sobre el prototipo de CareConnect. Los registros permiten analizar la utilidad percibida, la comprensión de las funcionalidades y las principales oportunidades de mejora.
+##### Registro de subsanación del AV2
 
-Los campos sin información disponible se mantienen vacíos.
+Se analizaron cuatro entrevistas guiadas de CareConnect, dos del segmento de cuidadores y dos del segmento de pacientes geriátricos. Se utilizó transcripción automática local en español y se cotejaron los pasajes ambiguos y las calificaciones con una segunda transcripción de los archivos. Las síntesis distinguen la pregunta del entrevistador, la respuesta del participante y la interpretación del equipo. Los tiempos son aproximados y se cuentan desde el inicio de cada archivo.
 
-##### Segmento 1: Cuidadores de pacientes geriátricos
+##### Evidencia audiovisual de las entrevistas de subsanación del AV2
 
-###### Entrevista de validación 1 — Daniel Rodríguez
+La [carpeta de evidencias del AV2 en OneDrive](https://upcedupe-my.sharepoint.com/:f:/g/personal/u20221g099_upc_edu_pe/IgAuGifFSr34S5HzeTkhn_oXAUxgrehk2ZEhE3hWiOQNwGs?e=7LRwJa) reúne tres archivos M4A y un MP4. El responsable del proyecto confirmó la correspondencia. La tabla vincula cada archivo original con la copia de nombre normalizado usada en el análisis. El contenido de las copias coincide byte a byte con las grabaciones originales.
 
-| Campo | Información |
-|---|---|
-| **Entrevistado** | Daniel Rodríguez |
-| **Segmento** | Cuidador de pacientes geriátricos |
-| **Experiencia** | Cuidador de varios pacientes geriátricos |
-| **Modalidad** | Virtual |
-| **Duración aproximada** | 4 minutos |
-| **Producto evaluado** | Landing Page / prototipo de CareConnect |
+| Código | Participante | Segmento | Formato | Archivo original | Archivo normalizado | Duración técnica |
+|---|---|---|---|---|---|---|
+| AV2-C01 | Samuel Alzamora | Cuidador | MP4 | `2026-11-28 23-29-04.mp4` | `AV2-C01_Samuel_Alzamora.mp4` | 05:39 |
+| AV2-C02 | Nicolle Raffo | Cuidadora | M4A | `Perú chiken & grill 2.m4a` | `AV2-C02_Nicolle_Raffo.m4a` | 06:12 |
+| AV2-P01 | Nelly Ramírez | Paciente geriátrica | M4A | `Morales Bermúdez.m4a` | `AV2-P01_Nelly_Ramirez.m4a` | 07:33 |
+| AV2-P02 | Lupe Ramírez | Paciente geriátrica | M4A | `Perú chiken & grill.m4a` | `AV2-P02_Lupe_Ramirez.m4a` | 08:10 |
 
+La duración corresponde al archivo. La fecha de cada sesión y la versión exacta de CareConnect quedan sin acreditar. Las marcas referencian declaraciones. Los audios carecen de registro visual y en los fotogramas revisados del MP4 se ve la videollamada, por lo que los recorridos mencionados se consignan como autoinformes.
 
-**Resumen:**
+##### Fichas de las entrevistas de subsanación
 
-Daniel Rodríguez indicó que CareConnect le parece una herramienta útil para organizar el cuidado de pacientes geriátricos. Considera que disponer de una agenda centralizada para medicación, citas y terapias ayudaría a mantener la información organizada y reducir olvidos durante el cuidado diario.
+###### AV2-C01 — Samuel Alzamora
 
-Respecto a la pantalla principal, señaló que permite identificar rápidamente las actividades pendientes. También destacó la utilidad de confirmar actividades realizadas, especialmente cuando varias personas participan en el cuidado del mismo paciente.
+**Segmento y modalidad.** Cuidador de paciente geriátrico. Entrevista guiada por videollamada, MP4 de 05:39 en la carpeta de OneDrive indicada arriba. El objetivo fue evaluar la comprensión de CareConnect para organizar actividades y coordinar su registro entre cuidadores.
 
-En relación con las alertas, mencionó que son claras y oportunas. Asimismo, valoró el diario de seguimiento y la consulta de documentos médicos como funcionalidades que permitirían mejorar la coordinación entre cuidadores y familiares.
+Ante las preguntas sobre la pantalla principal y la siguiente actividad, Samuel valoró consultar medicamentos, citas y actividades desde un solo lugar. Dijo que las funciones principales se reconocían y que encontró la próxima actividad en Agenda. Sugirió destacarla también en la pantalla principal y diferenciar visualmente los estados. La Agenda fue su función favorita por permitirle revisar lo pendiente (00:18–01:54 y 04:49–05:04).
 
-**Aspectos de mejora identificados:**
+Al preguntarle por la confirmación, propuso un mensaje visible que indicara que el registro quedó guardado. Dijo que pudo encontrar las alertas tras explorar la interfaz y pidió priorizar los avisos urgentes o pendientes. Valoró compartir el perfil para coordinar turnos, aunque indicó que el acceso era poco visible y que necesitaba saber si la otra persona podía consultar o modificar los datos (01:59–03:56 y 04:27–04:41).
 
-El entrevistado mencionó que algunas funcionalidades no son fáciles de encontrar durante el primer uso, por lo que considera necesario mejorar la navegación entre las secciones principales.
+**Facilidad declarada.** 4/5. Valoró la comprensión general y señaló que compartir información podía ser más claro (05:09–05:29). La fuente permite comprobar lo declarado en la entrevista. La navegación, el guardado y el acceso de otro cuidador quedan por comprobar en tareas observadas.
 
-**Oportunidades de mejora:**
+###### AV2-C02 — Nicolle Raffo
 
-- Mejorar la visibilidad de las secciones principales.
-- Incorporar accesos rápidos a Agenda, Alertas y Diario.
-- Facilitar la navegación inicial de nuevos usuarios.
+**Segmento y modalidad.** Cuidadora de paciente geriátrico. Entrevista guiada registrada en M4A de 06:12, disponible en la carpeta de OneDrive. El objetivo fue evaluar la organización de la información, la Agenda y la coordinación entre cuidadores en CareConnect.
 
-**Funcionalidad más valorada:** Agenda, especialmente los recordatorios de medicación.
+Ante las preguntas sobre el inicio y la Agenda, Nicolle explicó que reunir medicamentos, citas y actividades en una aplicación le parecía útil. Describió el inicio como ordenado, pidió destacar las acciones frecuentes y declaró que encontró la próxima actividad en Agenda. Comprendió los estados pendiente y completada, y sugirió etiquetas e indicadores visuales para distinguirlos con mayor rapidez (00:12–02:00).
 
-**Intención de uso:** El entrevistado afirmó que utilizaría CareConnect en una rutina real de cuidado.
+Valoró especialmente la Agenda y la confirmación de actividades. Al preguntarle por la confirmación, propuso un mensaje explícito de guardado. Encontró la sección de notificaciones y sugirió priorizar las urgentes, separar pendientes de anteriores y filtrar por importancia. Consideró útil compartir el perfil, aunque esa función le generó dudas sobre dónde encontrarla y si la otra persona podría editar o solo consultar los datos (02:07–04:08 y 04:39–05:18).
 
----
+**Facilidad declarada.** 4/5. Respondió «Le pondría un 4» y explicó que compartir información y gestionar notificaciones requerían mayor claridad (05:43–06:03). El audio permite verificar la valoración y sus motivos. La visibilidad de los permisos y la confirmación después de guardar quedan por comprobar en la interfaz.
 
-###### Entrevista de validación 2 — Valeria Dobbertin
+###### AV2-P01 — Nelly Ramírez
 
-| Campo | Información |
-|---|---|
-| **Entrevistada** | Valeria Dobbertin |
-| **Edad** | 20 años |
-| **Segmento** | Cuidadora informal de pacientes geriátricos |
-| **Experiencia** | Cuida a sus abuelos en sus tiempos libres |
-| **Modalidad** | Virtual |
-| **Duración aproximada** | 4 minutos |
-| **Producto evaluado** | Landing Page / prototipo de CareConnect |
+**Segmento y modalidad.** Paciente geriátrica. Entrevista guiada registrada en M4A de 07:33, disponible en la carpeta de OneDrive. El objetivo fue evaluar la comprensión de las actividades, los recordatorios y los controles de CareConnect. La ficha corresponde a la sesión de subsanación del AV2.
 
-**Resumen:**
+Ante las preguntas sobre el inicio y las actividades, Nelly indicó que pudo entender la pantalla y reconocer los pendientes mediante su estado. Valoró tener la información del día en un solo lugar, aunque algunos botones le parecieron pequeños. Al preguntarle por la confirmación, dijo que al principio no sabía dónde presionar y sugirió agrandar o resaltar ese control (01:01–02:35).
 
-Valeria Dobbertin señaló que CareConnect sería útil para organizar el cuidado de sus abuelos, ya que permitiría centralizar medicamentos, citas y terapias en una sola aplicación.
+Identificó los recordatorios de medicamentos como la función más valiosa. Pidió que los avisos mencionaran qué medicamento estaba pendiente y propuso un aviso de existencias. También sugirió textos más legibles, rótulos en los íconos y ayuda sencilla o por voz. Aceptaría compartir información con un familiar que ella misma autorice (02:51–04:51 y 04:59–06:38).
 
-Consideró que la pantalla principal presenta la información de forma clara y organizada, facilitando la identificación de actividades pendientes y completadas.
+**Facilidad declarada.** Mencionó 3 o 4 al responder la pregunta de escala. Se conserva como respuesta verbal sin asignarle un único valor (07:16–07:22). El audio respalda la dificultad que describió para localizar la confirmación. El resultado de la tarea y la eficacia de los recordatorios requieren otra comprobación.
 
-También valoró positivamente la confirmación de actividades, porque ayudaría a evitar confusiones entre familiares que participan en el cuidado. Asimismo, destacó la utilidad de las alertas, el diario de seguimiento y la consulta de documentos médicos.
+###### AV2-P02 — Lupe Ramírez
 
-**Aspectos de mejora identificados:**
+**Segmento y modalidad.** Paciente geriátrica. Entrevista guiada registrada en M4A de 08:10, disponible en la carpeta de OneDrive. El objetivo fue evaluar la comprensión de la Agenda, la confirmación, los avisos y los controles de CareConnect.
 
-La entrevistada sugirió aumentar la visibilidad de algunos textos e íconos para que las funcionalidades principales puedan identificarse con mayor rapidez.
+Ante las preguntas sobre el inicio y la Agenda, Lupe dijo que le resultaba útil organizar las actividades y los medicamentos desde el celular con mayor autonomía. Encontró la próxima actividad en Agenda según su respuesta y propuso distinguirla mejor de las posteriores. Entendió que debía marcar la actividad como completada y sugirió resaltar el botón y mostrar un mensaje de registro (00:12–02:29).
 
-**Oportunidades de mejora:**
+Dijo que algunos íconos eran pequeños o requerían explicación y propuso acompañarlos de palabras. Señaló que algunas notificaciones y ciertos íconos le exigían mirar más de una vez para entenderlos. Le preocupó que varios avisos se parecieran. Sugirió distinguir citas y medicamentos y mostrar la acción y el horario. Valoró especialmente la Agenda y los recordatorios, y expresó que quería elegir con quién compartir su información (02:37–05:40 y 05:52–06:42).
 
-- Mejorar el tamaño y la visibilidad de textos e íconos.
-- Reforzar la jerarquía visual de la pantalla principal.
-- Destacar las funciones utilizadas con mayor frecuencia.
-
-**Funcionalidad más valorada:** Agenda y Alertas.
-
-**Intención de uso:** La entrevistada afirmó que utilizaría CareConnect para organizar actividades y coordinar el cuidado con sus familiares.
-
----
-
-###### Entrevista de validación 3 — Sofía
-
-| Campo | Información |
-|---|---|
-| **Entrevistada** | Sofía |
-| **Edad** | 22 años |
-| **Segmento** | Cuidadora informal de pacientes geriátricos |
-| **Experiencia** | Cuida a su abuela junto con su madre |
-| **Modalidad** | Virtual |
-| **Duración aproximada** | 4 minutos |
-| **Producto evaluado** | Landing Page / prototipo de CareConnect |
-
-
-**Resumen:**
-
-Sofía indicó que CareConnect le parece una solución útil para organizar el cuidado de su abuela. Actualmente utiliza notas del celular y un cuaderno compartido con su madre, lo que puede generar diferencias en los registros y dudas sobre las actividades realizadas.
-
-Por ello, considera que una agenda centralizada ayudaría a evitar confusiones relacionadas con medicamentos, citas y terapias.
-
-También destacó la confirmación de actividades, debido a que en su familia varias personas participan en el cuidado y necesitan saber si una medicación ya fue administrada.
-
-Respecto a las alertas, señaló que son directas y comprensibles. Asimismo, valoró el diario de seguimiento como una alternativa para organizar información que actualmente se comparte mediante WhatsApp.
-
-**Aspectos de mejora identificados:**
-
-La entrevistada mencionó que la opción de compartir perfil resultó confusa al inicio, especialmente por su ubicación y por la explicación de los permisos.
-
-También sugirió permitir la configuración del tiempo de anticipación de las alertas.
-
-**Oportunidades de mejora:**
-
-- Hacer más visible la función de compartir perfil.
-- Explicar claramente el funcionamiento de los permisos.
-- Incorporar orientación inicial para funciones menos evidentes.
-- Permitir configurar la anticipación de los recordatorios.
-
-**Funcionalidad más valorada:** Diario de seguimiento y confirmación de actividades.
-
-**Intención de uso:** La entrevistada afirmó que utilizaría CareConnect para mejorar la coordinación entre los familiares encargados del cuidado de su abuela.
-
----
-
-###### Entrevista de validación 4 — Alonso
-
-| Campo | Información |
-|---|---|
-| **Entrevistado** | Alonso |
-| **Edad** | 20 años |
-| **Segmento** | Cuidador informal de pacientes geriátricos |
-| **Experiencia** | Apoya a distancia el cuidado de su abuelo, asistido en casa por su madre |
-| **Modalidad** | Virtual |
-| **Duración aproximada** | 4 minutos |
-| **Producto evaluado** | Landing Page / prototipo de CareConnect |
-
-**Resumen:**
-
-Alonso indicó que CareConnect sería útil para organizar el cuidado de su abuelo, especialmente porque este utiliza varios medicamentos en diferentes horarios.
-
-Consideró que la pantalla principal está organizada y facilita la identificación de actividades pendientes. Sin embargo, sugirió destacar más las tareas urgentes mediante indicadores visuales.
-
-También valoró la confirmación de actividades porque le permitiría verificar a distancia si su madre ya administró un medicamento, evitando tener que llamar o enviar mensajes constantemente.
-
-Respecto a las alertas, destacó la utilidad de recibir avisos cuando una actividad no ha sido confirmada. Asimismo, consideró prácticos el diario de seguimiento y la consulta de documentos médicos.
-
-**Aspectos de mejora identificados:**
-
-El entrevistado señaló que la sección de notificaciones puede verse demasiado cargada cuando existen varias alertas, lo que dificulta distinguir las más importantes.
-
-**Oportunidades de mejora:**
-
-- Permitir filtrar notificaciones por prioridad y estado.
-- Diferenciar visualmente las alertas pendientes de las anteriores.
-- Resaltar las actividades más urgentes.
-- Mantener visible la información de confirmación para el seguimiento a distancia.
-
-**Funcionalidad más valorada:** Alertas y confirmación de actividades.
-
-**Intención de uso:** El entrevistado afirmó que utilizaría CareConnect para dar seguimiento al cuidado de su abuelo cuando no se encuentra en casa.
-
----
-
-###### Síntesis del segmento cuidador
-
-A partir de las cuatro entrevistas de validación se identificó una percepción favorable hacia CareConnect.
-
-Los participantes destacaron la utilidad de centralizar información relacionada con medicamentos, citas, terapias y actividades pendientes.
-
-La confirmación de actividades también fue una de las funcionalidades más valoradas, especialmente cuando varias personas participan en el cuidado de un mismo paciente.
-
-| Aspecto evaluado | Resultado documentado |
-|---|---|
-| **Agenda y recordatorios** | Los participantes los consideran útiles para organizar medicamentos, citas y terapias. |
-| **Confirmación de actividades** | Se valora porque puede reducir dudas cuando participan varios cuidadores. |
-| **Diario de seguimiento** | Facilitaría registrar observaciones y compartir información entre familiares. |
-| **Documentos médicos** | Permitiría centralizar archivos y consultarlos fácilmente. |
-| **Navegación** | Algunas funciones no resultan evidentes durante el primer uso. |
-| **Notificaciones** | Se sugieren filtros, indicadores de prioridad y configuración de anticipación. |
-| **Intención de uso** | Los 4 cuidadores declararon que utilizarían CareConnect. |
-
-**Conclusión del segmento:**
-
-Las entrevistas muestran que los cuidadores perciben CareConnect como una herramienta útil para organizar las actividades de cuidado y mejorar la coordinación familiar.
-
-Sin embargo, se identificaron oportunidades de mejora relacionadas con la navegación inicial, la visibilidad de funciones, la gestión de permisos y la presentación de las notificaciones.
-
----
-
-##### Segmento 2: Pacientes geriátricos
-
-###### Entrevista de validación 5 — Nelly Ramírez
-
-| Campo | Información |
-|---|---|
-| **Entrevistada** | Nelly Ramírez |
-| **Edad** | 70 años |
-| **Segmento** | Paciente geriátrica |
-| **Modalidad** | Virtual / Presencial (no precisada) |
-| **Duración aproximada** | 3 minutos |
-| **Producto evaluado** | Landing Page / prototipo de CareConnect |
-
-**Resumen:**
-
-Nelly Ramírez indicó que pudo comprender las actividades pendientes mostradas en el prototipo, aunque algunas acciones no resultaron completamente claras desde el primer momento.
-
-Señaló que los textos, botones e íconos eran comprensibles en su mayoría. También destacó que los recordatorios de medicamentos y citas le parecen útiles para evitar olvidos.
-
-La entrevistada valoró la posibilidad de centralizar información médica y permitir que familiares, cuidadores o médicos consulten sus datos con autorización.
-
-La pantalla de inicio fue la que consideró más útil por presentar información relevante de manera resumida.
-
-**Aspectos de mejora identificados:**
-
-Nelly mencionó que no logró identificar claramente cómo confirmar una actividad realizada.
-
-También propuso incorporar una guía mediante voz o sonidos para facilitar el uso de la aplicación por parte de adultos mayores.
-
-**Oportunidades de mejora:**
-
-- Hacer más visible la confirmación de actividades.
-- Incorporar instrucciones breves para acciones importantes.
-- Evaluar una guía asistida por voz o sonidos.
-- Reforzar la accesibilidad de la interfaz para adultos mayores.
-
-**Funcionalidad más valorada:** Pantalla de inicio y recordatorios.
-
-**Intención de uso:** La entrevistada afirmó que utilizaría CareConnect para organizar su cuidado diario.
-
----
-
-###### Entrevista de validación 6 — Lucila Nakamura
-
-| Campo | Información |
-|---|---|
-| **Entrevistada** | Lucila Nakamura |
-| **Edad** | 75 años |
-| **Segmento** | Paciente geriátrica |
-| **Modalidad** | Virtual / Presencial (no precisada) |
-| **Duración aproximada** | 3 minutos |
-| **Producto evaluado** | Landing Page / prototipo de CareConnect ||
-
-**Resumen:**
-
-Lucila Nakamura indicó que pudo comprender las actividades pendientes y que los textos y botones del prototipo le parecieron claros.
-
-Sin embargo, señaló que algunos íconos eran demasiado pequeños, lo que podría dificultar su reconocimiento.
-
-La entrevistada destacó la utilidad de los recordatorios de medicamentos y citas médicas, así como la posibilidad de organizar documentos y actividades en una sola aplicación.
-
-También consideró positivo que familiares o cuidadores puedan consultar su información cuando ella lo autorice.
-
-La pantalla de inicio fue la más valorada, porque permite revisar información importante de manera rápida.
-
-**Aspectos de mejora identificados:**
-
-Lucila mencionó que la sección de notificaciones le resultó menos clara que otras pantallas.
-
-Además, recomendó diferenciar las funciones mediante colores y aumentar el tamaño de los íconos para facilitar la navegación.
-
-**Oportunidades de mejora:**
-
-- Aumentar el tamaño de los íconos.
-- Diferenciar visualmente las secciones de la aplicación.
-- Mejorar la claridad de las notificaciones.
-- Utilizar elementos gráficos fáciles de reconocer.
-
-**Funcionalidad más valorada:** Pantalla de inicio y recordatorios.
-
-**Intención de uso:** La entrevistada afirmó que utilizaría CareConnect para organizar sus actividades y recordatorios de salud.
-
----
-
-###### Síntesis del segmento paciente geriátrico
-
-Las dos entrevistas del segmento paciente geriátrico reflejan una valoración positiva de las funciones de recordatorios, visualización de actividades e información centralizada.
-
-Ambas entrevistadas destacaron la pantalla de inicio como una de las partes más útiles del prototipo.
-
-No obstante, se identificaron dificultades relacionadas con la confirmación de actividades, el tamaño de los íconos y la comprensión de las notificaciones.
-
-| Aspecto evaluado | Resultado documentado |
-|---|---|
-| **Actividades pendientes** | Las participantes comprendieron la información general, aunque se recomendó mejorar su claridad. |
-| **Recordatorios** | Ambas participantes consideraron útiles los avisos de medicamentos y citas. |
-| **Pantalla de inicio** | Fue la pantalla más valorada por las dos entrevistadas. |
-| **Confirmación de actividades** | Una participante señaló dificultades para identificar esta función. |
-| **Íconos** | Se recomendó aumentar su tamaño. |
-| **Notificaciones** | Se identificó la necesidad de mejorar su presentación. |
-| **Intención de uso** | Las 2 pacientes declararon que utilizarían CareConnect. |
-
-**Conclusión del segmento:**
-
-Las entrevistas sugieren que CareConnect puede resultar útil para apoyar la organización de las actividades de cuidado de adultos mayores.
-
-Sin embargo, las siguientes iteraciones deberían prestar especial atención a la accesibilidad visual, la comprensión de acciones y la simplicidad de la navegación.
-
----
-
-##### Evidencias de las entrevistas
-
-Las grabaciones de las entrevistas de validación se encuentran organizadas en la carpeta de evidencias del proyecto anterior.
-
-[Acceder a las entrevistas de validación en One Drive](https://upcedupe-my.sharepoint.com/:f:/g/personal/u20221g099_upc_edu_pe/IgCmr6IQ2FadRYjjkZ3dTDyRAYRDnvqex5WaYepc0P0cXj8?e=rs21EW)
-
-##### Conclusión general del registro de entrevistas
-
-Las seis entrevistas documentadas reflejan una percepción positiva del prototipo de CareConnect entre los dos segmentos evaluados.
-
-Los cuidadores valoraron especialmente la agenda, las alertas y la confirmación de actividades, mientras que las pacientes geriátricas destacaron la pantalla de inicio, los recordatorios y la centralización de información.
-
-Asimismo, se identificaron oportunidades de mejora relacionadas con la navegación, la visibilidad de las funciones, el tamaño de los íconos y la claridad de las notificaciones.
-
-Estos resultados corresponden a percepciones declaradas durante entrevistas sobre el prototipo y no constituyen evidencia de adopción real o de mediciones de desempeño de la versión actual.
-
+**Facilidad declarada.** 4/5. Consideró comprensible la mayor parte de la aplicación y señaló que algunos íconos y avisos podían ser más claros (07:34–07:53). El audio recoge percepciones sobre legibilidad y prioridad. La comprensión de los avisos en uso queda por evaluar.
 
 #### 6.3.3. Evaluaciones según heurísticas
 
-La evaluación según heurísticas permite identificar problemas de usabilidad en CareConnect mediante principios reconocidos de diseño de interfaces. Para este análisis se consideran las diez heurísticas de Jakob Nielsen, con especial atención a la claridad de las acciones, la navegación, la retroalimentación del sistema y la accesibilidad para cuidadores y pacientes geriátricos.
+##### Evaluación de la subsanación del AV2
 
-La presente sección desarrolla un análisis secundario de las seis entrevistas de validación documentadas en la sección 6.3.2, correspondientes a cuatro cuidadores y dos pacientes geriátricos. Estas entrevistas provienen del proyecto realizado previamente en el curso 1ACC0238 - Aplicaciones para Dispositivos Móviles (2026-10), donde se evaluó la Landing Page y el prototipo de CareConnect.
+Las cuatro entrevistas identificadas de la [carpeta de OneDrive de §6.3.2](#evidencia-audiovisual-de-las-entrevistas-de-subsanación-del-av2) respaldan el siguiente análisis cualitativo de CareConnect. La matriz agrupa los comentarios por problema. Las marcas de tiempo corresponden a declaraciones del participante. La heurística y la recomendación son interpretaciones del equipo. El material permite documentar lo declarado y deja pendiente la observación de tareas sobre una versión identificada de la aplicación.
 
-Los comentarios de los participantes permiten asociar problemas y oportunidades de mejora con las heurísticas de Nielsen. Sin embargo, esta asociación no equivale a una nueva inspección heurística realizada por especialistas. Del mismo modo, las severidades anteriores no representan una evaluación de la versión actualmente implementada.
+Se utilizó la escala de Nielsen. El nivel 0 indica ausencia comprobada de un problema. Los niveles 1, 2, 3 y 4 corresponden a problemas cosméticos, menores, mayores y críticos, respectivamente. Una severidad requiere evidencia suficiente del impacto, la persistencia y el alcance del problema. Cuando falte esa evidencia se registra **Por evaluar**.
 
-##### Objetivo y alcance de la evaluación
+###### Matriz de hallazgos de la subsanación
 
-El objetivo es identificar y priorizar los problemas de usabilidad que podrían dificultar la interacción de los usuarios con las funcionalidades principales de CareConnect.
+| ID | Participante | Código de entrevista | Pantalla o función | Evidencia declarada | Minuto en el archivo | Problema de usabilidad | Heurística | Severidad | Justificación de severidad | Recomendación | Estado de validación |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| AV2-H01 | Samuel, Nicolle y Lupe | AV2-C01, AV2-C02, AV2-P02 | Agenda / guardado | Pidieron un mensaje que indique que la actividad quedó registrada. | C01 02:11–02:20, C02 02:19–02:26, P02 02:15–02:29 | La señal de guardado podría resultar insuficiente para saber si se registró la acción. | H1 | Por evaluar | Falta comprobar la respuesta visible y sus consecuencias ante guardado correcto o fallido. | Mostrar confirmación tras el guardado y un estado claro si falla. | Declarado. Pendiente de prueba |
+| AV2-H02 | Nelly y Lupe | AV2-P01, AV2-P02 | Agenda / acción de confirmar | Nelly indicó que al inicio no sabía dónde presionar. Lupe pidió distinguir el botón de los demás controles. | P01 02:06–02:35, P02 02:04–02:15 | La acción de confirmar puede pasar inadvertida o confundirse con otras. | H6 | Por evaluar | Falta observar el primer intento y comprobar si la dificultad persiste o impide completar la acción. | Dar al botón una etiqueta explícita, contraste y tamaño suficientes. | Declarado. Pendiente de prueba |
+| AV2-H03 | Samuel, Nicolle y Lupe | AV2-C01, AV2-C02, AV2-P02 | Inicio / Agenda | Propusieron destacar la siguiente actividad para encontrarla con mayor facilidad. | C01 01:21–01:28, C02 01:26–01:35, P02 01:39–01:50 | La próxima actividad podría requerir revisar varias entradas para localizarla. | H7 | Por evaluar | Faltan pasos y resultados observados para determinar el alcance de la búsqueda adicional. | Destacar la siguiente actividad y enlazarla desde Inicio. | Declarado. Pendiente de prueba |
+| AV2-H04 | Samuel y Nicolle | AV2-C01, AV2-C02 | Agenda / estados | Dijeron distinguir los estados y pidieron señales visuales más salientes. | C01 01:33–01:54, C02 01:39–02:00 | La distinción rápida entre pendiente y completada podría mejorarse. | H1 | Por evaluar | Ambos declararon comprender los estados. Faltan casos observados de confusión entre ellos. | Usar etiquetas persistentes e indicadores que no dependan solo del color. | Declarado. Pendiente de prueba |
+| AV2-H05 | Samuel, Nicolle y Lupe | AV2-C01, AV2-C02, AV2-P02 | Notificaciones / prioridad | Les preocupó distinguir el aviso más importante entre varios. Nicolle pidió además separar pendientes y anteriores. | C01 02:29–03:05, C02 02:40–03:19, P02 03:19–03:44 | Los avisos urgentes podrían competir visualmente con los demás. | H8 | Por evaluar | Falta observar si se omite un aviso prioritario con una lista representativa. | Mostrar primero los avisos prioritarios, diferenciar estados y ofrecer filtros. | Declarado. Pendiente de prueba |
+| AV2-H06 | Nelly y Lupe | AV2-P01, AV2-P02 | Notificaciones / contenido | Nelly pidió indicar qué medicamento está pendiente. Lupe pidió diferenciar tipos de actividad con texto y horario. | P01 03:27–03:49, P02 03:54–04:24 | Un aviso con poca información puede dejar incierta la acción que corresponde. | H2 | Por evaluar | Falta comprobar qué información muestran los avisos y qué entiende el usuario al leerlos. | Mostrar la acción, el tipo de actividad y su hora en palabras familiares. | Declarado. Pendiente de prueba |
+| AV2-H07 | Samuel y Nicolle | AV2-C01, AV2-C02 | Perfil / compartir | Indicaron que el acceso para compartir el perfil debería ser más visible. | C01 03:25–03:33, C02 03:36–03:44 | Puede costar encontrar el acceso a compartir el perfil. | H6 | Por evaluar | Falta observar si los cuidadores encuentran el acceso sin ayuda y dónde lo buscan. | Ofrecer un acceso visible desde Perfil con un rótulo que describa la acción. | Declarado. Pendiente de prueba |
+| AV2-H08 | Samuel y Nicolle | AV2-C01, AV2-C02 | Perfil / permisos | Preguntaron si la persona autorizada puede consultar o también modificar la información. | C01 03:36–03:56, C02 03:51–04:08 | La explicación disponible puede resultar insuficiente para anticipar el alcance del permiso. | H10 | Por evaluar | Falta verificar la pantalla de permisos y si la duda conduce a decisiones de acceso incorrectas. | Explicar lectura y edición con ejemplos antes de confirmar la autorización. | Declarado. Pendiente de prueba |
+| AV2-H09 | Nelly y Lupe | AV2-P01, AV2-P02 | Textos e íconos | Nelly señaló texto pequeño e íconos poco visibles. Lupe describió íconos pequeños o difíciles de interpretar. Ambas sugirieron rótulos. | P01 04:21–04:51, P02 02:37–03:10 | El tamaño y la falta de rótulos pueden dificultar reconocer controles. | H6 | Por evaluar | Falta probar la legibilidad e identificación de controles en los dispositivos y condiciones de uso previstos. | Aumentar el tamaño cuando corresponda y rotular las acciones principales. | Declarado. Pendiente de prueba |
+| AV2-H10 | Nelly | AV2-P01 | Orientación en pantalla | Pidió una explicación sencilla de los botones y planteó orientación por voz. | P01 04:59–05:20 | Puede faltar orientación accesible para interpretar controles desconocidos. | H10 | Por evaluar | Falta comprobar qué ayuda ofrece la interfaz y si resuelve la dificultad al primer uso. | Probar ayuda contextual breve y evaluar una alternativa por voz con el segmento. | Declarado. Pendiente de prueba |
 
-Se consideran los siguientes aspectos:
+**Cobertura de las diez heurísticas.** La matriz registra H1 (visibilidad del estado), H2 (correspondencia con el mundo real), H6 (reconocimiento antes que recuerdo), H7 (flexibilidad y eficiencia), H8 (diseño estético y minimalista) y H10 (ayuda y documentación). H3 (control y libertad) queda por evaluar en una tarea de elección y revocación de acceso. Las pacientes describieron su preferencia por elegir a quién autorizar. H4 (consistencia y estándares), H5 (prevención de errores) y H9 (reconocimiento, diagnóstico y recuperación de errores) requieren inspección de pantallas y tareas específicas. La falta de evidencia se registra como pendiente de evaluación.
 
-- Comprensión de las actividades pendientes y confirmadas.
-- Facilidad para identificar y ejecutar acciones frecuentes.
-- Claridad de la navegación y los accesos principales.
-- Legibilidad de textos, íconos y elementos visuales.
-- Comprensión de notificaciones y alertas.
-- Facilidad para compartir perfiles y comprender los permisos.
-- Disponibilidad de orientación para usuarios con menor experiencia tecnológica.
+###### Síntesis comparativa y conclusión de la subsanación
 
-La evaluación documental utiliza los comentarios registrados durante las entrevistas anteriores. La comprobación de estos hallazgos en las aplicaciones actuales constituye una actividad independiente y requiere evidencia de ejecución.
-
-##### Escala de severidad utilizada
-
-Se adopta la escala de severidad de Nielsen, que permite priorizar problemas considerando su frecuencia, impacto y persistencia.
-
-| Nivel | Severidad | Descripción |
-|:---:|---|---|
-| 0 | Sin problema | La situación evaluada no constituye un problema de usabilidad. |
-| 1 | Cosmético | Problema de bajo impacto que puede corregirse si existen recursos disponibles. |
-| 2 | Menor | Problema que genera dificultades limitadas y cuya corrección tiene prioridad baja. |
-| 3 | Mayor | Problema importante que afecta la experiencia y requiere atención prioritaria. |
-| 4 | Crítico | Problema grave de usabilidad que debe corregirse antes de publicar el producto. |
-
-La severidad debe asignarse a problemas concretos y no automáticamente a cada heurística. Cuando no existe evidencia suficiente para determinar un problema, se utiliza la indicación "No evaluado" en lugar de asignar el nivel 0.
-
-##### Análisis según las diez heurísticas de Nielsen
-
-| Heurística | Evidencia identificada en las entrevistas | Interpretación y oportunidad de mejora |
-|---|---|---|
-| **H1. Visibilidad del estado del sistema** | Nelly Ramírez no identificó claramente cómo confirmar una actividad. Alonso sugirió destacar las tareas urgentes. | Es necesario reforzar la visibilidad de las acciones y de los estados pendiente, confirmado y vencido, así como ofrecer retroalimentación después de completar una actividad. |
-| **H2. Relación entre el sistema y el mundo real** | Los participantes comprendieron conceptos como medicamentos, citas, agenda y documentos. | No se documentó un incumplimiento concreto. Se recomienda conservar términos cotidianos y evitar lenguaje técnico innecesario. |
-| **H3. Control y libertad del usuario** | Las entrevistas no registran pruebas específicas de cancelación, retroceso o reversión de acciones. | No existe evidencia suficiente para calificar esta heurística. Se requiere comprobar si el usuario puede cancelar o corregir acciones realizadas por error. |
-| **H4. Consistencia y estándares** | Los participantes describieron elementos comprensibles, aunque algunos solicitaron mayor claridad visual. | No se demostró una inconsistencia específica. Se recomienda revisar que botones, estados e íconos mantengan significados y estilos consistentes entre pantallas. |
-| **H5. Prevención de errores** | Los cuidadores valoraron la confirmación de actividades porque permitiría reducir dudas sobre la administración de medicamentos. | La funcionalidad presenta valor preventivo, pero no se comprobó experimentalmente que evite errores. Se debe verificar que las confirmaciones sean claras y que el sistema advierta ante acciones potencialmente duplicadas. |
-| **H6. Reconocimiento antes que memoria** | Daniel tuvo dificultades para localizar funciones durante el primer uso. Nelly no encontró fácilmente la confirmación de actividades y Sofía manifestó confusión al compartir perfiles. | Es necesario mejorar la visibilidad de funciones y permisos, reducir la necesidad de recordar rutas y utilizar etiquetas reconocibles. |
-| **H7. Flexibilidad y eficiencia de uso** | Daniel solicitó accesos rápidos a Agenda, Alertas y Diario. Los cuidadores valoraron las funciones utilizadas frecuentemente. | Se recomienda facilitar el acceso a tareas habituales y reducir los pasos necesarios para completarlas. No se dispone de mediciones de tiempo de ejecución. |
-| **H8. Diseño estético y minimalista** | Lucila señaló que algunos íconos eran pequeños. Alonso indicó que las notificaciones podían resultar visualmente sobrecargadas. | Se requiere mejorar la legibilidad, la jerarquía visual y la organización de información para evitar dificultades de reconocimiento. |
-| **H9. Ayuda para reconocer, diagnosticar y recuperarse de errores** | No se documentaron pruebas específicas sobre mensajes de error o recuperación ante acciones fallidas. | No existe evidencia suficiente para asignar una severidad. Se recomienda evaluar los mensajes presentados ante datos incorrectos, operaciones fallidas o acciones no permitidas. |
-| **H10. Ayuda y documentación** | Nelly propuso orientación mediante voz o sonidos. Sofía solicitó mayor claridad al explicar los permisos de acceso. | Se identifica una oportunidad para incorporar instrucciones contextuales, especialmente en acciones poco frecuentes o complejas. La ausencia de ayuda efectiva debe confirmarse en la versión implementada. |
-
-El análisis permite identificar problemas relacionados principalmente con la visibilidad, el reconocimiento de elementos, la eficiencia de navegación y la presentación de información.
-
-Las heurísticas H3, H4 y H9 requieren una inspección específica antes de determinar si existen incumplimientos. La ausencia de comentarios negativos en las entrevistas no demuestra por sí sola que una heurística se cumpla.
-
-##### Registro de hallazgos de usabilidad
-
-Los siguientes hallazgos se obtienen de la tabla de problemas previamente documentada y de los comentarios individuales de la sección 6.3.2. Se conservan las severidades históricas existentes y se distingue el hallazgo adicional que no contaba con calificación.
-
-| ID | Hallazgo identificado | Heurísticas relacionadas | Evidencia previa | Severidad previa |
-|---|---|---|---|:---:|
-| HU-01 | Confirmación de actividades poco evidente. | H1, H6 | Nelly Ramírez indicó que no identificaba claramente cómo confirmar una actividad realizada. | 3 |
-| HU-02 | Íconos pequeños o difíciles de reconocer. | H6, H8 | Lucila Nakamura recomendó aumentar el tamaño de los íconos. | 3 |
-| HU-03 | Dificultad para localizar funciones durante el primer uso. | H6, H7 | Daniel Rodríguez solicitó mejorar la navegación y los accesos principales. | 2 |
-| HU-04 | Notificaciones poco claras o visualmente sobrecargadas. | H1, H8 | Alonso señaló dificultades para distinguir alertas importantes y Lucila manifestó confusión con las notificaciones. | 3 |
-| HU-05 | Diferenciación visual insuficiente entre funciones. | H6, H8 | Lucila recomendó diferenciar las secciones mediante elementos visuales y colores. | 3 |
-| HU-06 | Necesidad de orientación accesible para realizar determinadas acciones. | H10 | Nelly sugirió implementar asistencia mediante voz o sonidos. | 3 |
-| HU-07 | Dificultad inicial para localizar y comprender la función de compartir perfil. | H6, H10 | Sofía señaló confusión respecto a la ubicación de la función y el significado de los permisos. | No registrada |
-
-**Interpretación de las severidades:** Los niveles de HU-01 a HU-06 proceden del registro anterior de problemas de usabilidad. No se dispone de información suficiente sobre frecuencia, impacto y persistencia para recalcularlos. HU-07 se incorpora por trazabilidad con la entrevista de Sofía y queda pendiente de calificación.
-
-En particular, HU-06 representa una necesidad de apoyo expresada por una participante. Su severidad histórica no demuestra por sí misma que la versión actual carezca de mecanismos de ayuda.
-
-##### Priorización de mejoras
-
-Las mejoras se organizan considerando la severidad histórica, la importancia de las funcionalidades y las características de los segmentos objetivo.
-
-| Prioridad | Hallazgos | Mejora propuesta | Justificación |
+| Participante | Fortalezas declaradas | Dificultades o mejoras planteadas | Facilidad declarada |
 |---|---|---|---|
-| Alta | HU-01 | Incorporar una acción de confirmación claramente identificable, con retroalimentación y actualización visible del estado. | La confirmación de medicación es una funcionalidad central para ambos segmentos. |
-| Alta | HU-02, HU-05 | Aumentar la legibilidad de íconos y mejorar la diferenciación visual de los módulos. | Los pacientes geriátricos necesitan reconocer funciones sin depender de instrucciones complejas. |
-| Alta | HU-04 | Organizar las notificaciones por prioridad y estado, destacando las alertas que requieren atención. | Ayuda a distinguir información importante y reduce la sobrecarga visual. |
-| Media | HU-03 | Incorporar accesos directos a Agenda, Notificaciones y Diario. | Facilita la navegación de cuidadores que ejecutan actividades frecuentes. |
-| Media | HU-06 | Incorporar orientación contextual para funciones principales y evaluar la necesidad de asistencia sonora. | Puede facilitar el aprendizaje de usuarios con menor experiencia digital. |
-| Por determinar | HU-07 | Mejorar la ubicación de compartir perfil y explicar claramente los permisos de acceso. | La función permite la coordinación entre cuidadores y debe comprenderse antes de autorizar el acceso a información personal. |
+| Samuel | Agenda organizada y posibilidad de coordinar el cuidado entre familiares. | Destacar próxima actividad y alertas, confirmar guardado y aclarar permisos. | 4/5 |
+| Nicolle | Inicio ordenado, Agenda cronológica y confirmación de actividades. | Distinguir prioridades y estados, mostrar guardado y aclarar el acceso de otros cuidadores. | 4/5 |
+| Nelly | Actividades y estados comprensibles, con recordatorios de medicación como función favorita. | Encontrar dónde confirmar, leer textos y reconocer íconos. Pidió avisos más explícitos y ayuda contextual. | Mencionó 3 o 4, sin valor único |
+| Lupe | Agenda, recordatorios y autonomía percibida para organizar actividades. | Resaltar la confirmación, rotular íconos y distinguir avisos con texto y horario. | 4/5 |
 
-La prioridad de HU-07 deberá establecerse después de verificar la dificultad en el flujo actual y asignarle una severidad sustentada.
+**Resultados descriptivos.** Se analizaron cuatro grabaciones y se documentaron diez hallazgos respaldados por declaraciones. De las cuatro respuestas a la pregunta de facilidad, tres fueron 4/5 y una mencionó 3 o 4. Los hallazgos se distribuyen entre H1 (2), H2 (1), H6 (3), H7 (1), H8 (1) y H10 (2). Los diez quedan con severidad **Por evaluar**. Tres participantes mencionaron la retroalimentación del guardado, tres la visibilidad de la siguiente actividad y tres la prioridad de los avisos. Los dos cuidadores señalaron la visibilidad de compartir perfil y la claridad de los permisos. Las dos pacientes plantearon mejoras en la confirmación, el contenido de los avisos y los controles visuales. Los recuentos corresponden a menciones en esta muestra.
 
-##### Comprobación de hallazgos en la versión actual
+**Conclusión.** Las cuatro entrevistas aportan evidencia reciente sobre la utilidad percibida de la Agenda y los recordatorios, así como dificultades declaradas en la confirmación de actividades, la lectura de avisos y la coordinación de acceso. La primera prioridad es comprobar si los pacientes encuentran la acción de confirmar y si ambos segmentos reconocen su resultado. También conviene verificar que se identifiquen los avisos urgentes y que los cuidadores comprendan la diferencia entre consultar y editar antes de compartir el perfil. Estas prioridades orientan la siguiente evaluación.
 
-La comprobación tiene como propósito determinar si los problemas identificados en el prototipo anterior persisten, fueron corregidos o requieren mejoras adicionales.
+**Limitaciones.** Las entrevistas guiadas con cuatro participantes permiten identificar temas para una prueba posterior. El alcance es cualitativo y se limita a los dos participantes de cada segmento. La fecha de las sesiones y la versión exacta de la interfaz quedan sin acreditar. Las grabaciones sustentan autoinformes y sugerencias, con transcripción automática y cotejo de pasajes seleccionados. No se midieron tiempos de tarea ni tasas de éxito. Falta observar los flujos sobre una versión identificada antes de asignar severidades o declarar mejoras comprobadas.
 
-Para cada hallazgo se debe registrar la versión o commit evaluado, la pantalla o flujo revisado, el resultado observado, la evidencia correspondiente y la severidad actual.
-
-La sección 6.1.4 documenta pruebas funcionales de los clientes web y móvil, incluyendo algunos recorridos de Agenda. Sin embargo, dichas pruebas no constituyen una reevaluación heurística de los siete hallazgos aquí identificados. Por ello, no se consideran suficientes para declarar que estos problemas de usabilidad han sido corregidos.
-
-| ID | Versión o pantalla por revisar | Criterio de comprobación | Resultado actual | Evidencia de versión actual | Severidad actual |
-|---|---|---|---|---|:---:|
-| HU-01 | Agenda / Confirmación de actividades | Comprobar que el usuario identifica la acción de confirmar y reconoce el estado resultante. | Pendiente de verificación. | No registrada. | No evaluada |
-| HU-02 | Pantalla principal / Agenda | Comprobar que los íconos son legibles, reconocibles y suficientemente grandes para las interacciones previstas. | Pendiente de verificación. | No registrada. | No evaluada |
-| HU-03 | Navegación principal | Comprobar que el cuidador encuentra Agenda, Notificaciones y Diario sin indicaciones adicionales. | Pendiente de verificación. | No registrada. | No evaluada |
-| HU-04 | Notificaciones | Comprobar que el usuario distingue notificaciones pendientes, urgentes y anteriores sin confusión. | Pendiente de verificación. | No registrada. | No evaluada |
-| HU-05 | Pantalla principal / Módulos | Comprobar que los módulos se reconocen mediante etiquetas e indicadores visuales consistentes. | Pendiente de verificación. | No registrada. | No evaluada |
-| HU-06 | Orientación inicial / Ayuda contextual | Comprobar si el usuario dispone de instrucciones comprensibles para completar acciones que desconoce. | Pendiente de verificación. | No registrada. | No evaluada |
-| HU-07 | Perfil / Gestión de accesos | Comprobar que el usuario encuentra la función de compartir perfil y comprende los permisos antes de concederlos. | Pendiente de verificación. | No registrada. | No evaluada |
-
-**Estado de la comprobación:** El informe disponible no contiene registros de una nueva inspección heurística de estas pantallas. Por tanto, no es posible asignar severidades actuales ni afirmar que los hallazgos fueron corregidos.
-
-La escala de severidad debe aplicarse nuevamente cuando se disponga de resultados observados. Una severidad 0 solo corresponde a un problema descartado o inexistente después de la revisión, y no debe utilizarse para representar evaluaciones pendientes.
-
-##### Métricas e indicadores de evaluación
-
-Se establecen indicadores para organizar los resultados disponibles y permitir una comprobación cuantitativa en futuras iteraciones.
-
-Los indicadores se proponen como criterios internos de seguimiento y no como resultados ya obtenidos ni como umbrales obligatorios del enunciado del curso.
-
-| Indicador | Definición | Resultado disponible |
-|---|---|---|
-| Entrevistas de validación documentadas | Número de entrevistas previas utilizadas como fuente. | 6 entrevistas: 4 cuidadores y 2 pacientes geriátricos. |
-| Heurísticas consideradas | Número de principios de Nielsen incluidos en el análisis documental. | 10 de 10 heurísticas. |
-| Hallazgos registrados | Número de problemas u oportunidades de mejora identificados. | 7 hallazgos. |
-| Hallazgos con severidad histórica | Número de hallazgos que ya tenían calificación en el informe anterior. | 6 de 7. |
-| Hallazgos históricos de severidad mayor | Hallazgos que recibieron una calificación previa de nivel 3. | 5 hallazgos. |
-| Hallazgos históricos de severidad menor | Hallazgos que recibieron una calificación previa de nivel 2. | 1 hallazgo. |
-| Hallazgos corregidos y comprobados | Número de problemas cuya solución fue demostrada mediante una reevaluación de la versión actual. | Sin información disponible. |
-| Facilidad de uso percibida | Calificación individual de 1 a 5 prevista en el diseño de entrevistas de la sección 6.3.1. | No disponible: las entrevistas anteriores no registran puntuaciones individuales. |
-| Tasa de éxito de tareas | Porcentaje de intentos completados correctamente por los participantes durante la evaluación. | No disponible: no se documentaron los resultados individuales de las tareas propuestas. |
-
-Para una siguiente evaluación se recomienda registrar los siguientes indicadores:
-
-**1. Tasa de éxito de tareas**
-
-Permite determinar qué proporción de tareas evaluadas fue completada correctamente.
-
-`Tasa de éxito (%) = (Tareas completadas correctamente / Total de intentos válidos) × 100`
-
-Se considerarán tareas como consultar la próxima actividad, confirmar una actividad, identificar una notificación prioritaria y compartir el perfil con un cuidador.
-
-**2. Tiempo de ejecución**
-
-Permite medir el tiempo necesario para completar cada tarea, expresado en segundos. Los resultados podrán compararse entre segmentos o entre versiones de la aplicación cuando se utilicen tareas equivalentes.
-
-**3. Facilidad de uso percibida**
-
-Se utilizará la escala de 1 a 5 definida en la sección 6.3.1, donde 1 representa una experiencia muy difícil y 5 una experiencia muy fácil.
-
-`Promedio de facilidad = Suma de calificaciones obtenidas / Número de respuestas válidas`
-
-**4. Porcentaje de hallazgos corregidos y verificados**
-
-Permite medir el avance de las acciones de mejora a partir de los hallazgos registrados.
-
-`Corrección verificada (%) = (Hallazgos corregidos con evidencia / Total de hallazgos registrados) × 100`
-
-Este indicador solo deberá calcularse una vez que los hallazgos hayan sido revisados y exista evidencia suficiente para determinar su estado.
-
-**5. Severidad residual**
-
-Representa la severidad asignada a un problema después de evaluar la versión actual. Se utilizará la misma escala de 0 a 4 para facilitar la comparación con las valoraciones históricas, sin asumir que estas constituyen una línea base cuantitativa experimental.
-
-No se establecen resultados ni porcentajes de cumplimiento para las métricas que todavía no cuentan con mediciones.
-
-##### Hallazgos positivos
-
-Las entrevistas también permitieron identificar aspectos favorables de la experiencia de CareConnect.
-
-| Aspecto | Evidencia documentada |
-|---|---|
-| Organización centralizada | Los participantes valoraron que las actividades de salud pudieran consultarse desde una misma plataforma. |
-| Pantalla principal | Nelly y Lucila identificaron esta pantalla como una de las más útiles por reunir información relevante. |
-| Agenda y recordatorios | Daniel destacó su utilidad para organizar la medicación y las actividades programadas. |
-| Confirmación compartida | Valeria, Sofía y Alonso valoraron la posibilidad de comprobar las actividades realizadas por otras personas. |
-| Alertas | Los cuidadores identificaron valor en recibir avisos relacionados con actividades pendientes. |
-| Acceso autorizado | Las pacientes valoraron la posibilidad de compartir información con familiares y cuidadores mediante autorización. |
-
-Estos resultados corresponden a percepciones declaradas durante las entrevistas y no demuestran por sí mismos la eficacia de las funcionalidades implementadas.
-
-##### Conclusión de la evaluación heurística
-
-El análisis de las entrevistas previas permitió relacionar los comentarios de los participantes con las diez heurísticas de Nielsen e identificar siete hallazgos relevantes para la experiencia de usuario de CareConnect.
-
-Los problemas de mayor atención se relacionan con la visibilidad de la confirmación de actividades, la legibilidad de los íconos, la presentación de notificaciones y el reconocimiento de las funcionalidades principales. Estos aspectos son especialmente importantes para los pacientes geriátricos, quienes pueden presentar distintos niveles de familiaridad con la tecnología.
-
-Asimismo, el análisis permitió reconocer oportunidades de mejora en los accesos rápidos, la orientación inicial y la comprensión de los permisos para compartir perfiles.
-
-Las valoraciones históricas sirven para organizar las prioridades de revisión, pero no permiten concluir que los problemas persistan o se hayan solucionado en la versión actual. Una nueva inspección, acompañada de capturas, versiones identificadas y resultados observados, será necesaria para establecer severidades actuales y calcular las métricas de cumplimiento.
-
-La siguiente iteración deberá priorizar la comprobación de los hallazgos asociados con actividades esenciales de cuidado y registrar datos que permitan evaluar las mejoras de manera objetiva.
-
-**Referencias metodológicas**
+###### Referencias metodológicas
 
 - Nielsen, J. (1994). *10 Usability Heuristics for User Interface Design*. Nielsen Norman Group. https://www.nngroup.com/articles/ten-usability-heuristics/
 - Nielsen, J. (1994). *Severity Ratings for Usability Problems*. Nielsen Norman Group. https://www.nngroup.com/articles/how-to-rate-the-severity-of-usability-problems/
@@ -6073,49 +5709,49 @@ Las dos tarjetas comparten el catálogo de métricas de §8.2.2.1 y la escala ca
 
 ##### Experiment Card EXP-01: Confirmación reversible y sincronización
 
-**Anverso — Front**
+**Front**
 
-| Campo | Definición |
+| Field | Definition |
 |---|---|
-| Pregunta | ERQ-01: efecto de extender el botón existente con reversión y sincronización sobre la TCOM. |
-| Por qué | Las entrevistas describen incertidumbre entre cuidadores. Se necesita comprobar si el paquete propuesto mejora el registro oportuno y la consulta compartida. |
-| Hipótesis de trabajo | La variante B aumentará la TCOM al menos **15 puntos porcentuales** frente a A y alcanzará **TCOM ≥80 %**, manteniendo **UR ≤4 %** y **TNR ≤3 %**. Todos son umbrales iniciales de diseño. |
+| Question | ERQ-01: efecto de extender el botón existente con reversión y sincronización sobre la TCOM. |
+| Why | Las entrevistas describen incertidumbre entre cuidadores. Se necesita comprobar si el paquete propuesto mejora el registro oportuno y la consulta compartida. |
+| Working Hypothesis | La variante B aumentará la TCOM al menos **15 puntos porcentuales** frente a A y alcanzará **TCOM ≥80 %**, manteniendo **UR ≤4 %** y **TNR ≤3 %**. Todos son umbrales iniciales de diseño. |
 | Simplest Useful Thing | Extender la tarjeta de Agenda con pulsación de un segundo, reversión durante diez segundos y actualización de otras sesiones autorizadas. Utilizar la API Spring Boot y clientes Flutter, con auditoría común a A y B. |
-| Alcance de la conclusión | Se evalúa el paquete completo. Este diseño no permite atribuir un efecto por separado a pulsación, reversión o sincronización. |
+| Scope of Conclusion | Se evalúa el paquete completo. Este diseño no permite atribuir un efecto por separado a pulsación, reversión o sincronización. |
 
-**Reverso — Back**
+**Back**
 
-| Campo | Configuración propuesta |
+| Field | Proposed Configuration |
 |---|---|
-| Medidas | Primaria: **TCOM**. Secundaria: **TSC**, para comprobar que el estado llega a otra sesión. Salvaguardas: **UR** y **TNR**. Definiciones, fórmulas y metas en §8.2.2.1. |
+| Measures | Primaria: **TCOM**. Secundaria: **TSC**, para comprobar que el estado llega a otra sesión. Salvaguardas: **UR** y **TNR**. Definiciones, fórmulas y metas en §8.2.2.1. |
 | Control A | Botón actual de confirmación mediante REST y recarga del dashboard del emisor; otras sesiones consultan o actualizan su vista. Se añade únicamente la auditoría común. |
-| Variante B | Mismo contenido y agenda; añade pulsación sostenida, reversión y propagación de estados a otras sesiones con consentimiento vigente. |
-| Escala preliminar | Unidad: círculo de cuidado/paciente de prueba. Asignación 1:1; ventana de **14 días** por grupo. Objetivo calculado en §8.2.4: **138 círculos evaluables por grupo; reclutar 163 por grupo** con reserva de pérdida del 15 %. Exposición web/móvil registrada. Una ejecución con menor muestra se presenta como piloto y no acredita potencia confirmatoria. |
-| Regla de decisión | Proponer adopción solo si la diferencia B−A es positiva con **p<0.05**, alcanza ≥15 puntos porcentuales, TCOM de B ≥80 %, TSC de B ≥95 %, UR de B ≤4 % y TNR de B ≤3 %. La prueba debe respetar la asignación por círculo. |
-| Descarte / resultado inconcluso | Un efecto nulo o adverso y las correcciones observadas motivarán rediseño. Si falta muestra, seguimiento o calidad de auditoría, el resultado será **inconcluso**. Un resultado no significativo no demuestra igualdad ni confirma H0. |
+| Variant B | Mismo contenido y agenda; añade pulsación sostenida, reversión y propagación de estados a otras sesiones con consentimiento vigente. |
+| Preliminary Sample Size | Unidad: círculo de cuidado/paciente de prueba. Asignación 1:1; ventana de **14 días** por grupo. Objetivo calculado en §8.2.4: **138 círculos evaluables por grupo; reclutar 163 por grupo** con reserva de pérdida del 15 %. Exposición web/móvil registrada. Una ejecución con menor muestra se presenta como piloto y no acredita potencia confirmatoria. |
+| Decision Rule | Proponer adopción solo si la diferencia B−A es positiva con **p<0.05**, alcanza ≥15 puntos porcentuales, TCOM de B ≥80 %, TSC de B ≥95 %, UR de B ≤4 % y TNR de B ≤3 %. La prueba debe respetar la asignación por círculo. |
+| Rejection / Inconclusive Result | Un efecto nulo o adverso y las correcciones observadas motivarán rediseño. Si falta muestra, seguimiento o calidad de auditoría, el resultado será **inconcluso**. Un resultado no significativo no demuestra igualdad ni confirma H0. |
 
 ##### Experiment Card EXP-02: Avisos escalonados sobre registros pendientes
 
-**Anverso — Front**
+**Front**
 
-| Campo | Definición |
+| Field | Definition |
 |---|---|
-| Pregunta | ERQ-02: efecto de avisos 0/+15/+30 sobre LRMR y silenciamiento frente a un aviso único al minuto 0. |
-| Por qué | Se desconoce si insistir y avisar a otro cuidador ayuda a resolver registros pendientes sin saturar a los usuarios. Un registro pendiente no demuestra una omisión clínica. |
-| Hipótesis de trabajo | La variante B reducirá la **LRMR al menos 40 %** frente a A, con **TNR ≤3 %** y **NOR ≤5 %**. Son metas iniciales por contrastar. |
+| Question | ERQ-02: efecto de avisos 0/+15/+30 sobre LRMR y silenciamiento frente a un aviso único al minuto 0. |
+| Why | Se desconoce si insistir y avisar a otro cuidador ayuda a resolver registros pendientes sin saturar a los usuarios. Un registro pendiente no demuestra una omisión clínica. |
+| Working Hypothesis | La variante B reducirá la **LRMR al menos 40 %** frente a A, con **TNR ≤3 %** y **NOR ≤5 %**. Son metas iniciales por contrastar. |
 | Simplest Useful Thing | En un entorno de prueba, incorporar un aviso común al minuto 0 y habilitar solo en B un recordatorio al +15 y un aviso a co-cuidadores autorizados al +30 si el evento sigue sin resolverse. El emisor de avisos y su entrega efectiva son prerrequisitos por implementar y verificar. |
-| Límite de interpretación | Se mide la resolución de registros del software. No se demostrará una mejora de adherencia médica ni una reducción de daños clínicos mediante estas métricas. |
+| Interpretation Limitations | Se mide la resolución de registros del software. No se demostrará una mejora de adherencia médica ni una reducción de daños clínicos mediante estas métricas. |
 
-**Reverso — Back**
+**Back**
 
-| Campo | Configuración propuesta |
+| Field | Proposed Configuration |
 |---|---|
-| Medidas | Primaria: **LRMR**. Secundaria: **TNR**. Salvaguarda: **NOR**. Catálogo y tratamiento de eventos sin resolución en §8.2.2.1. |
+| Measures | Primaria: **LRMR**. Secundaria: **TNR**. Salvaguarda: **NOR**. Catálogo y tratamiento de eventos sin resolución en §8.2.2.1. |
 | Control A | Mismo cliente y contenido de Agenda; aviso instrumentado único en t0. Este control es una configuración experimental propuesta, no una afirmación de entrega push ya implementada en el As-Is. |
-| Variante B | Mismo aviso inicial; si sigue pendiente, aviso al cuidador a t0+15 min y a co-cuidadores con autorización vigente a t0+30 min. No incluye el paquete de EXP-01. |
-| Escala preliminar | Círculos y cuidadores distintos de EXP-01; asignación 1:1, ventana de **14 días** y seguimiento hasta t0+90 min. Objetivo condicional de §8.2.4: **112 círculos evaluables por grupo; reclutar 132 por grupo**, bajo el escenario supuesto de LRMR 25→15 min y reserva de pérdida del 15 %. Una muestra menor se informa como piloto. |
-| Regla de decisión | Proponer adopción si la LRMR de B es menor con **p<0.05**, la reducción relativa es ≥40 %, TNR de B ≤3 % y NOR de B ≤5 %. Si LRMR de A es cero, la reducción relativa no está definida y no se declara cumplida la meta. |
-| Descarte / resultado inconcluso | Si NOR supera 5 %, la propuesta no cumple su salvaguarda y requiere rediseño, aunque la latencia mejore. Si faltan eventos, entrega verificada o seguimiento, el resultado será inconcluso. No se extenderán umbrales clínicos a partir de esta prueba. |
+| Variant B | Mismo aviso inicial; si sigue pendiente, aviso al cuidador a t0+15 min y a co-cuidadores con autorización vigente a t0+30 min. No incluye el paquete de EXP-01. |
+| Preliminary Sample Size | Círculos y cuidadores distintos de EXP-01; asignación 1:1, ventana de **14 días** y seguimiento hasta t0+90 min. Objetivo condicional de §8.2.4: **112 círculos evaluables por grupo; reclutar 132 por grupo**, bajo el escenario supuesto de LRMR 25→15 min y reserva de pérdida del 15 %. Una muestra menor se informa como piloto. |
+| Decision Rule | Proponer adopción si la LRMR de B es menor con **p<0.05**, la reducción relativa es ≥40 %, TNR de B ≤3 % y NOR de B ≤5 %. Si LRMR de A es cero, la reducción relativa no está definida y no se declara cumplida la meta. |
+| Rejection / Inconclusive Result | Si NOR supera 5 %, la propuesta no cumple su salvaguarda y requiere rediseño, aunque la latencia mejore. Si faltan eventos, entrega verificada o seguimiento, el resultado será inconcluso. No se extenderán umbrales clínicos a partir de esta prueba. |
 
 ### 8.2. Experiment Design
 
