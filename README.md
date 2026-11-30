@@ -4298,18 +4298,20 @@ Se analizaron cuatro entrevistas guiadas de CareConnect, dos del segmento de cui
 
 La [carpeta de evidencias del AV2 en OneDrive](https://upcedupe-my.sharepoint.com/:f:/g/personal/u20221g099_upc_edu_pe/IgAuGifFSr34S5HzeTkhn_oXAUxgrehk2ZEhE3hWiOQNwGs?e=7LRwJa) reúne tres archivos M4A y un MP4. El responsable del proyecto confirmó la correspondencia. La tabla vincula cada archivo original con la copia de nombre normalizado usada en el análisis. El contenido de las copias coincide byte a byte con las grabaciones originales.
 
-| Código | Participante | Segmento | Formato | Archivo original | Archivo normalizado | Duración técnica |
-|---|---|---|---|---|---|---|
-| AV2-C01 | Samuel Alzamora | Cuidador | MP4 | `2026-11-28 23-29-04.mp4` | `AV2-C01_Samuel_Alzamora.mp4` | 05:39 |
-| AV2-C02 | Nicolle Raffo | Cuidadora | M4A | `Perú chiken & grill 2.m4a` | `AV2-C02_Nicolle_Raffo.m4a` | 06:12 |
-| AV2-P01 | Nelly Ramírez | Paciente geriátrica | M4A | `Morales Bermúdez.m4a` | `AV2-P01_Nelly_Ramirez.m4a` | 07:33 |
-| AV2-P02 | Lupe Ramírez | Paciente geriátrica | M4A | `Perú chiken & grill.m4a` | `AV2-P02_Lupe_Ramirez.m4a` | 08:10 |
+| Código | Participante | Segmento | Formato | Archivo original | Archivo normalizado | Duración técnica | Enlace a la carpeta |
+|---|---|---|---|---|---|---|---|
+| AV2-C01 | Samuel Alzamora | Cuidador | MP4 | `2026-11-28 23-29-04.mp4` | `AV2-C01_Samuel_Alzamora.mp4` | 05:39 | [Abrir carpeta AV2](https://upcedupe-my.sharepoint.com/:f:/g/personal/u20221g099_upc_edu_pe/IgAuGifFSr34S5HzeTkhn_oXAUxgrehk2ZEhE3hWiOQNwGs?e=7LRwJa) |
+| AV2-C02 | Nicolle Raffo | Cuidadora | M4A | `Perú chiken & grill 2.m4a` | `AV2-C02_Nicolle_Raffo.m4a` | 06:12 | [Abrir carpeta AV2](https://upcedupe-my.sharepoint.com/:f:/g/personal/u20221g099_upc_edu_pe/IgAuGifFSr34S5HzeTkhn_oXAUxgrehk2ZEhE3hWiOQNwGs?e=7LRwJa) |
+| AV2-P01 | Nelly Ramírez | Paciente geriátrica | M4A | `Morales Bermúdez.m4a` | `AV2-P01_Nelly_Ramirez.m4a` | 07:33 | [Abrir carpeta AV2](https://upcedupe-my.sharepoint.com/:f:/g/personal/u20221g099_upc_edu_pe/IgAuGifFSr34S5HzeTkhn_oXAUxgrehk2ZEhE3hWiOQNwGs?e=7LRwJa) |
+| AV2-P02 | Lupe Ramírez | Paciente geriátrica | M4A | `Perú chiken & grill.m4a` | `AV2-P02_Lupe_Ramirez.m4a` | 08:10 | [Abrir carpeta AV2](https://upcedupe-my.sharepoint.com/:f:/g/personal/u20221g099_upc_edu_pe/IgAuGifFSr34S5HzeTkhn_oXAUxgrehk2ZEhE3hWiOQNwGs?e=7LRwJa) |
 
 La duración corresponde al archivo. La fecha de cada sesión y la versión exacta de CareConnect quedan sin acreditar. Las marcas referencian declaraciones. Los audios carecen de registro visual y en los fotogramas revisados del MP4 se ve la videollamada, por lo que los recorridos mencionados se consignan como autoinformes.
 
 ##### Fichas de las entrevistas de subsanación
 
 ###### AV2-C01 — Samuel Alzamora
+
+**Grabación:** [Abrir carpeta AV2 en OneDrive](https://upcedupe-my.sharepoint.com/:f:/g/personal/u20221g099_upc_edu_pe/IgAuGifFSr34S5HzeTkhn_oXAUxgrehk2ZEhE3hWiOQNwGs?e=7LRwJa). Archivo: `2026-11-28 23-29-04.mp4`.
 
 **Segmento y modalidad.** Cuidador de paciente geriátrico. Entrevista guiada por videollamada, MP4 de 05:39 en la carpeta de OneDrive indicada arriba. El objetivo fue evaluar la comprensión de CareConnect para organizar actividades y coordinar su registro entre cuidadores.
 
@@ -4321,6 +4323,8 @@ Al preguntarle por la confirmación, propuso un mensaje visible que indicara que
 
 ###### AV2-C02 — Nicolle Raffo
 
+**Grabación:** [Abrir carpeta AV2 en OneDrive](https://upcedupe-my.sharepoint.com/:f:/g/personal/u20221g099_upc_edu_pe/IgAuGifFSr34S5HzeTkhn_oXAUxgrehk2ZEhE3hWiOQNwGs?e=7LRwJa). Archivo: `Perú chiken & grill 2.m4a`.
+
 **Segmento y modalidad.** Cuidadora de paciente geriátrico. Entrevista guiada registrada en M4A de 06:12, disponible en la carpeta de OneDrive. El objetivo fue evaluar la organización de la información, la Agenda y la coordinación entre cuidadores en CareConnect.
 
 Ante las preguntas sobre el inicio y la Agenda, Nicolle explicó que reunir medicamentos, citas y actividades en una aplicación le parecía útil. Describió el inicio como ordenado, pidió destacar las acciones frecuentes y declaró que encontró la próxima actividad en Agenda. Comprendió los estados pendiente y completada, y sugirió etiquetas e indicadores visuales para distinguirlos con mayor rapidez (00:12–02:00).
@@ -4331,6 +4335,8 @@ Valoró especialmente la Agenda y la confirmación de actividades. Al preguntarl
 
 ###### AV2-P01 — Nelly Ramírez
 
+**Grabación:** [Abrir carpeta AV2 en OneDrive](https://upcedupe-my.sharepoint.com/:f:/g/personal/u20221g099_upc_edu_pe/IgAuGifFSr34S5HzeTkhn_oXAUxgrehk2ZEhE3hWiOQNwGs?e=7LRwJa). Archivo: `Morales Bermúdez.m4a`.
+
 **Segmento y modalidad.** Paciente geriátrica. Entrevista guiada registrada en M4A de 07:33, disponible en la carpeta de OneDrive. El objetivo fue evaluar la comprensión de las actividades, los recordatorios y los controles de CareConnect. La ficha corresponde a la sesión de subsanación del AV2.
 
 Ante las preguntas sobre el inicio y las actividades, Nelly indicó que pudo entender la pantalla y reconocer los pendientes mediante su estado. Valoró tener la información del día en un solo lugar, aunque algunos botones le parecieron pequeños. Al preguntarle por la confirmación, dijo que al principio no sabía dónde presionar y sugirió agrandar o resaltar ese control (01:01–02:35).
@@ -4340,6 +4346,8 @@ Identificó los recordatorios de medicamentos como la función más valiosa. Pid
 **Facilidad declarada.** Mencionó 3 o 4 al responder la pregunta de escala. Se conserva como respuesta verbal sin asignarle un único valor (07:16–07:22). El audio respalda la dificultad que describió para localizar la confirmación. El resultado de la tarea y la eficacia de los recordatorios requieren otra comprobación.
 
 ###### AV2-P02 — Lupe Ramírez
+
+**Grabación:** [Abrir carpeta AV2 en OneDrive](https://upcedupe-my.sharepoint.com/:f:/g/personal/u20221g099_upc_edu_pe/IgAuGifFSr34S5HzeTkhn_oXAUxgrehk2ZEhE3hWiOQNwGs?e=7LRwJa). Archivo: `Perú chiken & grill.m4a`.
 
 **Segmento y modalidad.** Paciente geriátrica. Entrevista guiada registrada en M4A de 08:10, disponible en la carpeta de OneDrive. El objetivo fue evaluar la comprensión de la Agenda, la confirmación, los avisos y los controles de CareConnect.
 
@@ -6471,7 +6479,7 @@ Se cotejaron las cuatro grabaciones To-Be facilitadas por el responsable del pro
 | **Modalidad** | Entrevista guiada en audio. Modalidad presencial o remota sin acreditar |
 | **Fecha de sesión** | No acreditada. Fecha de creación del contenedor: 27/11/2026 07:35:55 UTC |
 | **Producto o material mostrado** | CareConnect, propuesta To-Be. Versión, pantallas y material exacto sin acreditar |
-| **Respaldo y verificación** | [Carpeta común de SharePoint](#evidencias-audiovisuales-de-las-entrevistas-to-be). Copia identificada por nombre de archivo y presentación al inicio. Metadatos y respuestas cotejados localmente |
+| **Respaldo y verificación** | [Abrir carpeta de grabaciones TB2](https://upcedupe-my.sharepoint.com/:f:/g/personal/u20221g099_upc_edu_pe/IgC9ZK4jwiRgS6_W0PTSlB3mASoJN_NfPc2ij6q4D7IvQcs?e=s1NWj9). Copia identificada por nombre de archivo y presentación al inicio. Metadatos y respuestas cotejados localmente |
 | **Consentimiento** | Participación confirmada por el responsable. La grabación recoge la aceptación verbal de participar y de grabar (00:22–00:28). Difusión pública sin acreditar |
 
 **Objetivo.** Explorar cómo una cuidadora organizaría pendientes, confirmaciones y relevos, y qué necesitaría para corregir registros.
@@ -6499,7 +6507,7 @@ Declaró **3/5** para facilidad general. Propuso un resumen del día al entrar, 
 | **Modalidad** | Videollamada por Google Meet. La interfaz de la reunión es visible en el video |
 | **Fecha de sesión** | No acreditada. Sin fecha de creación en el contenedor |
 | **Producto o material mostrado** | CareConnect, propuesta To-Be. Versión, pantallas y material exacto sin acreditar |
-| **Respaldo y verificación** | [Carpeta común de SharePoint](#evidencias-audiovisuales-de-las-entrevistas-to-be). Copia identificada por nombre de archivo y presentación al inicio. Metadatos y respuestas cotejados localmente |
+| **Respaldo y verificación** | [Abrir carpeta de grabaciones TB2](https://upcedupe-my.sharepoint.com/:f:/g/personal/u20221g099_upc_edu_pe/IgC9ZK4jwiRgS6_W0PTSlB3mASoJN_NfPc2ij6q4D7IvQcs?e=s1NWj9). Copia identificada por nombre de archivo y presentación al inicio. Metadatos y respuestas cotejados localmente |
 | **Consentimiento** | Participación confirmada por el responsable y aceptada verbalmente en la grabación (00:34–00:46). Autorización para grabar o difundir sin acreditar |
 
 **Objetivo.** Explorar la navegación, el reconocimiento del guardado y el uso esperado del estado compartido.
@@ -6531,7 +6539,7 @@ Las dos cuidadoras valoraron centralizar actividades y consultar el estado compa
 | **Modalidad** | Entrevista guiada en audio. Modalidad presencial o remota sin acreditar |
 | **Fecha de sesión** | No acreditada. Fecha de creación del contenedor: 27/11/2026 16:20:52 UTC |
 | **Producto o material mostrado** | CareConnect, propuesta To-Be. Versión, pantallas y material exacto sin acreditar |
-| **Respaldo y verificación** | [Carpeta común de SharePoint](#evidencias-audiovisuales-de-las-entrevistas-to-be). Copia identificada por nombre de archivo y presentación al inicio. Metadatos y respuestas cotejados localmente |
+| **Respaldo y verificación** | [Abrir carpeta de grabaciones TB2](https://upcedupe-my.sharepoint.com/:f:/g/personal/u20221g099_upc_edu_pe/IgC9ZK4jwiRgS6_W0PTSlB3mASoJN_NfPc2ij6q4D7IvQcs?e=s1NWj9). Copia identificada por nombre de archivo y presentación al inicio. Metadatos y respuestas cotejados localmente |
 | **Consentimiento** | Participación confirmada por el responsable fuera de la grabación. Autorización para grabar o difundir sin acreditar |
 
 **Objetivo.** Explorar la comprensión de Inicio, eventos de Agenda, corrección y avisos desde el rol paciente.
@@ -6557,7 +6565,7 @@ Pidió rótulos más claros, letras y botones más grandes y ayuda por voz. Valo
 | **Modalidad** | Entrevista guiada en audio. Modalidad presencial o remota sin acreditar |
 | **Fecha de sesión** | No acreditada. Fecha de creación del contenedor: 27/11/2026 16:25:11 UTC |
 | **Producto o material mostrado** | CareConnect, propuesta To-Be. Versión, pantallas y material exacto sin acreditar |
-| **Respaldo y verificación** | [Carpeta común de SharePoint](#evidencias-audiovisuales-de-las-entrevistas-to-be). Copia identificada por nombre de archivo y presentación al inicio. Metadatos y respuestas cotejados localmente |
+| **Respaldo y verificación** | [Abrir carpeta de grabaciones TB2](https://upcedupe-my.sharepoint.com/:f:/g/personal/u20221g099_upc_edu_pe/IgC9ZK4jwiRgS6_W0PTSlB3mASoJN_NfPc2ij6q4D7IvQcs?e=s1NWj9). Copia identificada por nombre de archivo y presentación al inicio. Metadatos y respuestas cotejados localmente |
 | **Consentimiento** | Participación confirmada por el responsable fuera de la grabación. Autorización para grabar o difundir sin acreditar |
 
 **Objetivo.** Explorar el reconocimiento de controles, confirmaciones, avisos y permisos de consulta desde el rol paciente.
@@ -6592,10 +6600,10 @@ Las dos participantes valoraron Inicio y los recordatorios, pidieron controles m
 
 | Código | Segmento | Estado de entrevista | T1 | T2 | T3 | T4 | T5 | T6 | Evidencia |
 |---|---|---|---|---|---|---|---|---|---|
-| TB2-01 | Cuidadora | Grabación cotejada | — | — | — | — | — | — | Audio cotejado localmente, véase la ficha |
-| TB2-02 | Cuidadora | Grabación cotejada | — | — | — | — | — | — | Video de Google Meet cotejado localmente, véase la ficha |
-| TB2-05 | Paciente geriátrica | Grabación cotejada | — | — | — | — | — | — | Audio cotejado localmente, véase la ficha |
-| TB2-06 | Paciente geriátrica | Grabación cotejada | — | — | — | — | — | — | Audio cotejado localmente, véase la ficha |
+| TB2-01 | Cuidadora | Grabación cotejada | — | — | — | — | — | — | Audio cotejado localmente; [abrir carpeta TB2](https://upcedupe-my.sharepoint.com/:f:/g/personal/u20221g099_upc_edu_pe/IgC9ZK4jwiRgS6_W0PTSlB3mASoJN_NfPc2ij6q4D7IvQcs?e=s1NWj9) |
+| TB2-02 | Cuidadora | Grabación cotejada | — | — | — | — | — | — | Video de Google Meet cotejado localmente; [abrir carpeta TB2](https://upcedupe-my.sharepoint.com/:f:/g/personal/u20221g099_upc_edu_pe/IgC9ZK4jwiRgS6_W0PTSlB3mASoJN_NfPc2ij6q4D7IvQcs?e=s1NWj9) |
+| TB2-05 | Paciente geriátrica | Grabación cotejada | — | — | — | — | — | — | Audio cotejado localmente; [abrir carpeta TB2](https://upcedupe-my.sharepoint.com/:f:/g/personal/u20221g099_upc_edu_pe/IgC9ZK4jwiRgS6_W0PTSlB3mASoJN_NfPc2ij6q4D7IvQcs?e=s1NWj9) |
+| TB2-06 | Paciente geriátrica | Grabación cotejada | — | — | — | — | — | — | Audio cotejado localmente; [abrir carpeta TB2](https://upcedupe-my.sharepoint.com/:f:/g/personal/u20221g099_upc_edu_pe/IgC9ZK4jwiRgS6_W0PTSlB3mASoJN_NfPc2ij6q4D7IvQcs?e=s1NWj9) |
 
 ###### Evidencias audiovisuales de las entrevistas To-Be
 
