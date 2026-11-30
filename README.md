@@ -6465,8 +6465,69 @@ La prioridad conserva ERQ-01 antes de ERQ-02 y la dependencia de auditoría/cier
 El [desglose verificable](assets/experiments/av2-completion-2026-11-08/planning-tasks.json) contiene 37 tareas y 214 h propuestas. Todas las tareas están estimadas entre 4 y 8 h, cubren las nueve historias y tienen rol, aceptación y dependencias sin ciclos.
 
 ##### 8.3.3.2. Implemented To-Be Landing Page Evidence
-
+ 
+En este sprint, la Landing Page de CareConnect se actualizó con vista al pre-lanzamiento. El objetivo fue corregir los hallazgos de la auditoría recibida de NeuroDraw (§6.4.2) que afectan al primer contacto del visitante con el producto. Se atendieron tres hallazgos: UX-01, de severidad 3, y UX-02 y UX-03, de severidad 2. Los cambios se hicieron en la rama `feature/tb2-prelaunch` del repositorio [`carestacks-landing-page`](https://github.com/upc-pre-202620-1asi0732-9100-carestacks/carestacks-landing-page) y se integraron a `main` mediante el [Pull Request #1](https://github.com/upc-pre-202620-1asi0732-9100-carestacks/carestacks-landing-page/pull/1).
+ 
+| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
+|---|---|---|---|---|---|
+| carestacks-landing-page | feature/tb2-prelaunch | 50780d4 | fix(landing): open web app from try-app CTA (UX-01) | El botón «Probar app» del encabezado abre la Web App en una pestaña nueva, en vez de desplazar la página a la sección de planes. | 29/11/2026 |
+| carestacks-landing-page | feature/tb2-prelaunch | 676390b | fix(landing): replace GitHub issues contact with email (UX-02) | El contacto general, el CTA final y los enlaces del pie de página dejan de llevar a GitHub Issues y abren un correo con asunto predefinido, que no exige crear una cuenta. | 29/11/2026 |
+| carestacks-landing-page | feature/tb2-prelaunch | 6409696 | fix(landing): keep selected plan in contact email (UX-03) | Cada botón «Elegir plan» genera un correo cuyo asunto y cuerpo incluyen el plan elegido, su precio y su periodo, en el idioma activo. | 29/11/2026 |
+| carestacks-landing-page | main | c61dcdb | Merge pull request #1 from …/feature/tb2-prelaunch | Integración de las tres correcciones a `main`. | 29/11/2026 |
+ 
+**Verificación.** Las correcciones se compilaron (`npm run build`) y pasaron el análisis estático (`npm run lint`) sin errores ni advertencias. El pipeline de integración continua del repositorio se ejecutó sobre el Pull Request.
+ 
+![Build de la Landing Page sin errores](assets/experiments/tb2-web-landing-2026-11-29/lp-build-ok.png)
+ 
+*Figura: compilación de producción de la Landing Page tras aplicar las correcciones.*
+ 
+**Evidencia antes y después**
+ 
+| Hallazgo | Antes | Después |
+|---|---|---|
+| UX-01: «Probar app» llevaba a Planes | ![](assets/experiments/tb2-web-landing-2026-11-29/lp-before-ux01-cta.png) | ![](assets/experiments/tb2-web-landing-2026-11-29/lp-after-ux01-cta.png) |
+| UX-02: el contacto exigía una cuenta de GitHub | ![](assets/experiments/tb2-web-landing-2026-11-29/lp-before-ux02-contacto.png) | ![](assets/experiments/tb2-web-landing-2026-11-29/lp-after-ux02-contacto.png) |
+| UX-03: la elección del plan no se conservaba | ![](assets/experiments/tb2-web-landing-2026-11-29/lp-before-ux03-plan.png) | ![](assets/experiments/tb2-web-landing-2026-11-29/lp-after-ux03-plan.png) |
+ 
+**Limitación.** El despliegue de la Landing en Vercel no está configurado para actualizarse automáticamente con cada integración a `main`. Por eso las capturas del «después» se tomaron en el entorno local (`npm run dev`) a partir del mismo commit integrado. La versión pública se actualiza cuando se ejecuta el despliegue manual.
+ 
 ##### 8.3.3.3. Implemented To-Be Frontend-Web Application Evidence
+ 
+En la Frontend Web Application se corrigió el hallazgo UX-07 de la auditoría de NeuroDraw: «La Landing permite seleccionar inglés, pero las pantallas examinadas de la Web App solo se mostraron en español» (severidad 2, Inclusive Design). Se implementó un soporte de idiomas ES/EN ligero, sin dependencias nuevas ni generación de código. El trabajo se hizo en la rama `feature/tb2-web-i18n` del repositorio [`carestacks-web`](https://github.com/upc-pre-202620-1asi0732-9100-carestacks/carestacks-web) y se integró mediante el [Pull Request #2](https://github.com/upc-pre-202620-1asi0732-9100-carestacks/carestacks-web/pull/2).
+ 
+| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
+|---|---|---|---|---|---|
+| carestacks-web | feature/tb2-web-i18n | e4508b4 | feat(i18n): add lightweight ES/EN language controller | Controlador de idioma (`ValueNotifier`) con español por defecto, persistencia en `shared_preferences` y lectura del parámetro `?lang=es\|en` de la URL. Catálogo `AppStrings` con textos en ES y EN. | 29/11/2026 |
+| carestacks-web | feature/tb2-web-i18n | f488b3c | feat(i18n): add language switch to login and navigation (UX-07) | Selector `ES \| EN` accesible (Semantics y tooltip) en el inicio de sesión, en el menú lateral de escritorio y en la barra superior móvil. El cambio de idioma reconstruye la interfaz sin recargar la página ni perder lo escrito en los formularios. | 29/11/2026 |
+| carestacks-web | feature/tb2-web-i18n | f7482ae | feat(i18n): translate main screens and empty states (UX-07) | Traducción del inicio de sesión y el registro, la navegación, los títulos de página, los estados vacíos y sin permiso, y los botones principales de Home, Agenda, Documentos, Diario, Notificaciones y Perfil. | 29/11/2026 |
+| carestacks-web | feature/tb2-web-i18n | a349e74 | test(i18n): cover language switch and lang query param | Dos pruebas de widget: cambio a EN en el inicio de sesión con persistencia, y arranque en inglés a partir de `?lang=en` o del valor guardado. | 29/11/2026 |
+ 
+**Alcance del cambio.** Se modificaron 18 archivos (+791 / −109). No se tocaron la lógica de negocio, la configuración de la API (`lib/core/config/api_config.dart`) ni la capa de red. Los textos en español se conservaron sin cambios, de modo que las 36 pruebas previas siguen pasando sin modificaciones.
+ 
+**Verificación.** `flutter analyze` no reporta problemas y `flutter test` aprueba **38 pruebas**: las 36 previas y las 2 nuevas. El pipeline `web-ci.yml` (analyze, test y build web) se ejecutó con éxito sobre el Pull Request.
+ 
+![Pipeline de CI de la Web App aprobado en el PR #2](assets/experiments/tb2-web-landing-2026-11-29/web-pr-ci-passed.png)
+ 
+*Figura: checks de integración continua aprobados en el Pull Request #2 de `carestacks-web`.*
+ 
+![Suite de pruebas de la Web App](assets/experiments/tb2-web-landing-2026-11-29/web-after-ux07-tests.png)
+ 
+*Figura: ejecución de `flutter test` con 38 pruebas aprobadas.*
+ 
+**Evidencia antes y después**
+ 
+| Antes (solo español) | Después: inicio de sesión en EN | Después: navegación en EN |
+|---|---|---|
+| ![](assets/experiments/tb2-web-landing-2026-11-29/web-before-ux07-idioma.png) | ![](assets/experiments/tb2-web-landing-2026-11-29/web-after-ux07-login-en.png) | ![](assets/experiments/tb2-web-landing-2026-11-29/web-after-ux07-home-en.png) |
+ 
+**Pendiente de traducción.** El soporte cubre los flujos de mayor impacto, pero la Web App todavía no está traducida por completo. Siguen en español:
+ 
+- Los formatos de fecha relativos («hace 2 h»).
+- Los formularios de alta y edición de eventos, notas y documentos.
+- Algunos títulos de sección y badges de estado.
+- El buscador de documentos.
+- El atributo `lang` del documento HTML.
+Estos elementos se registran como trabajo pendiente para la siguiente iteración.
 
 ##### 8.3.3.4. Implemented To-Be Native-Mobile Application Evidence
 
@@ -7042,11 +7103,19 @@ Material de preparación para la entrega en los guiones de [About-the-Team](asse
 #### 8.6.1. About-the-Product Intro Video
 
 #### 8.6.2. Resumen usando Gees Framework
-
----
+ 
+El marco GEES resume el impacto de una solución de ingeniería en cuatro dimensiones: **G**lobal, **E**conómica, **E**nvironmental (ambiental) y **S**ocial. Son las mismas que considera el Student Outcome 4.c.2. Se aplica a la plataforma To-Be de pre-lanzamiento de CareConnect (Landing Page y Web App) para distinguir lo implementado y verificado en esta entrega de lo que todavía requiere medición.
+ 
+| Dimensión | Decisión o cambio en la plataforma To-Be | Evidencia en esta entrega | Pendiente de medir |
+|---|---|---|---|
+| **Global** | La Web App ofrece español e inglés, igual que la Landing (UX-07). Así se reduce la barrera para cuidadores de familias transnacionales o migrantes. | Selector ES/EN, parámetro `?lang=` y 2 pruebas automatizadas (§8.3.3.3). | Cobertura total de textos y uso real de cada idioma. |
+| **Económica** | El contacto y la elección de plan ya no exigen una cuenta externa (UX-02, UX-03), y el modelo de planes se presenta con claridad. La plataforma opera sobre servicios de nivel gratuito (Vercel, Render, Neon), lo que permite sostener un esquema accesible para las familias. | Commits `676390b` y `6409696` (§8.3.3.2); infraestructura descrita en §7.3 y §7.4. | Conversión de visitantes a solicitudes de plan y costo de operación con usuarios reales. |
+| **Environmental** | El soporte de idiomas no agregó dependencias ni generación de código, y el monitoreo usa herramientas livianas, de modo que la carga de cómputo y de transferencia se mantiene contenida. | Ninguna dependencia nueva en `pubspec.yaml`; métricas de Lighthouse y cold start del benchmark de §7.4. | Consumo energético y peso de la Web App tras el cambio. Lighthouse reportó un rendimiento móvil bajo que sigue pendiente. |
+| **Social** | El CTA principal lleva al producto (UX-01) y los canales de contacto son accesibles para visitantes con poca familiaridad digital. El selector de idioma incluye etiquetas accesibles para lectores de pantalla. | Hallazgos UX-01, UX-02, UX-03 y UX-07 cerrados con evidencia antes y después (§6.4.2). | Validación con cuidadores y adultos mayores. UX-04, UX-05 y UX-06 siguen abiertos. |
+ 
+**Conclusión.** Las correcciones de esta entrega mejoran el acceso al producto (dimensión social), reducen fricciones de costo y de registro (económica), amplían el alcance lingüístico (global) y no aumentan el consumo de recursos (ambiental). Los beneficios para cuidadores y pacientes todavía no se han medido con usuarios. Por eso se presentan como mejoras implementadas y verificadas técnicamente, no como impactos comprobados, y su validación queda vinculada a los experimentos del Capítulo VIII.
 
 ## Conclusiones
-
 
 ### Conclusiones y recomendaciones
 
